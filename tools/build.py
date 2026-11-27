@@ -347,6 +347,26 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="small">Prices are in euros and include VAT. Travel within Amsterdam is included; further afield, I agree it with you beforehand.</p>
     </section>
 
+    <section class="sec" id="business" aria-labelledby="z-t">
+      <span class="rule" aria-hidden="true"></span>
+      <p class="eyebrow">For freelancers and founders</p>
+      <h2 class="h2" id="z-t">A portrait for your work</h2>
+      <p class="lede">People choose a person first, and a service second. A good portrait shows who stands behind the work.</p>
+      <div class="prose">
+        <p>I come to the place where you work or feel at home: your studio, your practice, a caf&eacute;, outdoors. No studio and no fixed backdrop, but natural light and time to settle in. You receive photographs for your website, LinkedIn and proposals in which you recognise yourself.</p>
+      </div>
+      <ol class="steps">
+        <li><b>You write to me</b><span>Tell me in a few sentences what you do and what the photographs are for.</span></li>
+        <li><b>We plan it together</b><span>We choose the place, the moment and what you wear. Calm colours nearly always work.</span></li>
+        <li><b>The shoot</b><span>I work in natural light and without posing. The first ten minutes are for getting used to the camera; after that it goes by itself.</span></li>
+        <li><b>Your photographs</b><span>You receive a selection of edited photographs, ready for your website and social media.</span></li>
+      </ol>
+      <dl class="terms">
+        <dt>Business portrait</dt><dd><b>&euro;245</b> &middot; One person, on location in Amsterdam.</dd>
+        <dt>Duos and teams</dt><dd>On request. Write to me with how many you are.</dd>
+      </dl>
+    </section>
+
 {contact("Tell me about your day.")}"""
 
 ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
@@ -641,6 +661,26 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
         <dt>Zakelijke portretten</dt><dd><b>&euro;245</b> &middot; Professionele foto&rsquo;s voor je werk of website, waarop je eruitziet als jezelf en niet als je pasfoto.</dd>
       </dl>
       <p class="small">Prijzen in euro&rsquo;s, inclusief btw. Reiskosten binnen Amsterdam zijn inbegrepen; daarbuiten spreek ik ze vooraf met je af.</p>
+    </section>
+
+    <section class="sec" id="business" aria-labelledby="z-t">
+      <span class="rule" aria-hidden="true"></span>
+      <p class="eyebrow">Voor zzp&rsquo;ers en ondernemers</p>
+      <h2 class="h2" id="z-t">Een portret voor je werk</h2>
+      <p class="lede">Mensen kiezen eerst voor een mens, en dan pas voor een dienst. Een goed portret laat zien wie er achter het werk staat.</p>
+      <div class="prose">
+        <p>Ik kom naar de plek waar je werkt of waar je je thuis voelt: je atelier, je praktijk, een caf&eacute;, buiten. Geen studio en geen vaste achtergrond, wel natuurlijk licht en de tijd om te wennen. Je ontvangt foto&rsquo;s voor je website, LinkedIn en je offertes waarop je jezelf herkent.</p>
+      </div>
+      <ol class="steps">
+        <li><b>Je schrijft me</b><span>Vertel in een paar zinnen wat je doet en waar je de foto&rsquo;s voor nodig hebt.</span></li>
+        <li><b>We stemmen af</b><span>Samen kiezen we de plek, het moment en wat je draagt. Rustige kleuren werken bijna altijd.</span></li>
+        <li><b>De shoot</b><span>Ik werk met natuurlijk licht en zonder poseren. De eerste tien minuten zijn om aan de camera te wennen; daarna gaat het vanzelf.</span></li>
+        <li><b>Je foto&rsquo;s</b><span>Je ontvangt een selectie bewerkte foto&rsquo;s, klaar voor je website en sociale media.</span></li>
+      </ol>
+      <dl class="terms">
+        <dt>Zakelijk portret</dt><dd><b>&euro;245</b> &middot; E&eacute;n persoon, op locatie in Amsterdam.</dd>
+        <dt>Duo&rsquo;s en teams</dt><dd>Op aanvraag. Schrijf me met hoeveel jullie zijn.</dd>
+      </dl>
     </section>
 
 {contact("Vertel me over jullie dag.", "nl")}"""
