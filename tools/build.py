@@ -99,10 +99,10 @@ HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Mission</p>
       <h2 class="h2" id="m-t">To order the whole of life to love.</h2>
-      <p class="lede">I help people examine their conscience and turn virtue into habit, so that their whole life becomes an answer to Love*.</p>
+      <p class="lede">I help people examine their conscience and turn virtue into habit, so that they can live a life of value and joy, in service of the highest good.</p>
       <p class="eyebrow">Vision</p>
       <p class="lede">A world in which every person knows their dignity is given, and is free to give their life in sincere, humble and loving service to the highest good of all.</p>
-      <p class="small">* God. &nbsp;&middot;&nbsp; <a href="about.html#v-t">Read my seven values</a></p>
+      <p class="small"><a href="about.html#v-t">Read my seven values</a></p>
     </section>
 
     <section class="sec" aria-labelledby="i-t">
@@ -348,10 +348,9 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <h2 class="h2" id="v-t">Mission, vision and values</h2>
       <div class="panel">
         <p class="eyebrow">Mission</p>
-        <p class="lede">I help people examine their conscience and turn virtue into habit, so that their whole life becomes an answer to Love*.</p>
+        <p class="lede">I help people examine their conscience and turn virtue into habit, so that they can live a life of value and joy, in service of the highest good.</p>
         <p class="eyebrow">Vision</p>
         <p class="lede">A world in which every person knows their dignity is given, and is free to give their life in sincere, humble and loving service to the highest good of all.</p>
-        <p class="small">* God.</p>
       </div>
       <dl class="terms">
         <dt>Human dignity</dt><dd>Every person has a worth that is given, not earned, and that no circumstance can remove.</dd>
@@ -380,10 +379,10 @@ NL_HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Missie</p>
       <h2 class="h2" id="m-t">Het hele leven richten op de liefde.</h2>
-      <p class="lede">Ik help mensen hun geweten te onderzoeken en deugd tot gewoonte te maken, zodat heel hun leven een antwoord op de Liefde* wordt.</p>
+      <p class="lede">Ik help mensen hun geweten te onderzoeken en deugd tot gewoonte te maken, om een waardevol en vreugdevol leven te leiden, ten dienste van het hoogste goed.</p>
       <p class="eyebrow">Visie</p>
       <p class="lede">Een wereld waarin ieder mens weet dat zijn waardigheid gegeven is, en vrij is om zijn leven te geven in oprechte, nederige en liefdevolle dienstbaarheid aan het hoogste goed van allen.</p>
-      <p class="small">* God. &nbsp;&middot;&nbsp; <a href="about.html#v-t">Lees mijn zeven waarden</a></p>
+      <p class="small"><a href="about.html#v-t">Lees mijn zeven waarden</a></p>
     </section>
 
     <section class="sec" aria-labelledby="i-t">
@@ -629,10 +628,9 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <h2 class="h2" id="v-t">Missie, visie en waarden</h2>
       <div class="panel">
         <p class="eyebrow">Missie</p>
-        <p class="lede">Ik help mensen hun geweten te onderzoeken en deugd tot gewoonte te maken, zodat heel hun leven een antwoord op de Liefde* wordt.</p>
+        <p class="lede">Ik help mensen hun geweten te onderzoeken en deugd tot gewoonte te maken, om een waardevol en vreugdevol leven te leiden, ten dienste van het hoogste goed.</p>
         <p class="eyebrow">Visie</p>
         <p class="lede">Een wereld waarin ieder mens weet dat zijn waardigheid gegeven is, en vrij is om zijn leven te geven in oprechte, nederige en liefdevolle dienstbaarheid aan het hoogste goed van allen.</p>
-        <p class="small">* God.</p>
       </div>
       <dl class="terms">
         <dt>Menselijke waardigheid</dt><dd>Ieder mens heeft een waarde die gegeven is, niet verdiend, en die geen omstandigheid kan wegnemen.</dd>
