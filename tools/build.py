@@ -291,7 +291,7 @@ LETTER = f"""    <section class="sec" aria-labelledby="h-t">
 ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">About</p>
       <h1 class="display" id="h-t">The art of <em>love</em>, practised.</h1>
-      <p class="lede">Welcome. I am Wietske: a health and lifestyle coach, a photographer, and an adventurous lifelong student of the human heart and of the great mystery of life and love. I see life as a pilgrimage that invites us to be perfected in the truth of love. I am not finished, which I have come to see as good news.</p>
+      <p class="lede">Welcome. I am Wietske: a health and lifestyle coach, a photographer, and an adventurous lifelong student of the human heart and of the great mystery of life and love, who happily takes herself very lightly. I see life as a pilgrimage that invites us to be perfected in the truth of love. I am not finished, which I have come to see as good news.</p>
       <figure class="portrait"><img src="assets/wietske-2.webp" width="900" height="1491" alt="Wietske, smiling, in a white lace blouse."></figure>
     </section>
 
@@ -576,7 +576,7 @@ NL_LETTER = f"""    <section class="sec" aria-labelledby="h-t">
 NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Over mij</p>
       <h1 class="display" id="h-t">De kunst van de <em>liefde</em>, in de praktijk.</h1>
-      <p class="lede">Welkom. Ik ben Wietske: gezondheids- en leefstijlcoach, fotograaf en een avontuurlijke levenslange leerling van het menselijke hart en het grote mysterie van het leven en de liefde. Ik zie het leven als een pelgrimage die ons uitnodigt te volmaken in de waarheid van de liefde. Ik ben niet af, en dat ben ik als goed nieuws gaan zien.</p>
+      <p class="lede">Welkom. Ik ben Wietske: gezondheids- en leefstijlcoach, fotograaf en een avontuurlijke levenslange leerling van het menselijke hart en het grote mysterie van het leven en de liefde, die zichzelf gelukkig erg licht neemt. Ik zie het leven als een pelgrimage die ons uitnodigt te volmaken in de waarheid van de liefde. Ik ben niet af, en dat ben ik als goed nieuws gaan zien.</p>
       <figure class="portrait"><img src="../assets/wietske-2.webp" width="900" height="1491" alt="Wietske, lachend, in een witte kanten blouse."></figure>
     </section>
 
