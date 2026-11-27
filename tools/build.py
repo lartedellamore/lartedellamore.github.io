@@ -316,7 +316,7 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <dl class="terms">
         <dt>Coaching</dt><dd>Certified holistic health coach (Institute for Integrative Nutrition).</dd>
         <dt>Study</dt><dd>Bachelor&rsquo;s degree in Psychology, in progress.</dd>
-        <dt>Photography</dt><dd>Weddings, families, portraits, and artists from around the world.</dd>
+        <dt>Photography</dt><dd>Weddings, families and portraits.</dd>
         <dt>Mountains</dt><dd>Ski instructor.</dd>
         <dt>Languages</dt><dd>English and Dutch.</dd>
         <dt>Volunteering</dt><dd>Effet&aacute; Amsterdam, Our Lady&rsquo;s Church, Look Up Amsterdam, and Family of Pure Grace.</dd>
@@ -602,7 +602,7 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <dl class="terms">
         <dt>Coaching</dt><dd>Gecertificeerd holistisch gezondheidscoach (Institute for Integrative Nutrition).</dd>
         <dt>Studie</dt><dd>Bachelor Psychologie, nog bezig.</dd>
-        <dt>Fotografie</dt><dd>Bruiloften, gezinnen, portretten, en kunstenaars uit de hele wereld.</dd>
+        <dt>Fotografie</dt><dd>Bruiloften, gezinnen en portretten.</dd>
         <dt>Bergen</dt><dd>Skilerares.</dd>
         <dt>Talen</dt><dd>Nederlands en Engels.</dd>
         <dt>Vrijwilligerswerk</dt><dd>Effet&aacute; Amsterdam, de Onze Lieve Vrouwekerk, Look Up Amsterdam en Family of Pure Grace.</dd>
