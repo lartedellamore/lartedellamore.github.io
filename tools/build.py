@@ -99,12 +99,9 @@ HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Mission</p>
       <h2 class="h2" id="m-t">To order the whole of life to love.</h2>
-      <p class="lede">L&rsquo;arte dell&rsquo;amore accompanies people in the examination of conscience and the formation of virtue, so that each person may order their whole life to love: Love*, neighbour, and the common good.</p>
-      <div class="prose">
-        <p>I do this through personal coaching, photography that honours human relationships, digital tools for daily life, and works of art.</p>
-      </div>
+      <p class="lede">I help people examine their conscience and turn virtue into habit, so that their whole life becomes an answer to Love*.</p>
       <p class="eyebrow">Vision</p>
-      <p class="lede">A world in which every person is received as bearing an inviolable dignity, knows their gifts, and has the habits and the freedom to spend their life for the good of others. I hold that this is the foundation of lasting joy, and of peace.</p>
+      <p class="lede">A world in which every person knows their dignity is given, and is free to give their life to the good of others.</p>
       <p class="small">* God. &nbsp;&middot;&nbsp; <a href="about.html#v-t">Read my seven values</a></p>
     </section>
 
@@ -352,10 +349,9 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <h2 class="h2" id="v-t">Mission, vision and values</h2>
       <div class="panel">
         <p class="eyebrow">Mission</p>
-        <p class="lede">L&rsquo;arte dell&rsquo;amore accompanies people in the examination of conscience and the formation of virtue, so that each person may order their whole life to love: Love*, neighbour, and the common good.</p>
-        <p>I do this through personal coaching, photography that honours human relationships, digital tools for daily life, and works of art.</p>
+        <p class="lede">I help people examine their conscience and turn virtue into habit, so that their whole life becomes an answer to Love*.</p>
         <p class="eyebrow">Vision</p>
-        <p class="lede">A world in which every person is received as bearing an inviolable dignity, knows their gifts, and has the habits and the freedom to spend their life for the good of others. I hold that this is the foundation of lasting joy, and of peace.</p>
+        <p class="lede">A world in which every person knows their dignity is given, and is free to give their life to the good of others.</p>
         <p class="small">* God.</p>
       </div>
       <dl class="terms">
@@ -385,12 +381,9 @@ NL_HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Missie</p>
       <h2 class="h2" id="m-t">Het hele leven richten op de liefde.</h2>
-      <p class="lede">L&rsquo;arte dell&rsquo;amore begeleidt mensen bij het gewetensonderzoek en de vorming van deugden, zodat ieder mens zijn hele leven kan richten op de liefde: de Liefde*, de naaste en het algemeen welzijn.</p>
-      <div class="prose">
-        <p>Dat doe ik met persoonlijke coaching, fotografie die de band tussen mensen eert, digitale hulpmiddelen voor het dagelijks leven en kunstwerken.</p>
-      </div>
+      <p class="lede">Ik help mensen hun geweten te onderzoeken en deugd tot gewoonte te maken, zodat heel hun leven een antwoord op de Liefde* wordt.</p>
       <p class="eyebrow">Visie</p>
-      <p class="lede">Een wereld waarin ieder mens wordt ontvangen als drager van een onschendbare waardigheid, zijn gaven kent, en de gewoonten en de vrijheid heeft om zijn leven in te zetten voor het goede van anderen. Ik geloof dat dit het fundament is van blijvende vreugde, en van vrede.</p>
+      <p class="lede">Een wereld waarin ieder mens weet dat zijn waardigheid gegeven is, en vrij is om zijn leven aan het goede van anderen te geven.</p>
       <p class="small">* God. &nbsp;&middot;&nbsp; <a href="about.html#v-t">Lees mijn zeven waarden</a></p>
     </section>
 
@@ -638,10 +631,9 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <h2 class="h2" id="v-t">Missie, visie en waarden</h2>
       <div class="panel">
         <p class="eyebrow">Missie</p>
-        <p class="lede">L&rsquo;arte dell&rsquo;amore begeleidt mensen bij het gewetensonderzoek en de vorming van deugden, zodat ieder mens zijn hele leven kan richten op de liefde: de Liefde*, de naaste en het algemeen welzijn.</p>
-        <p>Dat doe ik met persoonlijke coaching, fotografie die de band tussen mensen eert, digitale hulpmiddelen voor het dagelijks leven en kunstwerken.</p>
+        <p class="lede">Ik help mensen hun geweten te onderzoeken en deugd tot gewoonte te maken, zodat heel hun leven een antwoord op de Liefde* wordt.</p>
         <p class="eyebrow">Visie</p>
-        <p class="lede">Een wereld waarin ieder mens wordt ontvangen als drager van een onschendbare waardigheid, zijn gaven kent, en de gewoonten en de vrijheid heeft om zijn leven in te zetten voor het goede van anderen. Ik geloof dat dit het fundament is van blijvende vreugde, en van vrede.</p>
+        <p class="lede">Een wereld waarin ieder mens weet dat zijn waardigheid gegeven is, en vrij is om zijn leven aan het goede van anderen te geven.</p>
         <p class="small">* God.</p>
       </div>
       <dl class="terms">
