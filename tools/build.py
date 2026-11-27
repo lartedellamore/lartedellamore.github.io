@@ -320,11 +320,16 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="g-t">Portfolio</h2>
       <div class="mounts">
-        <div class="mount wide"><img src="assets/photos/bruiloft-1-raam.jpg" alt="A bride seen from behind, standing at a tall window." width="1800" height="1200"></div>
-        <div class="mount"><img src="assets/photos/bruiloft-2-kerk.jpg" alt="A bride and groom from behind in a church aisle, her train spread on the floor." width="1200" height="1500" loading="lazy"></div>
-        <div class="mount"><img src="assets/photos/bruiloft-3-regen.jpg" alt="A bride and groom walking away under clear umbrellas on wet cobblestones." width="1200" height="1500" loading="lazy"></div>
-        <div class="mount"><img src="assets/photos/bruiloft-4-schoenen.jpg" alt="A bride holding a pair of red shoes beside her white dress." width="1200" height="1500" loading="lazy"></div>
-        <div class="mount"><img src="assets/photos/bruiloft-5-ring.jpg" alt="Two hands resting together on a white dress, with a gold ring." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount wide"><img src="assets/photos/bruiloft-01-basiliek.jpg" alt="A bride and groom embracing on the steps before a pale stone basilica." width="1800" height="1200"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-02-bruid.jpg" alt="A bride in profile, in her veil, beside a small painting in a gold frame." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-03-bibliotheek.jpg" alt="A bride and groom laughing together in front of a wall of books." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-04-sluier.jpg" alt="A groom kissing his laughing bride on the cheek, both under her veil." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-05-regen.jpg" alt="A bride and groom walking away under clear umbrellas on wet cobblestones." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount wide"><img src="assets/photos/bruiloft-08-raam.jpg" alt="A bride seen from behind, standing at a tall window." width="1800" height="1200" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-06-boeket.jpg" alt="A bride raising her bouquet in a side chapel, the groom beside her." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-07-gevel.jpg" alt="A small bride and groom dancing before the tall facade of a basilica." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-09-ringen.jpg" alt="Two hands laid over each other, each with a gold wedding ring." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-10-schoenen.jpg" alt="A bride holding a pair of red shoes beside her white dress." width="1200" height="1500" loading="lazy"></div>
       </div>
       <p class="small">From one wedding. Engagements, families and portraits will follow.</p>
     </section>
@@ -611,11 +616,16 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="g-t">Portfolio</h2>
       <div class="mounts">
-        <div class="mount wide"><img src="../assets/photos/bruiloft-1-raam.jpg" alt="Een bruid van achteren gezien, bij een hoog raam." width="1800" height="1200"></div>
-        <div class="mount"><img src="../assets/photos/bruiloft-2-kerk.jpg" alt="Een bruidspaar van achteren in het gangpad van een kerk, de sleep uitgespreid over de vloer." width="1200" height="1500" loading="lazy"></div>
-        <div class="mount"><img src="../assets/photos/bruiloft-3-regen.jpg" alt="Een bruidspaar dat wegloopt onder doorzichtige paraplu&rsquo;s over natte kasseien." width="1200" height="1500" loading="lazy"></div>
-        <div class="mount"><img src="../assets/photos/bruiloft-4-schoenen.jpg" alt="Een bruid met een paar rode schoenen in de hand, naast haar witte jurk." width="1200" height="1500" loading="lazy"></div>
-        <div class="mount"><img src="../assets/photos/bruiloft-5-ring.jpg" alt="Twee handen op een witte jurk, met een gouden ring." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount wide"><img src="../assets/photos/bruiloft-01-basiliek.jpg" alt="Een bruidspaar dat elkaar omhelst op de treden voor een lichte stenen basiliek." width="1800" height="1200"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-02-bruid.jpg" alt="Een bruid en profil, met sluier, naast een klein schilderij in een gouden lijst." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-03-bibliotheek.jpg" alt="Een bruidspaar dat samen lacht voor een wand vol boeken." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-04-sluier.jpg" alt="Een bruidegom kust zijn lachende bruid op de wang, samen onder haar sluier." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-05-regen.jpg" alt="Een bruidspaar dat wegloopt onder doorzichtige paraplu&rsquo;s over natte kasseien." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount wide"><img src="../assets/photos/bruiloft-08-raam.jpg" alt="Een bruid van achteren gezien, bij een hoog raam." width="1800" height="1200" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-06-boeket.jpg" alt="Een bruid die haar boeket omhooghoudt in een zijkapel, de bruidegom naast haar." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-07-gevel.jpg" alt="Een klein bruidspaar dat danst voor de hoge gevel van een basiliek." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-09-ringen.jpg" alt="Twee handen over elkaar, elk met een gouden trouwring." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-10-schoenen.jpg" alt="Een bruid met een paar rode schoenen in de hand, naast haar witte jurk." width="1200" height="1500" loading="lazy"></div>
       </div>
       <p class="small">Uit &eacute;&eacute;n bruiloft. Verlovingen, gezinnen en portretten volgen.</p>
     </section>
