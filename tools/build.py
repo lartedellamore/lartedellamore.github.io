@@ -231,7 +231,7 @@ ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <dl class="terms">
         <dt>Global Holy Rosary</dt><dd>Pray the Rosary for every nation in its own language and watch the world map turn gold.</dd>
         <dt>Beatitude</dt><dd>A Catholic social app that rewards love instead of popularity. An unusual business model, I admit.</dd>
-        <dt>Eternal Camino</dt><dd>A travel companion with a page for every country.</dd>
+        <dt>Eternal Camino</dt><dd>A travel companion with a page for each of 197 countries. Colour in the places you have been on a world map, convert currency on the spot, and see which plug you will need. Thirty-two countries already have a full guide: highlights, phrases in the local language, culture and customs. A tenth of whatever the app earns is set aside for humanitarian work.</dd>
       </dl>
     </section>
 
@@ -512,7 +512,7 @@ NL_ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <dl class="terms">
         <dt>Global Holy Rosary</dt><dd>Bid de rozenkrans voor elk land in zijn eigen taal en zie de wereldkaart goud kleuren.</dd>
         <dt>Beatitude</dt><dd>Een katholieke sociale app die liefde beloont in plaats van populariteit. Een ongebruikelijk verdienmodel, dat geef ik toe.</dd>
-        <dt>Eternal Camino</dt><dd>Een reisgezel met een pagina voor elk land.</dd>
+        <dt>Eternal Camino</dt><dd>Een reisgezel met een pagina voor elk van de 197 landen. Kleur op de wereldkaart in waar je bent geweest, reken ter plekke valuta om en zie welke stekker je nodig hebt. Tweeëndertig landen hebben al een volledige gids: hoogtepunten, zinnen in de plaatselijke taal, cultuur en gebruiken. Een tiende van wat de app verdient, is bestemd voor humanitair werk.</dd>
       </dl>
     </section>
 
