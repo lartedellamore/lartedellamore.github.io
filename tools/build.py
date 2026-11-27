@@ -320,12 +320,13 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="g-t">Portfolio</h2>
       <div class="mounts">
-        <div class="mount wide"><span>Wedding</span></div>
-        <div class="mount"><span>Engagement</span></div>
-        <div class="mount"><span>Family</span></div>
-        <div class="mount"><span>Portrait</span></div>
-        <div class="mount"><span>Business portrait</span></div>
+        <div class="mount wide"><img src="assets/photos/bruiloft-1-raam.jpg" alt="A bride seen from behind, standing at a tall window." width="1800" height="1200"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-2-kerk.jpg" alt="A bride and groom from behind in a church aisle, her train spread on the floor." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-3-regen.jpg" alt="A bride and groom walking away under clear umbrellas on wet cobblestones." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-4-schoenen.jpg" alt="A bride holding a pair of red shoes beside her white dress." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-5-ring.jpg" alt="Two hands resting together on a white dress, with a gold ring." width="1200" height="1500" loading="lazy"></div>
       </div>
+      <p class="small">From one wedding. Engagements, families and portraits will follow.</p>
     </section>
 
     <section class="sec" aria-labelledby="s-t">
@@ -610,12 +611,13 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="g-t">Portfolio</h2>
       <div class="mounts">
-        <div class="mount wide"><span>Bruiloft</span></div>
-        <div class="mount"><span>Verlovingsreportage</span></div>
-        <div class="mount"><span>Gezin</span></div>
-        <div class="mount"><span>Portret</span></div>
-        <div class="mount"><span>Zakelijk portret</span></div>
+        <div class="mount wide"><img src="../assets/photos/bruiloft-1-raam.jpg" alt="Een bruid van achteren gezien, bij een hoog raam." width="1800" height="1200"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-2-kerk.jpg" alt="Een bruidspaar van achteren in het gangpad van een kerk, de sleep uitgespreid over de vloer." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-3-regen.jpg" alt="Een bruidspaar dat wegloopt onder doorzichtige paraplu&rsquo;s over natte kasseien." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-4-schoenen.jpg" alt="Een bruid met een paar rode schoenen in de hand, naast haar witte jurk." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-5-ring.jpg" alt="Twee handen op een witte jurk, met een gouden ring." width="1200" height="1500" loading="lazy"></div>
       </div>
+      <p class="small">Uit &eacute;&eacute;n bruiloft. Verlovingen, gezinnen en portretten volgen.</p>
     </section>
 
     <section class="sec" aria-labelledby="s-t">
