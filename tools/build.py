@@ -307,7 +307,7 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Work and study</p>
       <h2 class="h2" id="w-t">The wonderful gift of family, which we so often take for granted.</h2>
       <div class="prose">
-        <p>Over the years I have worked for more than 35 families, many of them high-profile. Inside a household you learn how a life really runs: its rhythms, its strains, and the quiet things that hold it together. You also learn discretion, which is love with its mouth closed.</p>
+        <p>Over the years I have worked for more than 35 families, many of them high-profile. Inside a household you learn how a life really runs: its rhythms, its strains, and the quiet things that hold it together. I have learned that every home has its cross to bear, and that what makes a family succeed is a good dose of humour, forgiveness and loving grace. We all make mistakes; we can learn from them or be irritated by them. The families who choose the first grow in friendship, and there is beauty in that.</p>
       </div>
       <dl class="terms">
         <dt>Coaching</dt><dd>Certified holistic health coach (Institute for Integrative Nutrition).</dd>
@@ -588,7 +588,7 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Werk en studie</p>
       <h2 class="h2" id="w-t">Het wonderlijke geschenk van familie, dat we vaak als vanzelfsprekend beschouwen.</h2>
       <div class="prose">
-        <p>Door de jaren heen heb ik voor meer dan 35 gezinnen gewerkt, veelal vooraanstaande. Binnen een huishouden leer je hoe een leven werkelijk loopt: zijn ritmes, zijn spanningen, en de stille dingen die het bijeenhouden. Je leert er ook discretie, en dat is liefde met de mond dicht.</p>
+        <p>Door de jaren heen heb ik voor meer dan 35 gezinnen gewerkt, veelal vooraanstaande. Binnen een huishouden leer je hoe een leven werkelijk loopt: zijn ritmes, zijn spanningen, en de stille dingen die het bijeenhouden. Ik heb geleerd dat elk huisje zijn kruisje heeft, en dat een gezin slaagt dankzij een goede dosis humor, vergeving en liefdevolle genade. We maken allemaal fouten; we kunnen ervan leren of ons eraan ergeren. De gezinnen die voor het eerste kiezen, groeien in vriendschap, en daarin wordt schoonheid zichtbaar.</p>
       </div>
       <dl class="terms">
         <dt>Coaching</dt><dd>Gecertificeerd holistisch gezondheidscoach (Institute for Integrative Nutrition).</dd>
