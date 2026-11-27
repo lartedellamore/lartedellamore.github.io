@@ -11,6 +11,9 @@ The house site: coaching, photography, the atelier. Plain HTML and CSS, no build
 ## The Letter (parked, option E)
 The Letter is off the site for now: no page, no menu link, no room on the home page. Its English and Dutch words are kept in `tools/build.py`. To bring it back, set `SHOW_LETTER = True` there, run `python3 tools/build.py`, commit.
 
+## The intake (coaching page)
+Eight sentences on the fields 0 to 7, then a picture of the answers. The wording is in `tools/build.py` under `INTAKE`; the behaviour is in `js/intake.js`. Nothing is stored or sent: the visitor emails the result themselves.
+
 ## Put it online
 1. Create a public repository `lartedellamore/lartedellamore.com` and upload everything in this folder.
 2. Settings, Pages: deploy from branch `main`, folder `/ (root)`.

@@ -2,7 +2,7 @@
 """Builds lartedellamore.com in English (root) and Dutch (nl/) from the texts below.
 Run:  python3 tools/build.py     (from the repository root)
 Edit the words here, run it, and commit the changed .html files."""
-import pathlib, re
+import html, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 EMAIL = "amore@lartedellamore.com"
@@ -86,6 +86,115 @@ def contact(line, lang="en"):
     </section>"""
 
 
+# ───────────────────────── The intake (coaching page) ─────────────────────────
+# Eight fields, the same 0 to 7 as Illuminated Life. Nothing is stored or sent:
+# the visitor's answers stay in the page until they choose to email them.
+INTAKE = {
+    "en": dict(
+        eyebrow="Intake &middot; five minutes &middot; free", title="Where do you stand today?",
+        lede="Eight short sentences, one for each field of your life. Answer honestly rather than well. At the end you see your own picture, and you can send it to me before we first speak.",
+        scale=["Rarely", "Sometimes", "Half the time", "Often", "Almost always"],
+        fields=[("Soul", "I have a regular moment of stillness or prayer."),
+                ("Body and mind", "I sleep, eat and move in a way that gives me energy."),
+                ("Heart and relationships", "I give real time to the people I love."),
+                ("Home and stewardship", "My home, my time and my money are in reasonable order."),
+                ("Work", "My work suits who I am, and I can put it down at the end of the day."),
+                ("Creation", "I regularly make something: I write, cook, build, sing or play."),
+                ("Mission", "I do something for someone who cannot repay me."),
+                ("Vocation", "I know what my life is for, or I am honestly looking for it.")],
+        name="Your first name", hope="What do you hope for?", hope_hint="One or two sentences is enough.",
+        where="Where would you like to meet?", where_opts=["Online", "In Amsterdam", "Either"],
+        submit="Show my picture", missing="A few sentences are still open. I have marked them for you.",
+        r_title="Your picture", strong="Where you stand firm:", tend="What is asking for your attention:",
+        even="Your eight fields are in balance with each other. Then the question is not where, but what next.",
+        next="That second line is usually where we begin: one field, one small change, made to last.",
+        send="Send my intake", copy="Copy the text", copied="Copied.",
+        summary="Your intake as text",
+        note="This is a mirror, not a diagnosis, and it says nothing about your health. Nothing is saved: your answers stay on your own device until you choose to email them to me.",
+        noscript="This intake needs JavaScript. You can also simply write to me at",
+        subject="Coaching intake", greeting="Dear Wietske, here is my intake."),
+    "nl": dict(
+        eyebrow="Intake &middot; vijf minuten &middot; gratis", title="Waar sta je vandaag?",
+        lede="Acht korte zinnen, &eacute;&eacute;n voor elk veld van je leven. Antwoord liever eerlijk dan mooi. Aan het eind zie je je eigen beeld, en kun je het naar mij sturen voordat we elkaar voor het eerst spreken.",
+        scale=["Zelden", "Soms", "De helft van de tijd", "Vaak", "Bijna altijd"],
+        fields=[("Ziel", "Ik heb een vast moment van stilte of gebed."),
+                ("Lichaam en geest", "Ik slaap, eet en beweeg op een manier die me energie geeft."),
+                ("Hart en relaties", "Ik heb echte tijd voor de mensen van wie ik houd."),
+                ("Huis en rentmeesterschap", "Mijn huis, mijn tijd en mijn geld zijn redelijk op orde."),
+                ("Werk", "Mijn werk past bij wie ik ben, en ik kan het aan het eind van de dag loslaten."),
+                ("Schepping", "Ik maak regelmatig iets: ik schrijf, kook, bouw, zing of speel."),
+                ("Missie", "Ik doe iets voor iemand die het niet kan terugdoen."),
+                ("Roeping", "Ik weet waarvoor ik leef, of ik ben er eerlijk naar op zoek.")],
+        name="Je voornaam", hope="Waar hoop je op?", hope_hint="E&eacute;n of twee zinnen is genoeg.",
+        where="Waar wil je afspreken?", where_opts=["Online", "In Amsterdam", "Maakt niet uit"],
+        submit="Laat mijn beeld zien", missing="Er staan nog een paar zinnen open. Ik heb ze voor je gemarkeerd.",
+        r_title="Jouw beeld", strong="Waar je stevig staat:", tend="Wat om je aandacht vraagt:",
+        even="Je acht velden zijn met elkaar in evenwicht. Dan is de vraag niet waar, maar wat nu.",
+        next="Bij die tweede regel beginnen we meestal: &eacute;&eacute;n veld, &eacute;&eacute;n kleine verandering, die blijft.",
+        send="Stuur mijn intake", copy="Kopieer de tekst", copied="Gekopieerd.",
+        summary="Je intake als tekst",
+        note="Dit is een spiegel, geen diagnose, en het zegt niets over je gezondheid. Er wordt niets opgeslagen: je antwoorden blijven op je eigen toestel tot je ervoor kiest ze naar mij te mailen.",
+        noscript="Deze intake heeft JavaScript nodig. Je kunt me ook gewoon schrijven op",
+        subject="Intake coaching", greeting="Beste Wietske, hierbij mijn intake."),
+}
+
+
+def intake(lang="en"):
+    i = INTAKE[lang]
+    up = "" if lang == "en" else "../"
+    plain = lambda x: html.unescape(x)
+    qs = ""
+    for n, (name, line) in enumerate(i["fields"]):
+        opts = "".join(
+            f'<label class="pill"><input type="radio" name="q{n}" value="{v + 1}"><span>{lab}</span></label>'
+            for v, lab in enumerate(i["scale"]))
+        qs += f"""        <fieldset class="q" data-name="{n} {name}">
+          <legend><span class="q-n">{n}</span><span class="q-f">{name}</span><span class="q-l">{line}</span></legend>
+          <div class="pills">{opts}</div>
+        </fieldset>
+"""
+    where = "".join(
+        f'<label class="pill"><input type="radio" name="where" value="{plain(o)}"><span>{o}</span></label>' for o in i["where_opts"])
+    return f"""    <section class="sec" id="intake" aria-labelledby="q-t">
+      <span class="rule" aria-hidden="true"></span>
+      <p class="eyebrow">{i["eyebrow"]}</p>
+      <h2 class="h2" id="q-t">{i["title"]}</h2>
+      <p class="lede">{i["lede"]}</p>
+      <noscript><p class="small">{i["noscript"]} {EMAIL}.</p></noscript>
+      <form id="intake-form" class="intake" novalidate data-email="{EMAIL}" data-subject="{i["subject"]}" data-greeting="{i["greeting"]}" data-label-name="{plain(i["name"])}" data-label-hope="{plain(i["hope"])}" data-label-where="{plain(i["where"])}">
+{qs}        <div class="q-text">
+          <label for="intake-name">{i["name"]}</label>
+          <input id="intake-name" type="text" autocomplete="given-name" maxlength="60">
+        </div>
+        <div class="q-text">
+          <label for="intake-hope">{i["hope"]} <span class="small">{i["hope_hint"]}</span></label>
+          <textarea id="intake-hope" rows="3" maxlength="600"></textarea>
+        </div>
+        <fieldset class="q q-where">
+          <legend><span class="q-l">{i["where"]}</span></legend>
+          <div class="pills">{where}</div>
+        </fieldset>
+        <p class="small intake-missing" id="intake-missing" role="alert" hidden>{i["missing"]}</p>
+        <div class="row"><button class="btn" type="submit">{i["submit"]}</button></div>
+      </form>
+      <div class="panel intake-result" id="intake-result" aria-live="polite" hidden>
+        <p class="eyebrow">{i["r_title"]}</p>
+        <div class="bars" id="intake-bars"></div>
+        <div id="intake-uneven">
+          <p><span class="small">{i["strong"]}</span><br><b class="r-strong" id="intake-strong"></b></p>
+          <p><span class="small">{i["tend"]}</span><br><b class="r-tend" id="intake-tend"></b></p>
+          <p>{i["next"]}</p>
+        </div>
+        <p id="intake-even" hidden>{i["even"]}</p>
+        <div class="row"><a class="btn" id="intake-send" href="mailto:{EMAIL}">{i["send"]}</a><button class="btn btn-quiet" type="button" id="intake-copy">{i["copy"]}</button><span class="small" id="intake-copied" role="status" hidden>{i["copied"]}</span></div>
+        <label class="small" for="intake-summary">{i["summary"]}</label>
+        <textarea id="intake-summary" rows="8" readonly></textarea>
+      </div>
+      <p class="small">{i["note"]}</p>
+      <script src="{up}js/intake.js" defer></script>
+    </section>"""
+
+
 # ───────────────────────── English ─────────────────────────
 SUBSCRIBE = f"mailto:{EMAIL}?subject=Subscribe%20to%20The%20Letter"
 
@@ -132,12 +241,15 @@ COACHING = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="w-t">How I work</h2>
       <ol class="steps">
-        <li><b>A first conversation</b><span>You tell me where you are and what you hope for. I tell you plainly whether I can help, and if I cannot, who might.</span></li>
-        <li><b>The whole picture</b><span>I look with you at your life as it actually is: sleep, food, movement, work, the people you love, rest, and prayer if that is part of your life. No judgement. I have seen my own.</span></li>
-        <li><b>One field at a time</b><span>I help you choose the one change that carries the others, and make it small enough to survive your worst week. I will not hand you a forty-step morning routine. Nobody has that kind of morning.</span></li>
-        <li><b>Habits that hold</b><span>I meet you regularly, adjust what did not work, and build with you until the habit no longer needs me. Being made unnecessary is the goal.</span></li>
+        <li><b>Begin with yourself</b><span>You fill in the <a href="#intake">short intake</a> below: eight sentences, five minutes. You see at once where you stand, and I know what you need before we first speak.</span></li>
+        <li><b>A first conversation</b><span>Twenty minutes, free. You tell me where you are and what you hope for. I tell you honestly whether I can help, and if I cannot, who can.</span></li>
+        <li><b>The whole picture</b><span>Together we look at your life as it really is: sleep, food, movement, work, the people you love, rest, and prayer if that is part of your life. Without judgement, and with a good deal of gratitude for what is already there.</span></li>
+        <li><b>One field at a time</b><span>We choose the one change that carries the others with it, and make it small enough to survive your hardest week. Small is not modest. Small is what lasts.</span></li>
+        <li><b>Habits that hold</b><span>We meet regularly, adjust what did not work, celebrate what did, and keep building until the habit no longer needs me. That is the day I am happiest.</span></li>
       </ol>
     </section>
+
+{intake()}
 
     <section class="sec" aria-labelledby="f-t">
       <span class="rule" aria-hidden="true"></span>
@@ -413,12 +525,15 @@ NL_COACHING = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="w-t">Hoe ik werk</h2>
       <ol class="steps">
-        <li><b>Een kennismaking</b><span>Jij vertelt waar je staat en waar je op hoopt. Ik zeg eerlijk of ik kan helpen, en zo niet, wie misschien wel.</span></li>
-        <li><b>Het hele plaatje</b><span>Ik kijk met je mee naar je leven zoals het werkelijk is: slaap, eten, beweging, werk, de mensen van wie je houdt, rust, en gebed als dat bij je leven hoort. Zonder oordeel. Ik heb het mijne ook gezien.</span></li>
-        <li><b>E&eacute;n veld tegelijk</b><span>Ik help je de ene verandering te kiezen die de andere meetrekt, en maak haar klein genoeg om je slechtste week te overleven. Je krijgt van mij geen ochtendroutine van veertig stappen. Zo&rsquo;n ochtend heeft niemand.</span></li>
-        <li><b>Gewoonten die blijven</b><span>Ik spreek je regelmatig, stel bij wat niet werkte, en bouw met je door tot de gewoonte mij niet meer nodig heeft. Overbodig worden is het doel.</span></li>
+        <li><b>Begin bij jezelf</b><span>Je vult hieronder de <a href="#intake">korte intake</a> in: acht zinnen, vijf minuten. Je ziet meteen waar je staat, en ik weet wat je nodig hebt voordat we elkaar spreken.</span></li>
+        <li><b>Een eerste gesprek</b><span>Twintig minuten, gratis. Jij vertelt waar je staat en waar je op hoopt. Ik zeg eerlijk of ik je kan helpen, en zo niet, wie wel.</span></li>
+        <li><b>Het hele plaatje</b><span>Samen kijken we naar je leven zoals het werkelijk is: slaap, eten, beweging, werk, de mensen van wie je houdt, rust, en gebed als dat bij je leven hoort. Zonder oordeel, en met veel dankbaarheid voor wat er al is.</span></li>
+        <li><b>E&eacute;n veld tegelijk</b><span>We kiezen de ene verandering die de andere meetrekt, en maken haar klein genoeg om ook je zwaarste week te doorstaan. Klein is niet bescheiden. Klein is wat blijft.</span></li>
+        <li><b>Gewoonten die blijven</b><span>We spreken elkaar regelmatig, stellen bij wat niet werkte, vieren wat wel werkte, en bouwen door tot de gewoonte mij niet meer nodig heeft. Dat is de dag waarop ik het gelukkigst ben.</span></li>
       </ol>
     </section>
+
+{intake("nl")}
 
     <section class="sec" aria-labelledby="f-t">
       <span class="rule" aria-hidden="true"></span>
