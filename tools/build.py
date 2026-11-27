@@ -101,7 +101,7 @@ HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <h2 class="h2" id="m-t">To order the whole of life to love.</h2>
       <p class="lede">I help people examine their conscience and turn virtue into habit, so that their whole life becomes an answer to Love*.</p>
       <p class="eyebrow">Vision</p>
-      <p class="lede">A world in which every person knows their dignity is given, and is free to give their life to the good of others.</p>
+      <p class="lede">A world in which every person knows their dignity is given, and is free to give their life in sincere, humble and loving service to the highest good of all.</p>
       <p class="small">* God. &nbsp;&middot;&nbsp; <a href="about.html#v-t">Read my seven values</a></p>
     </section>
 
@@ -351,7 +351,7 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
         <p class="eyebrow">Mission</p>
         <p class="lede">I help people examine their conscience and turn virtue into habit, so that their whole life becomes an answer to Love*.</p>
         <p class="eyebrow">Vision</p>
-        <p class="lede">A world in which every person knows their dignity is given, and is free to give their life to the good of others.</p>
+        <p class="lede">A world in which every person knows their dignity is given, and is free to give their life in sincere, humble and loving service to the highest good of all.</p>
         <p class="small">* God.</p>
       </div>
       <dl class="terms">
@@ -383,7 +383,7 @@ NL_HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <h2 class="h2" id="m-t">Het hele leven richten op de liefde.</h2>
       <p class="lede">Ik help mensen hun geweten te onderzoeken en deugd tot gewoonte te maken, zodat heel hun leven een antwoord op de Liefde* wordt.</p>
       <p class="eyebrow">Visie</p>
-      <p class="lede">Een wereld waarin ieder mens weet dat zijn waardigheid gegeven is, en vrij is om zijn leven aan het goede van anderen te geven.</p>
+      <p class="lede">Een wereld waarin ieder mens weet dat zijn waardigheid gegeven is, en vrij is om zijn leven te geven in oprechte, nederige en liefdevolle dienstbaarheid aan het hoogste goed van allen.</p>
       <p class="small">* God. &nbsp;&middot;&nbsp; <a href="about.html#v-t">Lees mijn zeven waarden</a></p>
     </section>
 
@@ -633,7 +633,7 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
         <p class="eyebrow">Missie</p>
         <p class="lede">Ik help mensen hun geweten te onderzoeken en deugd tot gewoonte te maken, zodat heel hun leven een antwoord op de Liefde* wordt.</p>
         <p class="eyebrow">Visie</p>
-        <p class="lede">Een wereld waarin ieder mens weet dat zijn waardigheid gegeven is, en vrij is om zijn leven aan het goede van anderen te geven.</p>
+        <p class="lede">Een wereld waarin ieder mens weet dat zijn waardigheid gegeven is, en vrij is om zijn leven te geven in oprechte, nederige en liefdevolle dienstbaarheid aan het hoogste goed van allen.</p>
         <p class="small">* God.</p>
       </div>
       <dl class="terms">
