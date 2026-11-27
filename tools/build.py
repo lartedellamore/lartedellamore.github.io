@@ -340,7 +340,6 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <div class="prose">
         <p>I believe every person is unique and carries a dignity that is given. It cannot be earned, and so it cannot be lost.</p>
         <p>I believe a good life is a devoted one: humbly in the service of the highest good. It is there, in the serving, that love shows its truth. Saint Paul calls it patient and kind (1 Corinthians 13:4). That sounds gentle, until you try it on an ordinary Tuesday.</p>
-        <p>That is why charity is the crown of life, and why everything in this house is practice in that one art: a coaching hour, a photograph of the people you love, a tool that keeps your day in order. In the dark, God forms gold. I have found that to be true, and I work from there.</p>
       </div>
     </section>
 
@@ -622,7 +621,6 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <div class="prose">
         <p>Ik geloof dat ieder mens uniek is en een waardigheid in zich draagt die gegeven is. Je kunt haar niet verdienen, en dus ook niet verliezen.</p>
         <p>Ik geloof dat een goed leven een toegewijd leven is: nederig in dienst van het hoogste goed. Juist daar, in het dienen, laat de liefde haar waarheid zien. Paulus noemt haar geduldig en vriendelijk (1 Korinti&euml;rs 13,4). Dat klinkt zacht, tot je het op een gewone dinsdag probeert.</p>
-        <p>Daarom is liefdadigheid de kroon van het leven, en daarom is alles in dit huis een oefening in die ene kunst: een uur coaching, een foto van de mensen van wie je houdt, een hulpmiddel dat je dag op orde houdt. In het donker vormt God goud. Ik heb gemerkt dat het waar is, en van daaruit werk ik.</p>
       </div>
     </section>
 
