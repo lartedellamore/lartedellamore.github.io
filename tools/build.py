@@ -7,7 +7,7 @@ import pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 EMAIL = "amore@lartedellamore.com"
 SITE = "https://lartedellamore.com"
-APP = "https://lartedellamore.github.io/illuminated-life/"
+APP = "https://app.lartedellamore.com/"
 DONATE = "https://familyofpuregrace.wixsite.com/my-site/donate"
 FOPG = "https://familyofpuregrace.wixsite.com/my-site"
 
@@ -110,7 +110,7 @@ HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <p class="eyebrow">The house</p>
       <h2 class="h2" id="i-t">Seven rooms, one door.</h2>
       <ol class="index">
-        <li><span class="n">i</span><a class="t" href="{APP}" rel="noopener">Illuminated Life</a><span class="state open">Open</span><span class="d">A rule of life across twelve fields of stewardship. No streaks, no points; the saints managed without a leaderboard.</span></li>
+        <li><span class="n">i</span><a class="t" href="{APP}" rel="noopener">Illuminated Life</a><span class="state open">Open</span><span class="d">A rule of life across eight fields, numbered 0 to 7, with the soul at the centre. No streaks, no points; the saints managed without a leaderboard.</span></li>
         <li><span class="n">ii</span><a class="t" href="coaching.html">Health and lifestyle coaching</a><span class="state open">Open</span><span class="d">One to one, online or in Amsterdam. From &euro;95 a session.</span></li>
         <li><span class="n">iii</span><a class="t" href="photography.html">Photography</a><span class="state open">Open</span><span class="d">Weddings, engagements, families and portraits. From &euro;195.</span></li>
         <li><span class="n">iv</span><a class="t" href="letter.html">The Letter</a><span class="state open">Free</span><span class="d">Once a week: one thing for the body, one for the mind, one story for the soul.</span></li>
@@ -208,7 +208,8 @@ ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Open &middot; free</p>
       <h2 class="h2" id="il-t">Illuminated Life</h2>
       <div class="prose">
-        <p>One Master entrusts one steward with twelve fields in three rings: Person, Household and World. The app keeps your rule of life, your diary and the Church&rsquo;s year. It never scores you, it forgives a missed day at once, and everything stays on your own device.</p>
+        <p>One Master entrusts one steward with eight fields, numbered 0 to 7. Soul and Holiness stands at the centre; the other seven lie in three rings: Person, Household and World. You tend one field at a time, for about ninety days.</p>
+        <p>The app keeps your rule of life, your diary and the Church&rsquo;s year, and can place your rule in your own calendar. It never scores you, a missed day is simply left unmarked, and everything stays on your own device: no account, no tracking.</p>
         <p>With it comes the book, <i>Illuminated: The Image of God, Embodied</i>.</p>
       </div>
       <div class="row"><a class="btn" href="{APP}" rel="noopener">Open Illuminated Life</a></div>
@@ -390,7 +391,7 @@ NL_HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <p class="eyebrow">Het huis</p>
       <h2 class="h2" id="i-t">Zeven kamers, &eacute;&eacute;n deur.</h2>
       <ol class="index">
-        <li><span class="n">i</span><a class="t" href="{APP}" rel="noopener">Illuminated Life</a><span class="state open">Open</span><span class="d">Een leefregel over twaalf velden van rentmeesterschap. Geen streaks, geen punten; de heiligen redden het ook zonder ranglijst. (De app is in het Engels.)</span></li>
+        <li><span class="n">i</span><a class="t" href="{APP}" rel="noopener">Illuminated Life</a><span class="state open">Open</span><span class="d">Een leefregel over acht velden, genummerd van 0 tot 7, met de ziel in het midden. Geen streaks, geen punten; de heiligen redden het ook zonder ranglijst. (De app is in het Engels.)</span></li>
         <li><span class="n">ii</span><a class="t" href="coaching.html">Gezondheids- en leefstijlcoaching</a><span class="state open">Open</span><span class="d">E&eacute;n op &eacute;&eacute;n, online of in Amsterdam. Vanaf &euro;95 per sessie.</span></li>
         <li><span class="n">iii</span><a class="t" href="photography.html">Fotografie</a><span class="state open">Open</span><span class="d">Bruiloften, verlovingen, gezinnen en portretten. Vanaf &euro;195.</span></li>
         <li><span class="n">iv</span><a class="t" href="letter.html">De Brief</a><span class="state open">Gratis</span><span class="d">Eens per week: iets voor het lichaam, iets voor de geest, een verhaal voor de ziel.</span></li>
@@ -488,7 +489,8 @@ NL_ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Open &middot; gratis</p>
       <h2 class="h2" id="il-t">Illuminated Life</h2>
       <div class="prose">
-        <p>E&eacute;n Meester vertrouwt &eacute;&eacute;n rentmeester twaalf velden toe, in drie ringen: Persoon, Huishouden en Wereld. De app bewaart je leefregel, je dagboek en het kerkelijk jaar. Ze geeft je nooit een score, vergeeft een gemiste dag meteen, en alles blijft op je eigen toestel.</p>
+        <p>E&eacute;n Meester vertrouwt &eacute;&eacute;n rentmeester acht velden toe, genummerd van 0 tot 7. Ziel en heiligheid staat in het midden; de andere zeven liggen in drie ringen: Persoon, Huishouden en Wereld. Je verzorgt &eacute;&eacute;n veld tegelijk, ongeveer negentig dagen lang.</p>
+        <p>De app bewaart je leefregel, je dagboek en het kerkelijk jaar, en kan je leefregel in je eigen agenda zetten. Ze geeft je nooit een score, een gemiste dag blijft gewoon ongemarkeerd, en alles blijft op je eigen toestel: geen account, geen tracking.</p>
         <p>Erbij hoort het boek <i>Illuminated: The Image of God, Embodied</i>. App en boek zijn in het Engels.</p>
       </div>
       <div class="row"><a class="btn" href="{APP}" rel="noopener">Open Illuminated Life</a></div>
