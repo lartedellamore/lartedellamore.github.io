@@ -331,8 +331,8 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <div class="panel">
         <p class="lede">A home for orphaned children in Bugiri, Uganda.</p>
         <div class="prose">
-          <p>Family of Pure Grace gives orphaned children care, shelter, food and schooling. I help raise funds to build a home for its 28 children, and profits from the Catholicity OS template go to the building fund.</p>
-          <p>A slogan about charity ought to cost its author something. Donations go directly to Family of Pure Grace through their own page.</p>
+          <p>Family of Pure Grace gives orphaned children care, shelter, food and schooling. I help raise funds to build a home for its 28 children.</p>
+          <p>Would you like to give to them directly? <a href="{DONATE}" rel="noopener">Click here</a>. Gifts go straight to Family of Pure Grace, through their own page.</p>
         </div>
         <div class="row"><a class="btn" href="https://familyofpuregrace.wixsite.com/my-site/donate" rel="noopener">Donate to Family of Pure Grace</a><a href="https://familyofpuregrace.wixsite.com/my-site" rel="noopener">Meet the children</a></div>
       </div>
@@ -617,8 +617,8 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <div class="panel">
         <p class="lede">Een thuis voor weeskinderen in Bugiri, Oeganda.</p>
         <div class="prose">
-          <p>Family of Pure Grace geeft weeskinderen zorg, onderdak, eten en onderwijs. Ik help geld inzamelen om een huis te bouwen voor de 28 kinderen, en de winst van de Catholicity OS-template gaat naar het bouwfonds.</p>
-          <p>Een motto over liefde hoort de schrijver ervan iets te kosten. Giften gaan rechtstreeks naar Family of Pure Grace, via hun eigen pagina.</p>
+          <p>Family of Pure Grace geeft weeskinderen zorg, onderdak, eten en onderwijs. Ik help geld inzamelen om een huis te bouwen voor de 28 kinderen.</p>
+          <p>Wil je hun graag rechtstreeks iets geven? <a href="{DONATE}" rel="noopener">Klik hier</a>. Giften gaan rechtstreeks naar Family of Pure Grace, via hun eigen pagina.</p>
         </div>
         <div class="row"><a class="btn" href="{DONATE}" rel="noopener">Doneer aan Family of Pure Grace</a><a href="{FOPG}" rel="noopener">Ontmoet de kinderen</a></div>
       </div>
