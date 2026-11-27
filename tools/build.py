@@ -117,7 +117,7 @@ HOME = f"""    <section class="crest" aria-labelledby="h-t">
         <li><span class="n">ii</span><a class="t" href="coaching.html">Health and lifestyle coaching</a><span class="state open">Open</span><span class="d">One to one, online or in Amsterdam. From &euro;95 a session.</span></li>
         <li><span class="n">iii</span><a class="t" href="photography.html">Photography</a><span class="state open">Open</span><span class="d">Weddings, engagements, families and portraits. From &euro;195.</span></li>
         <li><span class="n">iv</span><a class="t" href="letter.html">The Letter</a><span class="state open">Free</span><span class="d">Once a week: one thing for the body, one for the mind, one story for the soul.</span></li>
-        <li><span class="n">v</span><a class="t" href="atelier.html#digital">Digital products</a><span class="state">In the making</span><span class="d">Catholicity OS for Notion, and Catholic Healing Arts.</span></li>
+        <li><span class="n">v</span><a class="t" href="atelier.html#digital">Digital products</a><span class="state">In the making</span><span class="d">Catholic Healing Arts.</span></li>
         <li><span class="n">vi</span><a class="t" href="atelier.html#gifts">Clothing and art prints</a><span class="state open">Open</span><span class="d">Illuminated Heart: ethical and sustainably produced clothing. Art prints in gold fine line are in the making.</span></li>
         <li><span class="n">vii</span><a class="t" href="atelier.html#apps">Apps</a><span class="state">In the making</span><span class="d">Global Holy Rosary, Beatitude, Eternal Camino.</span></li>
       </ol>
@@ -222,7 +222,6 @@ ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">In the making</p>
       <h2 class="h2" id="d-t">Digital products</h2>
       <dl class="terms">
-        <dt>Catholicity OS</dt><dd>A Notion workspace for the whole of a Catholic life, built on the same three rings. Profits go to the building fund of Family of Pure Grace.</dd>
         <dt>Catholic Healing Arts</dt><dd>Details to follow.</dd>
       </dl>
     </section>
@@ -403,7 +402,7 @@ NL_HOME = f"""    <section class="crest" aria-labelledby="h-t">
         <li><span class="n">ii</span><a class="t" href="coaching.html">Gezondheids- en leefstijlcoaching</a><span class="state open">Open</span><span class="d">E&eacute;n op &eacute;&eacute;n, online of in Amsterdam. Vanaf &euro;95 per sessie.</span></li>
         <li><span class="n">iii</span><a class="t" href="photography.html">Fotografie</a><span class="state open">Open</span><span class="d">Bruiloften, verlovingen, gezinnen en portretten. Vanaf &euro;195.</span></li>
         <li><span class="n">iv</span><a class="t" href="letter.html">De Brief</a><span class="state open">Gratis</span><span class="d">Eens per week: iets voor het lichaam, iets voor de geest, een verhaal voor de ziel.</span></li>
-        <li><span class="n">v</span><a class="t" href="atelier.html#digital">Digitale producten</a><span class="state">In de maak</span><span class="d">Catholicity OS voor Notion, en Catholic Healing Arts.</span></li>
+        <li><span class="n">v</span><a class="t" href="atelier.html#digital">Digitale producten</a><span class="state">In de maak</span><span class="d">Catholic Healing Arts.</span></li>
         <li><span class="n">vi</span><a class="t" href="atelier.html#gifts">Kleding en kunstprints</a><span class="state open">Open</span><span class="d">Illuminated Heart: ethisch en duurzaam geproduceerde kleding. Kunstprints in een fijne gouden lijn zijn in de maak.</span></li>
         <li><span class="n">vii</span><a class="t" href="atelier.html#apps">Apps</a><span class="state">In de maak</span><span class="d">Global Holy Rosary, Beatitude, Eternal Camino.</span></li>
       </ol>
@@ -508,7 +507,6 @@ NL_ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">In de maak</p>
       <h2 class="h2" id="d-t">Digitale producten</h2>
       <dl class="terms">
-        <dt>Catholicity OS</dt><dd>Een Notion-werkruimte voor een katholiek leven in zijn geheel, gebouwd op dezelfde drie ringen. De winst gaat naar het bouwfonds van Family of Pure Grace.</dd>
         <dt>Catholic Healing Arts</dt><dd>Meer volgt.</dd>
       </dl>
     </section>
