@@ -195,6 +195,38 @@ def intake(lang="en"):
     </section>"""
 
 
+# ───────────────────────── The free guide (home page) ─────────────────────────
+# The PDF is not on the site. A visitor asks for it by email and Wietske replies with it.
+GUIDE = {
+    "en": dict(eyebrow="A gift &middot; free", title="A small guide to a whole life.",
+               lede="Eleven pages on holistic health and lifestyle: twelve virtues and what they mean, the ten things that help most, friendship and love, holy habits for an ordinary day, a short guide to choosing between a coach and a therapist, a health sudoku, and words from the saints.",
+               btn="Ask for the guide", subject="Please send me the guide",
+               body="I would like to receive A small guide to a whole life.",
+               note="You send me one email and I send the guide back, in English or Dutch. I use your address for that and nothing else."),
+    "nl": dict(eyebrow="Een geschenk &middot; gratis", title="Kleine gids voor een heel leven.",
+               lede="Elf pagina&rsquo;s over holistische gezondheid en leefstijl: twaalf deugden en wat ze betekenen, de tien dingen die het meest helpen, vriendschap en liefde, heilige gewoonten voor een gewone dag, een korte wegwijzer voor de keuze tussen coach en therapeut, een gezondheidssudoku, en woorden van de heiligen.",
+               btn="Vraag de gids aan", subject="Stuur mij de gids",
+               body="Graag ontvang ik de Kleine gids voor een heel leven.",
+               note="Je stuurt me &eacute;&eacute;n mail en ik stuur je de gids terug, in het Nederlands of Engels. Ik gebruik je adres daarvoor en voor niets anders."),
+}
+
+
+def guide(lang="en"):
+    g = GUIDE[lang]
+    from urllib.parse import quote
+    href = f"mailto:{EMAIL}?subject={quote(g['subject'])}&amp;body={quote(g['body'])}"
+    return f"""    <section class="sec" id="guide" aria-labelledby="g-t">
+      <span class="rule" aria-hidden="true"></span>
+      <div class="panel">
+        <p class="eyebrow">{g["eyebrow"]}</p>
+        <h2 class="h2" id="g-t">{g["title"]}</h2>
+        <p class="lede">{g["lede"]}</p>
+        <div class="row"><a class="btn" href="{href}">{g["btn"]}</a></div>
+        <p class="small">{g["note"]}</p>
+      </div>
+    </section>"""
+
+
 # ───────────────────────── English ─────────────────────────
 SUBSCRIBE = f"mailto:{EMAIL}?subject=Subscribe%20to%20The%20Letter"
 
@@ -228,6 +260,8 @@ HOME = f"""    <section class="crest" aria-labelledby="h-t">
         <li><span class="n">vii</span><a class="t" href="atelier.html#apps">Apps</a><span class="state">In the making</span><span class="d">Global Holy Rosary, Beatitude, Eternal Camino.</span></li>
       </ol>
     </section>
+
+{guide()}
 
 {contact("Begin with a conversation.")}"""
 
@@ -311,7 +345,7 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
 
 ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Atelier</p>
-      <h1 class="display" id="h-t">Made slowly, <em>for keeps</em>.</h1>
+      <h1 class="display" id="h-t">Made with love, to create order, <em>so that you can love in peace</em>.</h1>
       <p class="lede">Tools, prints and gifts from the same house. Two are open today. The rest are in the making, and I would sooner tell you that than pretend otherwise.</p>
     </section>
 
@@ -325,6 +359,10 @@ ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
         <p>With it comes the book, <i>Illuminated: The Image of God, Embodied</i>.</p>
       </div>
       <div class="row"><a class="btn" href="{APP}" rel="noopener">Open Illuminated Life</a></div>
+      <dl class="terms">
+        <dt>On your computer</dt><dd>Open the app in Chrome or Edge and choose the install icon in the address bar. In Safari on a Mac, choose File, then Add to Dock. It then opens in its own window, like any other program.</dd>
+        <dt>On your phone</dt><dd>Open the app in your browser, choose Share or the menu, then Add to Home Screen.</dd>
+      </dl>
     </section>
 
     <section class="sec" id="digital" aria-labelledby="d-t">
@@ -513,6 +551,8 @@ NL_HOME = f"""    <section class="crest" aria-labelledby="h-t">
       </ol>
     </section>
 
+{guide("nl")}
+
 {contact("Begin met een gesprek.", "nl")}"""
 
 NL_COACHING = f"""    <section class="sec" aria-labelledby="h-t">
@@ -595,7 +635,7 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
 
 NL_ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Atelier</p>
-      <h1 class="display" id="h-t">Met aandacht gemaakt, <em>om te bewaren</em>.</h1>
+      <h1 class="display" id="h-t">Met liefde gemaakt, om orde te scheppen, <em>zodat je in vrede kunt liefhebben</em>.</h1>
       <p class="lede">Hulpmiddelen, prints en geschenken uit hetzelfde huis. Twee ervan zijn nu open. De rest is in de maak, en dat zeg ik liever dan dat ik doe alsof.</p>
     </section>
 
@@ -609,6 +649,10 @@ NL_ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
         <p>Erbij hoort het boek <i>Illuminated: The Image of God, Embodied</i>. App en boek zijn in het Engels.</p>
       </div>
       <div class="row"><a class="btn" href="{APP}" rel="noopener">Open Illuminated Life</a></div>
+      <dl class="terms">
+        <dt>Op je computer</dt><dd>Open de app in Chrome of Edge en kies het installatie-icoon in de adresbalk. In Safari op een Mac kies je Archief en dan Zet in Dock. Daarna opent de app in een eigen venster, net als elk ander programma.</dd>
+        <dt>Op je telefoon</dt><dd>Open de app in je browser, kies Deel of het menu, en dan Zet op beginscherm.</dd>
+      </dl>
     </section>
 
     <section class="sec" id="digital" aria-labelledby="d-t">
@@ -766,13 +810,13 @@ PAGES = [
     ("index.html", "L'arte dell'amore", "Coaching, photography and tools for a life ordered to love. Amsterdam.", "L&rsquo;arte dell&rsquo;amore &nbsp;&middot;&nbsp; <b>Amsterdam</b>", HOME, "en"),
     ("coaching.html", "Coaching · L'arte dell'amore", "One-to-one holistic health and lifestyle coaching, online or in Amsterdam. From 95 euros a session.", "Coaching &nbsp;&middot;&nbsp; <b>one to one</b>", COACHING, "en"),
     ("photography.html", "Photography · L'arte dell'amore", "Wedding, engagement, family and portrait photography from Amsterdam.", "Photography &nbsp;&middot;&nbsp; <b>natural light</b>", PHOTO, "en"),
-    ("atelier.html", "Atelier · L'arte dell'amore", "Illuminated Life, digital products, apps, art prints and gifts.", "Atelier &nbsp;&middot;&nbsp; <b>made slowly</b>", ATELIER, "en"),
+    ("atelier.html", "Atelier · L'arte dell'amore", "Illuminated Life, digital products, apps, art prints and gifts.", "Atelier &nbsp;&middot;&nbsp; <b>made with love</b>", ATELIER, "en"),
     ("letter.html", "The Letter · L'arte dell'amore", "A free weekly letter for body, mind and soul.", "The Letter &nbsp;&middot;&nbsp; <b>weekly</b>", LETTER, "en"),
     ("about.html", "About · L'arte dell'amore", "Wietske, holistic health coach and photographer in Amsterdam.", "About &nbsp;&middot;&nbsp; <b>Wietske</b>", ABOUT, "en"),
     ("index.html", "L'arte dell'amore", "Coaching, fotografie en hulpmiddelen voor een leven gericht op liefde. Amsterdam.", "L&rsquo;arte dell&rsquo;amore &nbsp;&middot;&nbsp; <b>Amsterdam</b>", NL_HOME, "nl"),
     ("coaching.html", "Coaching · L'arte dell'amore", "Holistische gezondheids- en leefstijlcoaching, één op één, online of in Amsterdam. Vanaf 95 euro per sessie.", "Coaching &nbsp;&middot;&nbsp; <b>&eacute;&eacute;n op &eacute;&eacute;n</b>", NL_COACHING, "nl"),
     ("photography.html", "Fotografie · L'arte dell'amore", "Bruidsfotografie, verlovingsreportages, gezins- en portretfotografie vanuit Amsterdam.", "Fotografie &nbsp;&middot;&nbsp; <b>natuurlijk licht</b>", NL_PHOTO, "nl"),
-    ("atelier.html", "Atelier · L'arte dell'amore", "Illuminated Life, digitale producten, apps, kunstprints en geschenken.", "Atelier &nbsp;&middot;&nbsp; <b>met aandacht gemaakt</b>", NL_ATELIER, "nl"),
+    ("atelier.html", "Atelier · L'arte dell'amore", "Illuminated Life, digitale producten, apps, kunstprints en geschenken.", "Atelier &nbsp;&middot;&nbsp; <b>met liefde gemaakt</b>", NL_ATELIER, "nl"),
     ("letter.html", "De Brief · L'arte dell'amore", "Een gratis wekelijkse brief voor lichaam, geest en ziel.", "De Brief &nbsp;&middot;&nbsp; <b>wekelijks</b>", NL_LETTER, "nl"),
     ("about.html", "Over mij · L'arte dell'amore", "Wietske, holistisch gezondheidscoach en fotograaf in Amsterdam.", "Over mij &nbsp;&middot;&nbsp; <b>Wietske</b>", NL_ABOUT, "nl"),
 ]
