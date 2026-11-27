@@ -227,6 +227,35 @@ def guide(lang="en"):
     </section>"""
 
 
+# ───────────────────────── Client words (photography page) ─────────────────────────
+# Real testimonials only. Add entries as (words, name, what they do) and rebuild;
+# while both lists are empty the section does not appear on the site.
+TESTIMONIALS = {
+    "en": [],
+    "nl": [],
+}
+TESTIMONIALS_TITLE = {"en": ("In their words", "What clients say"), "nl": ("In hun woorden", "Wat klanten zeggen")}
+
+
+def testimonials(lang="en"):
+    items = TESTIMONIALS[lang]
+    if not items:
+        return ""
+    eyebrow, title = TESTIMONIALS_TITLE[lang]
+    quotes = "".join(
+        f'        <figure class="say"><blockquote>{words}</blockquote><figcaption>{name} &middot; {role}</figcaption></figure>\n'
+        for words, name, role in items)
+    return f"""    <section class="sec" id="clients" aria-labelledby="t-t">
+      <span class="rule" aria-hidden="true"></span>
+      <p class="eyebrow">{eyebrow}</p>
+      <h2 class="h2" id="t-t">{title}</h2>
+      <div class="says">
+{quotes}      </div>
+    </section>
+
+"""
+
+
 # ───────────────────────── English ─────────────────────────
 SUBSCRIBE = f"mailto:{EMAIL}?subject=Subscribe%20to%20The%20Letter"
 
@@ -342,7 +371,7 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
         <dt>Engagements</dt><dd><b>&euro;295</b> &middot; An hour or two in a place you both love. We get to know each other, you get used to the camera, and mostly there is a great deal of laughing.</dd>
         <dt>Families</dt><dd><b>&euro;325</b> &middot; At home or outdoors, also during pregnancy or with a newborn. Children do not have to sit still. Running, funny faces and muddy boots are warmly welcome.</dd>
         <dt>Portraits</dt><dd><b>&euro;195</b> &middot; A portrait in which you recognise yourself, at your best. I take my time, and after a few minutes you forget the camera is there.</dd>
-        <dt>Business portraits</dt><dd><b>&euro;245</b> &middot; Professional photographs for your work or website, in which you look like yourself and not like your passport photo.</dd>
+        <dt>Business portraits</dt><dd><b>&euro;195</b> &middot; Professional photographs for your work or website, in which you look like yourself and not like your passport photo.</dd>
       </dl>
       <p class="small">Prices are in euros and include VAT. Travel within Amsterdam is included; further afield, I agree it with you beforehand.</p>
     </section>
@@ -357,17 +386,20 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       </div>
       <ol class="steps">
         <li><b>You write to me</b><span>Tell me in a few sentences what you do and what the photographs are for.</span></li>
-        <li><b>We plan it together</b><span>We choose the place, the moment and what you wear. Calm colours nearly always work.</span></li>
+        <li><b>We plan it together</b><span>We choose the place and the moment, and you receive my styling advice: what to wear, and which colours suit your work.</span></li>
         <li><b>The shoot</b><span>I work in natural light and without posing. The first ten minutes are for getting used to the camera; after that it goes by itself.</span></li>
-        <li><b>Your photographs</b><span>You receive a selection of edited photographs, ready for your website and social media.</span></li>
+        <li><b>Your photographs</b><span>Within one week you receive a selection of edited photographs, ready for your website and social media.</span></li>
       </ol>
       <dl class="terms">
-        <dt>Business portrait</dt><dd><b>&euro;245</b> &middot; One person, on location in Amsterdam.</dd>
+        <dt>Business portrait</dt><dd><b>&euro;195</b> &middot; One person, on location in Amsterdam.</dd>
+        <dt>Styling advice</dt><dd>Included. Before the shoot I help you choose what to wear and where, so that the photographs suit you and your work.</dd>
+        <dt>Delivery</dt><dd>Your edited photographs within one week.</dd>
+        <dt>Charity</dt><dd>Ten per cent of what you pay goes to <a href="{FOPG}" rel="noopener">Family of Pure Grace</a>, a home for orphaned children in Bugiri, Uganda.</dd>
         <dt>Duos and teams</dt><dd>On request. Write to me with how many you are.</dd>
       </dl>
     </section>
 
-{contact("Tell me about your day.")}"""
+{testimonials()}{contact("Tell me about your day.")}"""
 
 ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Atelier</p>
@@ -658,7 +690,7 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
         <dt>Verlovingsreportages</dt><dd><b>&euro;295</b> &middot; Een uur of twee op een plek waar jullie graag zijn. We leren elkaar kennen, jullie wennen aan de camera, en meestal wordt er vooral veel gelachen.</dd>
         <dt>Gezinnen</dt><dd><b>&euro;325</b> &middot; Thuis of buiten, ook tijdens de zwangerschap of met een pasgeboren baby. Kinderen hoeven niet stil te zitten. Rennen, gekke bekken en modderlaarzen zijn van harte welkom.</dd>
         <dt>Portretten</dt><dd><b>&euro;195</b> &middot; Een portret waarin je jezelf herkent, op je best. Ik neem de tijd, en na een paar minuten vergeet je dat de camera er is.</dd>
-        <dt>Zakelijke portretten</dt><dd><b>&euro;245</b> &middot; Professionele foto&rsquo;s voor je werk of website, waarop je eruitziet als jezelf en niet als je pasfoto.</dd>
+        <dt>Zakelijke portretten</dt><dd><b>&euro;195</b> &middot; Professionele foto&rsquo;s voor je werk of website, waarop je eruitziet als jezelf en niet als je pasfoto.</dd>
       </dl>
       <p class="small">Prijzen in euro&rsquo;s, inclusief btw. Reiskosten binnen Amsterdam zijn inbegrepen; daarbuiten spreek ik ze vooraf met je af.</p>
     </section>
@@ -673,17 +705,20 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       </div>
       <ol class="steps">
         <li><b>Je schrijft me</b><span>Vertel in een paar zinnen wat je doet en waar je de foto&rsquo;s voor nodig hebt.</span></li>
-        <li><b>We stemmen af</b><span>Samen kiezen we de plek, het moment en wat je draagt. Rustige kleuren werken bijna altijd.</span></li>
+        <li><b>We stemmen af</b><span>Samen kiezen we de plek en het moment, en je krijgt mijn stylingadvies: wat je draagt, en welke kleuren bij je werk passen.</span></li>
         <li><b>De shoot</b><span>Ik werk met natuurlijk licht en zonder poseren. De eerste tien minuten zijn om aan de camera te wennen; daarna gaat het vanzelf.</span></li>
-        <li><b>Je foto&rsquo;s</b><span>Je ontvangt een selectie bewerkte foto&rsquo;s, klaar voor je website en sociale media.</span></li>
+        <li><b>Je foto&rsquo;s</b><span>Binnen &eacute;&eacute;n week ontvang je een selectie bewerkte foto&rsquo;s, klaar voor je website en sociale media.</span></li>
       </ol>
       <dl class="terms">
-        <dt>Zakelijk portret</dt><dd><b>&euro;245</b> &middot; E&eacute;n persoon, op locatie in Amsterdam.</dd>
+        <dt>Zakelijk portret</dt><dd><b>&euro;195</b> &middot; E&eacute;n persoon, op locatie in Amsterdam.</dd>
+        <dt>Stylingadvies</dt><dd>Inbegrepen. V&oacute;&oacute;r de shoot help ik je kiezen wat je draagt en waar, zodat de foto&rsquo;s bij jou en je werk passen.</dd>
+        <dt>Levering</dt><dd>Je bewerkte foto&rsquo;s binnen &eacute;&eacute;n week.</dd>
+        <dt>Goed doel</dt><dd>Tien procent van wat je betaalt gaat naar <a href="{FOPG}" rel="noopener">Family of Pure Grace</a>, een thuis voor weeskinderen in Bugiri, Oeganda.</dd>
         <dt>Duo&rsquo;s en teams</dt><dd>Op aanvraag. Schrijf me met hoeveel jullie zijn.</dd>
       </dl>
     </section>
 
-{contact("Vertel me over jullie dag.", "nl")}"""
+{testimonials("nl")}{contact("Vertel me over jullie dag.", "nl")}"""
 
 NL_ATELIER = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Atelier</p>
