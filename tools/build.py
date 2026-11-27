@@ -167,7 +167,7 @@ COACHING = f"""    <section class="sec" aria-labelledby="h-t">
 PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Photography</p>
       <h1 class="display" id="h-t">Capturing beauty through the <em>art</em> of photography.</h1>
-      <p class="lede">I love to photograph people as they really are. Every person is unique, and I count it a privilege to capture the love between people: between bride and groom, between parents and children, between friends. I work calmly, in natural light, and with me you do not have to pose.</p>
+      <p class="lede">People as they really are make me happy: the laugh that comes out a little too loud, the tear nobody planned, the grandfather who dozes off during the speeches. Every person is unique, and I count it a privilege to capture the love between people. I work calmly, in natural light, and you do not have to pose. Laughing is always allowed.</p>
     </section>
 
     <section class="sec" aria-labelledby="g-t">
@@ -186,11 +186,11 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="s-t">What I photograph, and what it costs</h2>
       <dl class="terms">
-        <dt>Weddings</dt><dd><b>&euro;1,950</b> &middot; I am with you the whole day, from the preparations to the last dance. Afterwards you receive the full edited gallery.</dd>
-        <dt>Engagements</dt><dd><b>&euro;295</b> &middot; An hour or two in a place that is special to you both. We get to know each other before the big day, and you get used to the camera.</dd>
-        <dt>Families</dt><dd><b>&euro;325</b> &middot; At home or outdoors, also during pregnancy or with a newborn. Children do not have to sit still; they can simply be themselves.</dd>
-        <dt>Portraits</dt><dd><b>&euro;195</b> &middot; A portrait in which you recognise yourself. I take my time, so that you feel at ease.</dd>
-        <dt>Business portraits</dt><dd><b>&euro;245</b> &middot; Professional photographs for your work or website, in which you look natural and like yourself.</dd>
+        <dt>Weddings</dt><dd><b>&euro;1,950</b> &middot; I am with you the whole day, from the nerves while getting dressed to the last dance (and yes, your uncle&rsquo;s dance moves too). Afterwards you receive the full edited gallery.</dd>
+        <dt>Engagements</dt><dd><b>&euro;295</b> &middot; An hour or two in a place you both love. We get to know each other, you get used to the camera, and mostly there is a great deal of laughing.</dd>
+        <dt>Families</dt><dd><b>&euro;325</b> &middot; At home or outdoors, also during pregnancy or with a newborn. Children do not have to sit still. Running, funny faces and muddy boots are warmly welcome.</dd>
+        <dt>Portraits</dt><dd><b>&euro;195</b> &middot; A portrait in which you recognise yourself, at your best. I take my time, and after a few minutes you forget the camera is there.</dd>
+        <dt>Business portraits</dt><dd><b>&euro;245</b> &middot; Professional photographs for your work or website, in which you look like yourself and not like your passport photo.</dd>
       </dl>
       <p class="small">Prices are in euros and include VAT. Travel within Amsterdam is included; further afield, I agree it with you beforehand.</p>
     </section>
@@ -448,7 +448,7 @@ NL_COACHING = f"""    <section class="sec" aria-labelledby="h-t">
 NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Fotografie</p>
       <h1 class="display" id="h-t">Schoonheid vastleggen met de <em>kunst</em> van de fotografie.</h1>
-      <p class="lede">Ik houd ervan om mensen te fotograferen zoals ze werkelijk zijn. Ieder mens is uniek, en ik vind het een voorrecht om de liefde tussen mensen te mogen vastleggen: tussen bruid en bruidegom, tussen ouders en kinderen, tussen vrienden. Ik werk rustig, met natuurlijk licht, en bij mij hoef je niet te poseren.</p>
+      <p class="lede">Ik word blij van mensen zoals ze werkelijk zijn: de lach die net iets te hard is, de traan die niemand had gepland, de opa die in slaap valt tijdens de speeches. Ieder mens is uniek, en ik vind het een voorrecht om de liefde tussen mensen vast te leggen. Ik werk rustig, met natuurlijk licht, en poseren hoeft niet. Lachen mag altijd.</p>
     </section>
 
     <section class="sec" aria-labelledby="g-t">
@@ -467,11 +467,11 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="s-t">Wat ik fotografeer, en wat het kost</h2>
       <dl class="terms">
-        <dt>Bruiloften</dt><dd><b>&euro;1.950</b> &middot; Ik ben de hele dag bij jullie, van de voorbereidingen tot de laatste dans. Daarna ontvangen jullie de volledige bewerkte galerij.</dd>
-        <dt>Verlovingsreportages</dt><dd><b>&euro;295</b> &middot; Een uur of twee op een plek die voor jullie bijzonder is. Zo leren we elkaar kennen v&oacute;&oacute;r de grote dag, en wennen jullie alvast aan de camera.</dd>
-        <dt>Gezinnen</dt><dd><b>&euro;325</b> &middot; Thuis of buiten, ook tijdens de zwangerschap of met een pasgeboren baby. Kinderen hoeven niet stil te zitten; ze mogen gewoon zichzelf zijn.</dd>
-        <dt>Portretten</dt><dd><b>&euro;195</b> &middot; Een portret waarin je jezelf herkent. Ik neem de tijd, zodat je je op je gemak voelt.</dd>
-        <dt>Zakelijke portretten</dt><dd><b>&euro;245</b> &middot; Professionele foto&rsquo;s voor je werk of website, waarop je er natuurlijk uitziet en jezelf blijft.</dd>
+        <dt>Bruiloften</dt><dd><b>&euro;1.950</b> &middot; Ik ben de hele dag bij jullie, van de zenuwen bij het aankleden tot de laatste dans (en ja, ook de danspasjes van je oom). Daarna ontvangen jullie de volledige bewerkte galerij.</dd>
+        <dt>Verlovingsreportages</dt><dd><b>&euro;295</b> &middot; Een uur of twee op een plek waar jullie graag zijn. We leren elkaar kennen, jullie wennen aan de camera, en meestal wordt er vooral veel gelachen.</dd>
+        <dt>Gezinnen</dt><dd><b>&euro;325</b> &middot; Thuis of buiten, ook tijdens de zwangerschap of met een pasgeboren baby. Kinderen hoeven niet stil te zitten. Rennen, gekke bekken en modderlaarzen zijn van harte welkom.</dd>
+        <dt>Portretten</dt><dd><b>&euro;195</b> &middot; Een portret waarin je jezelf herkent, op je best. Ik neem de tijd, en na een paar minuten vergeet je dat de camera er is.</dd>
+        <dt>Zakelijke portretten</dt><dd><b>&euro;245</b> &middot; Professionele foto&rsquo;s voor je werk of website, waarop je eruitziet als jezelf en niet als je pasfoto.</dd>
       </dl>
       <p class="small">Prijzen in euro&rsquo;s, inclusief btw. Reiskosten binnen Amsterdam zijn inbegrepen; daarbuiten spreek ik ze vooraf met je af.</p>
     </section>
