@@ -298,10 +298,11 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
     <section class="sec" aria-labelledby="l-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">A life in motion</p>
-      <h2 class="h2" id="l-t">Fifty-six countries, and still curious.</h2>
+      <h2 class="h2" id="l-t">Fifty-eight countries, and still learning.</h2>
       <div class="prose">
-        <p>I have travelled through more than 56 countries and photographed artists from all over the world. What I brought home is simple. People everywhere want the same few things: to be seen, to belong, and to live for something good.</p>
-        <p>I am happiest outdoors and moving. I am a ski instructor, and I love the sports that demand your whole attention: kitesurfing, surfing and trail running. The sea and the mountain are excellent teachers of humility; they do not grade on effort. They taught me what I now teach: the body is a gift to be lived in, and courage is a habit.</p>
+        <p>I have had the privilege of travelling, working and studying in 58 different countries. This beautiful adventure has made me think deeply. Why is there so much injustice in the world? What is good? What is evil? What does it mean to be a good person and to live a life of value? How do you define good? Why do I have the habits and customs I have?</p>
+        <p>One universal need I have observed is every person&rsquo;s longing to be loved and to love, by belonging somewhere and contributing something of value.</p>
+        <p>I love to move. I am a ski instructor, and I love the sports that demand your whole attention: kitesurfing, ballet, surfing and running. The sea and the mountain are excellent teachers of humility; they do not grade on effort. They taught me what I now teach: the body is a gift to be lived in, and courage is a habit.</p>
       </div>
     </section>
 
@@ -583,10 +584,11 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
     <section class="sec" aria-labelledby="l-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Een leven in beweging</p>
-      <h2 class="h2" id="l-t">Zesenvijftig landen, en nog steeds nieuwsgierig.</h2>
+      <h2 class="h2" id="l-t">Achtenvijftig landen, en nog altijd lerende.</h2>
       <div class="prose">
-        <p>Ik heb door meer dan 56 landen gereisd en kunstenaars uit de hele wereld gefotografeerd. Wat ik mee naar huis nam is eenvoudig. Mensen willen overal dezelfde paar dingen: gezien worden, ergens bij horen, en leven voor iets goeds.</p>
-        <p>Ik ben op mijn gelukkigst buiten en in beweging. Ik ben skilerares, en ik houd van de sporten die je hele aandacht vragen: kitesurfen, surfen en trailrunnen. De zee en de berg zijn uitstekende leermeesters in nederigheid; ze geven geen punten voor inzet. Ze leerden mij wat ik nu doorgeef: het lichaam is een gave om in te wonen, en moed is een gewoonte.</p>
+        <p>Ik heb het voorrecht gehad om in 58 verschillende landen te reizen, te werken en te studeren. Dit prachtige avontuur heeft me diep aan het denken gezet. Waarom bestaat er zoveel onrecht in de wereld? Wat is goed? Wat is kwaad? Wat betekent het om een goed mens te zijn en een waardevol leven te leiden? Hoe definieer je goed? Waarom heb ik de gewoonten en gebruiken die ik heb?</p>
+        <p>E&eacute;n universele behoefte die ik heb waargenomen, is het verlangen van ieder mens om geliefd te zijn en lief te hebben, door ergens bij te horen en iets van waarde bij te dragen.</p>
+        <p>Ik houd er enorm van om te bewegen. Ik ben skilerares, en ik houd van de sporten die je hele aandacht vragen: kitesurfen, ballet, surfen en hardlopen. De zee en de berg zijn uitstekende leermeesters in nederigheid; ze geven geen punten voor inzet. Ze leerden mij wat ik nu doorgeef: het lichaam is een gave om in te wonen, en moed is een gewoonte.</p>
       </div>
     </section>
 
