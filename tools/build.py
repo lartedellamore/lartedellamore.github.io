@@ -576,7 +576,7 @@ NL_LETTER = f"""    <section class="sec" aria-labelledby="h-t">
 NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Over mij</p>
       <h1 class="display" id="h-t">De kunst van de <em>liefde</em>, in de praktijk.</h1>
-      <p class="lede">Ik ben Wietske: gezondheids- en leefstijlcoach, fotograaf, en levenslang leerling van het menselijk hart. Ik ben niet af, en dat ben ik als goed nieuws gaan zien.</p>
+      <p class="lede">Welkom. Ik ben Wietske: gezondheids- en leefstijlcoach, fotograaf en een avontuurlijke levenslange leerling van het menselijke hart en het grote mysterie van het leven en de liefde. Ik zie het leven als een pelgrimage die ons uitnodigt te volmaken in de waarheid van de liefde.</p>
       <figure class="portrait"><img src="../assets/wietske-2.webp" width="900" height="1491" alt="Wietske, lachend, in een witte kanten blouse."></figure>
     </section>
 
