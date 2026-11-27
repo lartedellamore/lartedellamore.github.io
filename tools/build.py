@@ -341,7 +341,7 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="b-t">What I believe</h2>
       <div class="prose">
-        <p>I believe that every person is unique and carries a dignity that is given and cannot be earned. I believe that a good life is one in which a person devotes themselves to humble service of the highest good, in which the truth of love reveals itself.</p>
+        <p>I believe every person is unique and carries a dignity that is given. It cannot be earned, and so it cannot be lost. I believe a good life is a devoted one: humbly in the service of the highest good. It is there, in the serving, that love shows its truth.</p>
         <p>Charity is the crown of that life. Everything made in this house is meant to help someone love a little better: a coaching hour, a photograph of the people you love, a tool that keeps your day in order. In the dark, God forms gold. I have found that to be true, and I work from there.</p>
       </div>
     </section>
@@ -626,7 +626,7 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="b-t">Wat ik geloof</h2>
       <div class="prose">
-        <p>Ik geloof dat ieder mens uniek is en een waardigheid in zich draagt die gegeven is en niet te verdienen valt. Ik geloof dat een goed leven een leven is waarin iemand zich toewijdt aan nederige dienstbaarheid aan het hoogste goed, waarin de waarheid van de liefde zich openbaart.</p>
+        <p>Ik geloof dat ieder mens uniek is en een waardigheid in zich draagt die gegeven is. Je kunt haar niet verdienen, en dus ook niet verliezen. Ik geloof dat een goed leven een toegewijd leven is: nederig in dienst van het hoogste goed. Juist daar, in het dienen, laat de liefde haar waarheid zien.</p>
         <p>Liefdadigheid is de kroon van dat leven. Alles wat in dit huis gemaakt wordt, wil iemand helpen een beetje beter lief te hebben: een uur coaching, een foto van de mensen van wie je houdt, een hulpmiddel dat je dag op orde houdt. In het donker vormt God goud. Ik heb gemerkt dat het waar is, en van daaruit werk ik.</p>
       </div>
     </section>
