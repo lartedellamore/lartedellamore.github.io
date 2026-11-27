@@ -186,7 +186,7 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="s-t">What I photograph, and what it costs</h2>
       <dl class="terms">
-        <dt>Weddings</dt><dd><b>&euro;1,950</b> &middot; I am with you the whole day, from the nerves while getting dressed to the last dance (and yes, your uncle&rsquo;s dance moves too). Afterwards you receive the full edited gallery.</dd>
+        <dt>Weddings</dt><dd><b>&euro;1,950</b> &middot; I am with you the whole day, from the nerves while getting dressed to the last dance. Afterwards you receive the full edited gallery.</dd>
         <dt>Engagements</dt><dd><b>&euro;295</b> &middot; An hour or two in a place you both love. We get to know each other, you get used to the camera, and mostly there is a great deal of laughing.</dd>
         <dt>Families</dt><dd><b>&euro;325</b> &middot; At home or outdoors, also during pregnancy or with a newborn. Children do not have to sit still. Running, funny faces and muddy boots are warmly welcome.</dd>
         <dt>Portraits</dt><dd><b>&euro;195</b> &middot; A portrait in which you recognise yourself, at your best. I take my time, and after a few minutes you forget the camera is there.</dd>
@@ -467,7 +467,7 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="s-t">Wat ik fotografeer, en wat het kost</h2>
       <dl class="terms">
-        <dt>Bruiloften</dt><dd><b>&euro;1.950</b> &middot; Ik ben de hele dag bij jullie, van de zenuwen bij het aankleden tot de laatste dans (en ja, ook de danspasjes van je oom). Daarna ontvangen jullie de volledige bewerkte galerij.</dd>
+        <dt>Bruiloften</dt><dd><b>&euro;1.950</b> &middot; Ik ben de hele dag bij jullie, van de zenuwen bij het aankleden tot de laatste dans. Daarna ontvangen jullie de volledige bewerkte galerij.</dd>
         <dt>Verlovingsreportages</dt><dd><b>&euro;295</b> &middot; Een uur of twee op een plek waar jullie graag zijn. We leren elkaar kennen, jullie wennen aan de camera, en meestal wordt er vooral veel gelachen.</dd>
         <dt>Gezinnen</dt><dd><b>&euro;325</b> &middot; Thuis of buiten, ook tijdens de zwangerschap of met een pasgeboren baby. Kinderen hoeven niet stil te zitten. Rennen, gekke bekken en modderlaarzen zijn van harte welkom.</dd>
         <dt>Portretten</dt><dd><b>&euro;195</b> &middot; Een portret waarin je jezelf herkent, op je best. Ik neem de tijd, en na een paar minuten vergeet je dat de camera er is.</dd>
