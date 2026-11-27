@@ -305,7 +305,7 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
     <section class="sec" aria-labelledby="w-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Work and study</p>
-      <h2 class="h2" id="w-t">Close to people, in their own homes.</h2>
+      <h2 class="h2" id="w-t">The wonderful gift of family, which we so often take for granted.</h2>
       <div class="prose">
         <p>Over the years I have worked for more than 35 families, many of them high-profile. Inside a household you learn how a life really runs: its rhythms, its strains, and the quiet things that hold it together. You also learn discretion, which is love with its mouth closed.</p>
       </div>
@@ -586,7 +586,7 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
     <section class="sec" aria-labelledby="w-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Werk en studie</p>
-      <h2 class="h2" id="w-t">Dicht bij mensen, in hun eigen huis.</h2>
+      <h2 class="h2" id="w-t">Het wonderlijke geschenk van familie, dat we vaak als vanzelfsprekend beschouwen.</h2>
       <div class="prose">
         <p>Door de jaren heen heb ik voor meer dan 35 gezinnen gewerkt, veelal vooraanstaande. Binnen een huishouden leer je hoe een leven werkelijk loopt: zijn ritmes, zijn spanningen, en de stille dingen die het bijeenhouden. Je leert er ook discretie, en dat is liefde met de mond dicht.</p>
       </div>
