@@ -11,6 +11,10 @@ APP = "https://lartedellamore.github.io/illuminated-life/"
 DONATE = "https://familyofpuregrace.wixsite.com/my-site/donate"
 FOPG = "https://familyofpuregrace.wixsite.com/my-site"
 
+# The Letter is parked (option E). Its words stay below, untouched.
+# To bring it back: set SHOW_LETTER = True, run this script, commit.
+SHOW_LETTER = False
+
 SLUGS = ["index.html", "coaching.html", "photography.html", "atelier.html", "letter.html", "about.html"]
 T = {
     "en": dict(nav=["The house", "Coaching", "Photography", "Atelier", "The Letter", "About"],
@@ -29,7 +33,8 @@ def page(slug, title, desc, rail, body, lang="en"):
     up = "" if lang == "en" else "../"          # path back to the site root
     other = ("nl/" + slug) if lang == "en" else ("../" + slug)
     nav = "".join(
-        f'<a href="{h}"{" aria-current=\"page\"" if h == slug else ""}>{n}</a>' for h, n in zip(SLUGS, t["nav"]))
+        f'<a href="{h}"{" aria-current=\"page\"" if h == slug else ""}>{n}</a>' for h, n in zip(SLUGS, t["nav"])
+        if SHOW_LETTER or h != "letter.html")
     tail = "" if slug == "index.html" else slug
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -665,9 +670,25 @@ PAGES = [
     ("about.html", "Over mij · L'arte dell'amore", "Wietske, holistisch gezondheidscoach en fotograaf in Amsterdam.", "Over mij &nbsp;&middot;&nbsp; <b>Wietske</b>", NL_ABOUT, "nl"),
 ]
 
+
+
+def without_letter(home):
+    """The home page with the Letter's room taken out and the rooms renumbered."""
+    home = re.sub(r'\n *<li><span class="n">iv</span><a class="t" href="letter\.html">.*?</li>', "", home)
+    for old, new in (("v", "iv"), ("vi", "v"), ("vii", "vi")):
+        home = home.replace(f'<span class="n">{old}</span>', f'<span class="n">{new}</span>')
+    return home.replace("Seven rooms", "Six rooms").replace("Zeven kamers", "Zes kamers")
+
+
 (ROOT / "nl").mkdir(exist_ok=True)
 for slug, title, desc, rail, body, lang in PAGES:
     out = ROOT / slug if lang == "en" else ROOT / "nl" / slug
+    if not SHOW_LETTER:
+        if slug == "letter.html":
+            out.unlink(missing_ok=True)
+            continue
+        if slug == "index.html":
+            body = without_letter(body)
     out.write_text(page(slug, title, desc, rail, body, lang), encoding="utf-8")
 
 # A body-only copy of the home page with the stylesheet inlined, for previewing outside GitHub.
