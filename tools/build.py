@@ -507,7 +507,7 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">About</p>
       <h1 class="display" id="h-t">The art of <em>love</em>, practised.</h1>
       <p class="lede">Welcome. I am Wietske: a health and lifestyle coach, a photographer, and an adventurous lifelong student of the science of psychology, theology and philosophy. I see life as a pilgrimage that invites us to be perfected in the wise truth of love, which creates structure, order and harmony.</p>
-      <figure class="portrait"><img src="assets/wietske-2.webp" width="900" height="1491" alt="Wietske, smiling, in a white lace blouse."></figure>
+      <figure class="portrait"><img src="assets/wietske-3.webp" width="900" height="1125" alt="Wietske, in a cream crochet knit and white flower earrings, against a light blue background."></figure>
     </section>
 
     <section class="sec" aria-labelledby="l-t">
@@ -836,7 +836,7 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="eyebrow">Over mij</p>
       <h1 class="display" id="h-t">De kunst van de <em>liefde</em>, in de praktijk.</h1>
       <p class="lede">Welkom. Ik ben Wietske: gezondheids- en leefstijlcoach, fotograaf en een avontuurlijke, levenslange leerling van de wetenschap van de psychologie, de theologie en de filosofie. Ik zie het leven als een pelgrimage die ons uitnodigt volmaakt te worden in de wijze waarheid van de liefde, die structuur, orde en harmonie schept.</p>
-      <figure class="portrait"><img src="../assets/wietske-2.webp" width="900" height="1491" alt="Wietske, lachend, in een witte kanten blouse."></figure>
+      <figure class="portrait"><img src="../assets/wietske-3.webp" width="900" height="1125" alt="Wietske, in een cr&egrave;mekleurige gehaakte trui met witte bloemoorbellen, tegen een lichtblauwe achtergrond."></figure>
     </section>
 
     <section class="sec" aria-labelledby="l-t">
