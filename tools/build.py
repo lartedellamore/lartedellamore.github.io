@@ -359,8 +359,18 @@ PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
         <div class="mount"><img src="assets/photos/bruiloft-07-gevel.jpg" alt="A small bride and groom dancing before the tall facade of a basilica." width="1200" height="1500" loading="lazy"></div>
         <div class="mount"><img src="assets/photos/bruiloft-09-ringen.jpg" alt="Two hands laid over each other, each with a gold wedding ring." width="1200" height="1500" loading="lazy"></div>
         <div class="mount"><img src="assets/photos/bruiloft-10-schoenen.jpg" alt="A bride holding a pair of red shoes beside her white dress." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount wide"><img src="assets/photos/bruiloft-b1-kerkzaal.jpg" alt="A bride and groom on opposite sides of a church gallery, a brass chandelier between them." width="1728" height="1152" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-b2-kerkje.jpg" alt="A bride and groom standing small beside a brick church under a blue sky." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-b3-bloemen.jpg" alt="A bride and groom smiling at each other behind a mass of wild flowers." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-b4-raam.jpg" alt="A bride with a bright bouquet, looking up towards a tall window." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-b5-tuin.jpg" alt="A bride and groom walking through an autumn garden, her veil in the wind." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount wide"><img src="assets/photos/bruiloft-c1-altaar.jpg" alt="A bride and groom kneeling before a gilded altarpiece." width="1785" height="1190" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-c2-sluier.jpg" alt="A bride in a lace mantilla, looking down at her bouquet." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-c3-spiegel.jpg" alt="A bride putting on her lipstick in front of a mirror." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-c4-boeket.jpg" alt="Hands tying the ribbon of a white bridal bouquet." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="assets/photos/bruiloft-c5-deur.jpg" alt="A bride and groom laughing together at a church door." width="1191" height="1489" loading="lazy"></div>
       </div>
-      <p class="small">From one wedding. Engagements, families and portraits will follow.</p>
+      <p class="small">From three weddings. Engagements, families and portraits will follow.</p>
     </section>
 
     <section class="sec" aria-labelledby="s-t">
@@ -678,8 +688,18 @@ NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
         <div class="mount"><img src="../assets/photos/bruiloft-07-gevel.jpg" alt="Een klein bruidspaar dat danst voor de hoge gevel van een basiliek." width="1200" height="1500" loading="lazy"></div>
         <div class="mount"><img src="../assets/photos/bruiloft-09-ringen.jpg" alt="Twee handen over elkaar, elk met een gouden trouwring." width="1200" height="1500" loading="lazy"></div>
         <div class="mount"><img src="../assets/photos/bruiloft-10-schoenen.jpg" alt="Een bruid met een paar rode schoenen in de hand, naast haar witte jurk." width="1200" height="1500" loading="lazy"></div>
+        <div class="mount wide"><img src="../assets/photos/bruiloft-b1-kerkzaal.jpg" alt="Een bruid en bruidegom aan weerszijden van een kerkgalerij, met een koperen kroonluchter ertussen." width="1728" height="1152" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-b2-kerkje.jpg" alt="Een bruidspaar, klein naast een bakstenen kerk onder een blauwe lucht." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-b3-bloemen.jpg" alt="Een bruidspaar dat elkaar toelacht achter een zee van wilde bloemen." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-b4-raam.jpg" alt="Een bruid met een kleurig boeket die opkijkt naar een hoog raam." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-b5-tuin.jpg" alt="Een bruidspaar dat door een herfsttuin loopt, haar sluier in de wind." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount wide"><img src="../assets/photos/bruiloft-c1-altaar.jpg" alt="Een bruidspaar geknield voor een verguld altaarstuk." width="1785" height="1190" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-c2-sluier.jpg" alt="Een bruid met een kanten mantilla die naar haar boeket kijkt." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-c3-spiegel.jpg" alt="Een bruid die haar lippenstift opdoet voor een spiegel." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-c4-boeket.jpg" alt="Handen die het lint van een wit bruidsboeket strikken." width="1152" height="1440" loading="lazy"></div>
+        <div class="mount"><img src="../assets/photos/bruiloft-c5-deur.jpg" alt="Een bruidspaar dat samen lacht bij een kerkdeur." width="1191" height="1489" loading="lazy"></div>
       </div>
-      <p class="small">Uit &eacute;&eacute;n bruiloft. Verlovingen, gezinnen en portretten volgen.</p>
+      <p class="small">Uit drie bruiloften. Verlovingen, gezinnen en portretten volgen.</p>
     </section>
 
     <section class="sec" aria-labelledby="s-t">
