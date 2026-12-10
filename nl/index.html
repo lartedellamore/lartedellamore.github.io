@@ -14,8 +14,23 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="../assets/crest-small.png">
 <link rel="stylesheet" href="../css/site.css">
+<script>try{if(!sessionStorage.getItem("lda-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("intro-on")}}catch(e){}</script>
 </head>
 <body>
+<div class="intro" id="intro">
+  <img src="../assets/crest-small.png" alt="" width="360" height="476">
+  <button type="button" class="intro-skip" id="intro-skip">Overslaan</button>
+</div>
+<script>
+(function () {
+  var root = document.documentElement, el = document.getElementById("intro");
+  if (!root.classList.contains("intro-on")) return;
+  function end() { root.classList.remove("intro-on"); try { sessionStorage.setItem("lda-intro", "1"); } catch (e) {} }
+  el.addEventListener("click", end);
+  el.addEventListener("animationend", function (e) { if (e.animationName === "intro-out") end(); });
+  document.addEventListener("keydown", end, { once: true });
+})();
+</script>
 <a class="skip" href="#main">Ga naar de tekst</a>
 <div class="wrap">
 <header class="top">

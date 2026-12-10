@@ -28,7 +28,59 @@ T = {
 }
 
 
+# ───────────────────────── The portfolio opening (photography page) ─────────────────────────
+# Her name large, her portrait in a gold-lined frame over it, a strip of photographs beneath.
+STRIP = [("bruiloft-03-bibliotheek.jpg", "A bride and groom laughing in front of a wall of books.", "Een bruidspaar dat lacht voor een wand vol boeken."),
+         ("bruiloft-b3-bloemen.jpg", "A bride and groom smiling behind wild flowers.", "Een bruidspaar dat lacht achter wilde bloemen."),
+         ("bruiloft-c3-spiegel.jpg", "A bride putting on lipstick in front of a mirror.", "Een bruid die lippenstift opdoet voor de spiegel."),
+         ("bruiloft-05-regen.jpg", "A bride and groom under clear umbrellas on wet cobblestones.", "Een bruidspaar onder doorzichtige paraplu's op natte keien."),
+         ("bruiloft-b5-tuin.jpg", "A bride and groom in an autumn garden, her veil in the wind.", "Een bruidspaar in een herfsttuin, haar sluier in de wind.")]
+
+
+def hero(lang="en"):
+    up = "" if lang == "en" else "../"
+    eyebrow = "Photography &middot; Amsterdam" if lang == "en" else "Fotografie &middot; Amsterdam"
+    alt = ("Wietske, in a cream crochet knit, against a light blue background." if lang == "en"
+           else "Wietske, in een cr&egrave;me gehaakte trui, tegen een lichtblauwe achtergrond.")
+    imgs = "".join(f'<img src="{up}assets/photos/{f}" alt="{en if lang == "en" else nl}" width="1200" height="1500" loading="lazy">'
+                   for f, en, nl in STRIP)
+    return f"""<section class="hero" aria-labelledby="h-t">
+  <p class="eyebrow">{eyebrow}</p>
+  <h1 class="hero-name" id="h-t"><span>Wietske</span> <em>Hoencamp</em></h1>
+  <figure class="hero-portrait"><img src="{up}assets/wietske-3.webp" alt="{alt}" width="900" height="1125"></figure>
+  <div class="hero-strip">{imgs}</div>
+</section>"""
+
+
+# ───────────────────────── The opening (home page only) ─────────────────────────
+# The crest alone on a pale sky for about three seconds, once per visit. A click, a key or
+# the Skip button ends it. Not shown with reduced motion, and never without JavaScript.
+INTRO_HEAD = """<script>try{if(!sessionStorage.getItem("lda-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("intro-on")}}catch(e){}</script>"""
+
+
+def intro(lang="en"):
+    up = "" if lang == "en" else "../"
+    skip = "Skip" if lang == "en" else "Overslaan"
+    return f"""<div class="intro" id="intro">
+  <img src="{up}assets/crest-small.png" alt="" width="360" height="476">
+  <button type="button" class="intro-skip" id="intro-skip">{skip}</button>
+</div>
+<script>
+(function () {{
+  var root = document.documentElement, el = document.getElementById("intro");
+  if (!root.classList.contains("intro-on")) return;
+  function end() {{ root.classList.remove("intro-on"); try {{ sessionStorage.setItem("lda-intro", "1"); }} catch (e) {{}} }}
+  el.addEventListener("click", end);
+  el.addEventListener("animationend", function (e) {{ if (e.animationName === "intro-out") end(); }});
+  document.addEventListener("keydown", end, {{ once: true }});
+}})();
+</script>
+"""
+
+
 def page(slug, title, desc, rail, body, lang="en"):
+    hero = HEROES.get(slug, {}).get(lang, "")
+    home = slug == "index.html"
     t = T[lang]
     up = "" if lang == "en" else "../"          # path back to the site root
     other = ("nl/" + slug) if lang == "en" else ("../" + slug)
@@ -52,20 +104,28 @@ def page(slug, title, desc, rail, body, lang="en"):
 <meta property="og:type" content="website">
 <link rel="icon" href="{up}assets/crest-small.png">
 <link rel="stylesheet" href="{up}css/site.css">
-</head>
+{INTRO_HEAD + chr(10) if home else ""}</head>
 <body>
-<a class="skip" href="#main">{t["skip"]}</a>
+{intro(lang) if home else ""}<a class="skip" href="#main">{t["skip"]}</a>
 <div class="wrap">
 <header class="top">
   <a class="mark" href="index.html"><img src="{up}assets/crest-small.png" alt="" width="360" height="476">L&rsquo;arte dell&rsquo;amore</a>
   <nav aria-label="{t["pages"]}">{nav}<a class="lang" href="{other}" lang="{t["other_code"]}" hreflang="{t["other_code"]}">{t["other"]}</a></nav>
 </header>
+{f"""<main id="main">
+{hero}
 <div class="page">
+  <p class="rail">{rail}</p>
+  <div class="col">
+{body}
+  </div>
+</div>
+</main>""" if hero else f"""<div class="page">
   <p class="rail">{rail}</p>
   <main class="col" id="main">
 {body}
   </main>
-</div>
+</div>"""}
 <footer class="foot">
   <span>L&rsquo;arte dell&rsquo;amore &middot; Amsterdam &middot; {t["foot"]}</span>
   <nav aria-label="{t["footer"]}"><a href="mailto:{EMAIL}">{EMAIL}</a><a href="about.html#contact">{t["contact"]}</a><a href="{APP}" rel="noopener">Illuminated Life</a></nav>
@@ -339,9 +399,8 @@ COACHING = f"""    <section class="sec" aria-labelledby="h-t">
 
 {contact("Tell me where you are.")}"""
 
-PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
-      <p class="eyebrow">Photography</p>
-      <h1 class="display" id="h-t">Capturing beauty through the <em>art</em> of photography.</h1>
+PHOTO = f"""    <section class="sec" aria-labelledby="p-t">
+      <h2 class="h2" id="p-t">Capturing beauty through the <em>art</em> of photography.</h2>
       <p class="lede">People as they really are make me happy: the laugh that comes out a little too loud, the tear nobody planned, the grandfather who dozes off during the speeches. Every person is unique, and I count it a privilege to capture the love between people. I work calmly, in natural light, and you do not have to pose. Laughing is always allowed.</p>
     </section>
 
@@ -668,9 +727,8 @@ NL_COACHING = f"""    <section class="sec" aria-labelledby="h-t">
 
 {contact("Vertel me waar je staat.", "nl")}"""
 
-NL_PHOTO = f"""    <section class="sec" aria-labelledby="h-t">
-      <p class="eyebrow">Fotografie</p>
-      <h1 class="display" id="h-t">Schoonheid vastleggen met de <em>kunst</em> van de fotografie.</h1>
+NL_PHOTO = f"""    <section class="sec" aria-labelledby="p-t">
+      <h2 class="h2" id="p-t">Schoonheid vastleggen met de <em>kunst</em> van de fotografie.</h2>
       <p class="lede">Ik word blij van mensen zoals ze werkelijk zijn: de lach die net iets te hard is, de traan die niemand had gepland, de opa die in slaap valt tijdens de speeches. Ieder mens is uniek, en ik vind het een voorrecht om de liefde tussen mensen vast te leggen. Ik werk rustig, met natuurlijk licht, en poseren hoeft niet. Lachen mag altijd.</p>
     </section>
 
@@ -937,6 +995,8 @@ def without_letter(home):
         home = home.replace(f'<span class="n">{old}</span>', f'<span class="n">{new}</span>')
     return home.replace("Seven rooms", "Six rooms").replace("Zeven kamers", "Zes kamers")
 
+
+HEROES = {"photography.html": {"en": hero("en"), "nl": hero("nl")}}
 
 (ROOT / "nl").mkdir(exist_ok=True)
 for slug, title, desc, rail, body, lang in PAGES:
