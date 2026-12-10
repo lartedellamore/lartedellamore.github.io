@@ -28,7 +28,7 @@ T = {
 }
 
 
-def page(slug, title, desc, rail, body, lang="en"):
+def page(slug, title, desc, rail, body, lang="en", hero=""):
     t = T[lang]
     up = "" if lang == "en" else "../"          # path back to the site root
     other = ("nl/" + slug) if lang == "en" else ("../" + slug)
@@ -60,6 +60,8 @@ def page(slug, title, desc, rail, body, lang="en"):
   <a class="mark" href="index.html"><img src="{up}assets/crest-small.png" alt="" width="360" height="476">L&rsquo;arte dell&rsquo;amore</a>
   <nav aria-label="{t["pages"]}">{nav}<a class="lang" href="{other}" lang="{t["other_code"]}" hreflang="{t["other_code"]}">{t["other"]}</a></nav>
 </header>
+</div>
+{hero}<div class="wrap">
 <div class="page">
   <p class="rail">{rail}</p>
   <main class="col" id="main">
@@ -71,6 +73,7 @@ def page(slug, title, desc, rail, body, lang="en"):
   <nav aria-label="{t["footer"]}"><a href="mailto:{EMAIL}">{EMAIL}</a><a href="about.html#contact">{t["contact"]}</a><a href="{APP}" rel="noopener">Illuminated Life</a></nav>
 </footer>
 </div>
+{f'<script src="{up}js/home.js" defer></script>' if hero else ""}
 </body>
 </html>
 """
@@ -256,16 +259,81 @@ def testimonials(lang="en"):
 """
 
 
+# ───────────────────────── The home page's opening ─────────────────────────
+# A gold line draws an arched window, a photograph fills it, and the window opens onto
+# a tunnel of framed photographs on clouds. Plays once per visit, can be skipped, and is
+# left out entirely for visitors who ask their device for less motion. Behaviour: js/home.js.
+HERO = {
+    "en": dict(eyebrow="Amsterdam &middot; coaching, photography, and things made by hand and by code",
+               title="Charity is the <em>crown</em> of life.",
+               lede="L&rsquo;arte dell&rsquo;amore is a small house with a large hope: that you may see your life whole, and learn to spend it on love. I am still learning this myself, which is why the door is open.",
+               enter="Step inside", skip="Skip", motto="Charity is the crown of life"),
+    "nl": dict(eyebrow="Amsterdam &middot; coaching, fotografie, en dingen die met de hand en met code zijn gemaakt",
+               title="Liefdadigheid is de <em>kroon</em> van het leven.",
+               lede="L&rsquo;arte dell&rsquo;amore is een klein huis met een grote hoop: dat je je leven als &eacute;&eacute;n geheel mag zien, en het leert besteden aan de liefde. Ik leer dat zelf ook nog, en daarom staat de deur open.",
+               enter="Stap binnen", skip="Overslaan", motto="Liefdadigheid is de kroon van het leven"),
+}
+TUNNEL = ["bruiloft-01-basiliek", "bruiloft-02-bruid", "bruiloft-03-bibliotheek", "bruiloft-04-sluier", "bruiloft-05-regen",
+          "bruiloft-06-boeket", "bruiloft-07-gevel", "bruiloft-08-raam", "bruiloft-09-ringen", "bruiloft-10-schoenen",
+          "bruiloft-b1-kerkzaal", "bruiloft-b2-kerkje", "bruiloft-b3-bloemen", "bruiloft-b4-raam", "bruiloft-b5-tuin",
+          "bruiloft-c1-altaar", "bruiloft-c2-sluier", "bruiloft-c3-spiegel", "bruiloft-c4-boeket", "bruiloft-c5-deur"]
+
+
+def hero(lang="en"):
+    h, up = HERO[lang], ("" if lang == "en" else "../")
+    photos = ",".join(f"{up}assets/photos/thumbs/{n}.jpg" for n in TUNNEL)
+    arch = "M20 290 V110 Q20 30 100 10 Q180 30 180 110 V290 Z"
+    return f"""<div class="intro" id="intro" hidden>
+  <svg class="intro-arch" viewBox="0 0 200 300" aria-hidden="true">
+    <defs><clipPath id="intro-win"><path d="{arch}"/></clipPath></defs>
+    <image class="intro-ph" href="{up}assets/photos/thumbs/intro-basiliek.jpg" x="-60" y="0" width="320" height="300" preserveAspectRatio="xMidYMid slice" clip-path="url(#intro-win)"/>
+    <path class="intro-ln" d="{arch}"/>
+    <path class="intro-ln intro-ln2" d="M10 296 V108 Q10 22 100 2 Q190 22 190 108 V296"/>
+  </svg>
+  <p class="intro-nm" aria-hidden="true">L&rsquo;arte dell&rsquo;amore<small>{h["motto"]}</small></p>
+  <button class="intro-skip" type="button">{h["skip"]}</button>
+</div>
+<section class="tunnel" aria-labelledby="h-t">
+  <div class="tube" id="tube" data-photos="{photos}" aria-hidden="true"></div>
+  <div class="tunnel-text">
+    <p class="eyebrow">{h["eyebrow"]}</p>
+    <h1 class="display" id="h-t">{h["title"]}</h1>
+    <p class="lede">{h["lede"]}</p>
+    <p><a class="btn" href="#i-t">{h["enter"]}</a></p>
+  </div>
+</section>
+"""
+
+
+# Each room on the home page gets a framed photograph: it follows the cursor on a computer
+# and sits beside the line as a small thumbnail on a phone.
+ROOM_PHOTOS = {
+    APP: "assets/photos/thumbs/bruiloft-03-bibliotheek.jpg",
+    "coaching.html": "assets/photos/thumbs/wietske-2.jpg",
+    "photography.html": "assets/photos/thumbs/bruiloft-01-basiliek.jpg",
+    "letter.html": "assets/photos/thumbs/bruiloft-c5-deur.jpg",
+    "atelier.html#digital": "assets/photos/thumbs/bruiloft-c3-spiegel.jpg",
+    "atelier.html#gifts": "assets/crest-small.png",
+    "atelier.html#apps": "assets/photos/thumbs/bruiloft-b2-kerkje.jpg",
+}
+
+
+def with_previews(body, lang="en"):
+    up = "" if lang == "en" else "../"
+    def add(m):
+        src = ROOM_PHOTOS.get(m.group(2))
+        if not src:
+            return m.group(0)
+        src = up + src
+        li = m.group(0).replace("<li>", f'<li data-img="{src}">', 1)
+        return li.replace('</span><span class="d">', f'</span><img class="th" src="{src}" alt="" loading="lazy" width="64" height="80"><span class="d">', 1)
+    return re.sub(r'<li>(<span class="n">[ivx]+</span>)<a class="t" href="([^"]+)".*?</li>', add, body)
+
+
 # ───────────────────────── English ─────────────────────────
 SUBSCRIBE = f"mailto:{EMAIL}?subject=Subscribe%20to%20The%20Letter"
 
-HOME = f"""    <section class="crest" aria-labelledby="h-t">
-      <p class="eyebrow">Amsterdam &middot; coaching, photography, and things made by hand and by code</p>
-      <h1 class="display" id="h-t">Charity is the <em>crown</em> of life.</h1>
-      <p class="lede">L&rsquo;arte dell&rsquo;amore is a small house with a large hope: that you may see your life whole, and learn to spend it on love. I am still learning this myself, which is why the door is open.</p>
-    </section>
-
-    <section class="sec" aria-labelledby="m-t">
+HOME = f"""    <section class="sec" aria-labelledby="m-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Mission</p>
       <h2 class="h2" id="m-t">To order the whole of life to love.</h2>
@@ -588,13 +656,7 @@ ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
 # ───────────────────────── Nederlands ─────────────────────────
 ABONNEER = f"mailto:{EMAIL}?subject=Aanmelden%20voor%20De%20Brief"
 
-NL_HOME = f"""    <section class="crest" aria-labelledby="h-t">
-      <p class="eyebrow">Amsterdam &middot; coaching, fotografie, en dingen die met de hand en met code zijn gemaakt</p>
-      <h1 class="display" id="h-t">Liefdadigheid is de <em>kroon</em> van het leven.</h1>
-      <p class="lede">L&rsquo;arte dell&rsquo;amore is een klein huis met een grote hoop: dat je je leven als &eacute;&eacute;n geheel mag zien, en het leert besteden aan de liefde. Ik leer dat zelf ook nog, en daarom staat de deur open.</p>
-    </section>
-
-    <section class="sec" aria-labelledby="m-t">
+NL_HOME = f"""    <section class="sec" aria-labelledby="m-t">
       <span class="rule" aria-hidden="true"></span>
       <p class="eyebrow">Missie</p>
       <h2 class="h2" id="m-t">Het hele leven richten op de liefde.</h2>
@@ -947,7 +1009,11 @@ for slug, title, desc, rail, body, lang in PAGES:
             continue
         if slug == "index.html":
             body = without_letter(body)
-    out.write_text(page(slug, title, desc, rail, body, lang), encoding="utf-8")
+    extra = {}
+    if slug == "index.html":
+        body = with_previews(body, lang)
+        extra["hero"] = hero(lang)
+    out.write_text(page(slug, title, desc, rail, body, lang, **extra), encoding="utf-8")
 
 # A body-only copy of the home page with the stylesheet inlined, for previewing outside GitHub.
 css = (ROOT / "css/site.css").read_text(encoding="utf-8").replace('url("../assets/', 'url("assets/')
