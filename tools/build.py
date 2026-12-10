@@ -55,7 +55,7 @@ def hero(lang="en"):
 # ───────────────────────── The opening (home page only) ─────────────────────────
 # The crest alone on a pale sky for about three seconds, once per visit. A click, a key or
 # the Skip button ends it. Not shown with reduced motion, and never without JavaScript.
-INTRO_HEAD = """<script>try{if(!sessionStorage.getItem("lda-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("intro-on")}}catch(e){}</script>"""
+INTRO_HEAD = """<script>(function(){var seen=false;try{seen=!!sessionStorage.getItem("lda-intro")}catch(e){}if(!seen&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)){document.documentElement.classList.add("intro-on")}})();</script>"""
 
 
 def intro(lang="en"):
