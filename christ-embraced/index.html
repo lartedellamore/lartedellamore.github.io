@@ -41,45 +41,58 @@ figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink
 <body>
 
 <style>
-#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;overflow:hidden}
-#intro::before,#intro::after{content:"";position:absolute;top:0;bottom:0;width:50.5%;background:#fff;transition:transform 1.5s cubic-bezier(.7,0,.2,1) .25s}
-#intro::before{left:0;border-right:1px solid var(--gold)}#intro::after{right:0}
-#intro.go::before{transform:translateX(-101%)}#intro.go::after{transform:translateX(101%)}
-#intro.go{pointer-events:none}#intro.go .gate{opacity:0}
-.gate{position:relative;z-index:2;width:min(88vw,560px);padding:34px 22px 32px;transition:opacity .5s}
-.gate::before,.gate::after{content:"";position:absolute;inset:0;border:1px solid var(--gold);animation:frame 1.6s cubic-bezier(.6,0,.3,1) backwards}
-.gate::after{inset:6px;animation-delay:.25s}
-@keyframes frame{from{clip-path:inset(0 100% 100% 0)}to{clip-path:inset(0)}}
-.gate>*{position:relative;z-index:1;animation:rise 1s ease backwards}
-.gate .num{animation-delay:.9s}
-.five{list-style:none;margin:18px auto 0;padding:0;display:inline-block;text-align:left}
-.five li{display:grid;grid-template-columns:2.1em 1fr;font:500 clamp(21px,5.2vw,28px)/1.25 var(--display);padding:5px 0;animation:rise .9s ease backwards}
-.five i{display:inline-block;width:2.1em;font-style:normal;color:var(--gold);font-weight:600}
-.five li:nth-child(1){animation-delay:1.5s}.five li:nth-child(2){animation-delay:2.4s}.five li:nth-child(3){animation-delay:3.3s}.five li:nth-child(4){animation-delay:4.2s}.five li:nth-child(5){animation-delay:5.1s}
-.gate .then{margin:20px 0 0;font:400 18px/1.5 var(--serif);color:var(--soft);animation-delay:6.3s}.then em{color:var(--ink);font-size:20px}
-.gate h2{font-size:clamp(40px,10vw,64px);line-height:1;margin:22px 0 6px;animation-delay:7.4s}
-.gate .sub{margin:0;font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric);animation-delay:7.8s}
-.gate #enter{animation-delay:8.3s}
-#skip{position:absolute;z-index:3;top:22px;right:24px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
-#intro.go #skip{opacity:0}
-#enter{margin-top:26px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer}
+#intro{position:fixed;inset:0;z-index:50;overflow:hidden;background:#fff;text-align:center;transition:opacity 1s ease .75s}
+#intro.go{opacity:0;pointer-events:none}
+.ways5{position:absolute;inset:0;width:100%;height:100%;transition:opacity .6s}
+.ways5 path{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:1;animation:draw 1.5s cubic-bezier(.5,0,.2,1) backwards,dim 1.2s ease 5.4s forwards}
+.ways5 .w1{animation-delay:.6s,5.4s}.ways5 .w2{animation-delay:1.3s,5.4s}.ways5 .w3{animation-delay:2s,5.4s}.ways5 .w4{animation-delay:2.7s,5.4s}.ways5 .w5{animation-delay:3.4s,5.4s}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes dim{to{opacity:.3}}
+@keyframes out{to{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.glow,.rays{position:absolute;left:50%;top:calc(50% - 6vmax);width:74vmin;height:74vmin;margin:-37vmin 0 0 -37vmin;border-radius:50%;pointer-events:none}
+.glow{background:radial-gradient(circle,rgba(255,255,255,1) 0,rgba(244,226,160,.85) 12%,rgba(223,233,246,.55) 38%,rgba(255,255,255,0) 68%);animation:bloom 1.6s cubic-bezier(.2,.7,.2,1) 4.7s backwards,beat 1.5s ease-in-out 6.3s infinite;transition:transform 1.5s cubic-bezier(.6,0,.3,1),opacity .8s ease .9s}
+.rays{background:repeating-conic-gradient(rgba(168,132,44,.22) 0 1.2deg,transparent 1.2deg 9deg);-webkit-mask:radial-gradient(circle,transparent 0 17%,#000 22%,transparent 66%);mask:radial-gradient(circle,transparent 0 17%,#000 22%,transparent 66%);animation:bloom 2s ease 5s backwards,turn 90s linear infinite;transition:opacity .5s}
+@keyframes bloom{from{transform:scale(0);opacity:0}}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.07)}24%{transform:scale(1)}36%{transform:scale(1.045)}50%{transform:scale(1)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+.gate{position:absolute;left:50%;top:calc(50% - 6vmax - 48px);width:min(90vw,560px);transform:translateX(-50%);transition:opacity .5s}
+.gate>*{animation:rise 1.1s ease backwards}
+.cap{display:inline-grid;place-items:center;width:96px;height:96px;font:600 78px/1 var(--display);color:var(--gold);border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis);animation-delay:5.3s!important}
+.gate h2{font-size:clamp(42px,10.5vw,70px);line-height:1;margin:18px 0 12px;animation-delay:5.9s}
+.gate .then{margin:0;font:italic 400 clamp(18px,4.6vw,21px)/1.45 var(--serif);color:var(--ink);animation-delay:6.5s}
+.gate .then small{display:block;margin-top:4px;font:600 12px var(--label);letter-spacing:.16em;font-style:normal;text-transform:uppercase;color:var(--rubric)}
+.gate .sub{margin:16px 0 0;font:400 17px var(--serif);color:var(--soft);animation-delay:7s}
+#enter{margin-top:22px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation-delay:7.5s}
 #enter:hover{background:var(--lapis)}
+#skip{position:absolute;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
+.lbl5{position:absolute;left:50%;top:calc(50% - 6vmax + 34px);transform:translateX(-50%);list-style:none;margin:0;padding:0;text-align:left;white-space:nowrap;animation:out .8s ease 4.9s forwards}
+.lbl5 li{font:500 clamp(20px,5vw,26px)/1.2 var(--display);padding:6px 0;animation:rise .9s ease backwards}
+.lbl5 i{display:inline-block;width:2.2em;font:600 .8em var(--label);font-style:normal;color:var(--gold);letter-spacing:.1em}
+.lbl5 li:nth-child(1){animation-delay:.9s}.lbl5 li:nth-child(2){animation-delay:1.6s}.lbl5 li:nth-child(3){animation-delay:2.3s}.lbl5 li:nth-child(4){animation-delay:3s}.lbl5 li:nth-child(5){animation-delay:3.7s}
+.hint{position:absolute;left:24px;top:28px;margin:0;font:600 12px var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);animation:rise 1s ease .2s backwards}
+#intro.go .glow{transform:scale(9);animation:none}
+#intro.go .gate,#intro.go .ways5,#intro.go .rays,#intro.go #skip,#intro.go .hint,#intro.go .lbl5{opacity:0}
 body.locked{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.lbl5{display:none}.ways5 path{opacity:.3}}
 </style>
 <div id="intro" role="dialog" aria-label="Welcome">
+  <svg class="ways5" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="w1" pathLength="1" d="M-60 380C160 380 360 425 500 440"/>
+    <path class="w2" pathLength="1" d="M80 -60C200 150 380 330 500 440"/>
+    <path class="w3" pathLength="1" d="M500 -60L500 440"/>
+    <path class="w4" pathLength="1" d="M920 -60C800 150 620 330 500 440"/>
+    <path class="w5" pathLength="1" d="M1060 380C840 380 640 425 500 440"/>
+  </svg>
+  <p class="hint">Five ways · St. Thomas Aquinas</p>
+  <ol class="lbl5"><li><i>I</i>Things change</li><li><i>II</i>Things are caused</li><li><i>III</i>Things need not be, yet are</li><li><i>IV</i>Things are good, and some better</li><li><i>V</i>Things aim at ends</li></ol>
+  <div class="rays"></div><div class="glow"></div>
   <button id="skip" type="button">Skip</button>
   <div class="gate">
-    <p class="num">Five ways in · St. Thomas Aquinas</p>
-    <ol class="five">
-      <li><i>I</i>Things change.</li>
-      <li><i>II</i>Things are caused.</li>
-      <li><i>III</i>Things exist that need not.</li>
-      <li><i>IV</i>Things are good, and some better.</li>
-      <li><i>V</i>Things without minds aim at ends.</li>
-    </ol>
-    <p class="then">Follow any one of them far enough<br><em>&ldquo;and this everyone understands to be God.&rdquo;</em></p>
+    <span class="cap" aria-hidden="true">C</span>
     <h2>Christ Embraced</h2>
-    <p class="sub">Where the mind arrives and the heart is captivated</p>
+    <p class="then">&ldquo;&hellip;and this everyone understands to be God.&rdquo;<small>Summa Theologiae I, 2, 3</small></p>
+    <p class="sub">The mind arrives. The heart is captivated.</p>
     <button id="enter" type="button">Open the book</button>
   </div>
 </div>
@@ -90,7 +103,7 @@ body.locked{overflow:hidden}
   document.body.classList.add('locked');
   var go=function(){
     intro.classList.add('go');document.body.classList.remove('locked');
-    setTimeout(function(){intro.remove()},2000);
+    setTimeout(function(){intro.remove()},1900);
   };
   document.getElementById('enter').addEventListener('click',go);document.getElementById('skip').addEventListener('click',go);
 })();
