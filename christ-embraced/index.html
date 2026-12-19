@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christ Embraced Catholic library</title>
+<meta name="description" content="A free Catholic library for anyone exploring the faith: where to start, Aquinas's five ways, the Doctors of the Church, visiting a church, becoming Catholic, films, music, apps and more.">
+<meta property="og:title" content="Christ Embraced">
+<meta property="og:description" content="A Catholic library for the mind and for the heart.">
+<meta property="og:image" content="https://lartedellamore.github.io/christ-embraced/art/wilton.jpg">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="A Catholic resource library styled as a modern illuminated manuscript, for anyone exploring the faith. Includes Thomas Aquinas's Five Ways and the heart drawn to God. Choose your starting point for a three-step path, see how someone becomes Catholic, browse eleven rooms of links each hung with a famous sacred painting, read a timeline of Church history beside the world religions, and compare world views side by side. Opens like a book. White vellum, gilded initials on pale blue, luminous Renaissance paintings.">
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/eb-garamond-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/eb-garamond-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/eb-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant SC";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/cormorant-sc-latin-600-normal.woff2) format("woff2")}
+/* Plan: a book of hours made modern. White vellum, blue-black ink, gilded initials on pale lapis, rose rubrics, luminous paintings framed in a double gold line. */
+:root{--wall:#fff;--paper:#fff;--ink:#2a3f5f;--soft:#566b88;--rule:#e6dab4;--sage:#e8eef8;--gold:#a8842c;--tint:#fbf8ef;--lapis:#dfe9f6;--rubric:#a5506a;
+--display:"Cormorant Garamond",Georgia,serif;--serif:"EB Garamond",Georgia,serif;--sans:"EB Garamond",Georgia,serif;--label:"Cormorant SC","EB Garamond",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--serif)}
+body::before{content:"";position:fixed;inset:7px;border:1px solid var(--gold);pointer-events:none;z-index:60}
+a{color:inherit}img{max-width:100%;height:auto;display:block}figure{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}h1,h2{color:var(--ink);font-weight:500}
+.view{padding-top:70px;padding-bottom:40px}.big{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}.lede{max-width:36em;font:400 18px/1.6 var(--serif);margin:0 0 28px}
+.emblem{width:150px;height:auto;display:block;margin:0 auto 6px;fill:none;stroke:var(--gold);stroke-width:1.4}
+.num{margin:0;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+figcaption{margin-top:12px;padding-left:12px;border-left:1px solid var(--gold);font-size:12px;line-height:1.5;color:var(--soft)}
+figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink)}figcaption span{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;overflow:hidden}
+#intro::before,#intro::after{content:"";position:absolute;top:0;bottom:0;width:50.5%;background:#fff;transition:transform 1.5s cubic-bezier(.7,0,.2,1) .25s}
+#intro::before{left:0;border-right:1px solid var(--gold)}#intro::after{right:0}
+#intro.go::before{transform:translateX(-101%)}#intro.go::after{transform:translateX(101%)}
+#intro.go{pointer-events:none}#intro.go .gate{opacity:0}
+.gate{position:relative;z-index:2;width:min(88vw,560px);padding:34px 22px 32px;transition:opacity .5s}
+.gate::before,.gate::after{content:"";position:absolute;inset:0;border:1px solid var(--gold);animation:frame 1.6s cubic-bezier(.6,0,.3,1) backwards}
+.gate::after{inset:6px;animation-delay:.25s}
+@keyframes frame{from{clip-path:inset(0 100% 100% 0)}to{clip-path:inset(0)}}
+.gate>*{position:relative;z-index:1;animation:rise 1s ease backwards}
+.gate .num{animation-delay:.9s}
+.five{list-style:none;margin:18px auto 0;padding:0;display:inline-block;text-align:left}
+.five li{display:grid;grid-template-columns:2.1em 1fr;font:500 clamp(21px,5.2vw,28px)/1.25 var(--display);padding:5px 0;animation:rise .9s ease backwards}
+.five i{display:inline-block;width:2.1em;font-style:normal;color:var(--gold);font-weight:600}
+.five li:nth-child(1){animation-delay:1.5s}.five li:nth-child(2){animation-delay:2.4s}.five li:nth-child(3){animation-delay:3.3s}.five li:nth-child(4){animation-delay:4.2s}.five li:nth-child(5){animation-delay:5.1s}
+.gate .then{margin:20px 0 0;font:400 18px/1.5 var(--serif);color:var(--soft);animation-delay:6.3s}.then em{color:var(--ink);font-size:20px}
+.gate h2{font-size:clamp(40px,10vw,64px);line-height:1;margin:22px 0 6px;animation-delay:7.4s}
+.gate .sub{margin:0;font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric);animation-delay:7.8s}
+.gate #enter{animation-delay:8.3s}
+#skip{position:absolute;z-index:3;top:22px;right:24px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
+#intro.go #skip{opacity:0}
+#enter{margin-top:26px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer}
+#enter:hover{background:var(--lapis)}
+body.locked{overflow:hidden}
+</style>
+<div id="intro" role="dialog" aria-label="Welcome">
+  <button id="skip" type="button">Skip</button>
+  <div class="gate">
+    <p class="num">Five ways in · St. Thomas Aquinas</p>
+    <ol class="five">
+      <li><i>I</i>Things change.</li>
+      <li><i>II</i>Things are caused.</li>
+      <li><i>III</i>Things exist that need not.</li>
+      <li><i>IV</i>Things are good, and some better.</li>
+      <li><i>V</i>Things without minds aim at ends.</li>
+    </ol>
+    <p class="then">Follow any one of them far enough<br><em>&ldquo;and this everyone understands to be God.&rdquo;</em></p>
+    <h2>Christ Embraced</h2>
+    <p class="sub">Where the mind arrives and the heart is captivated</p>
+    <button id="enter" type="button">Open the book</button>
+  </div>
+</div>
+<script>
+(function(){
+  var intro=document.getElementById('intro');
+  if(location.hash.length>1){intro.remove();return}
+  document.body.classList.add('locked');
+  var go=function(){
+    intro.classList.add('go');document.body.classList.remove('locked');
+    setTimeout(function(){intro.remove()},2000);
+  };
+  document.getElementById('enter').addEventListener('click',go);document.getElementById('skip').addEventListener('click',go);
+})();
+</script>
+
+<style>
+.hero{text-align:center;padding:26px 0 50px}
+.top{display:flex;justify-content:space-between;gap:16px;padding:8px 0 34px;font:600 13px var(--label);letter-spacing:.16em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.top b{font:italic 500 21px var(--display);letter-spacing:0}
+.hero h1{font-size:clamp(54px,13vw,150px);line-height:.95;letter-spacing:-.01em;margin:6px 0 0}
+.hero h1 i{font-style:normal;display:inline-block;color:var(--gold);font-weight:600;padding:.02em .14em 0;margin-right:.06em;border:4px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/10px 10px var(--lapis)}
+.hero blockquote{margin:30px auto 0;max-width:26em;font:italic 400 clamp(19px,2.6vw,24px)/1.5 var(--serif)}
+.hero cite{display:block;margin-top:10px;font-style:normal;color:var(--rubric)}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:34px auto;max-width:340px}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:var(--gold)}
+.orn i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+.hero figure{max-width:820px;margin:0 auto}.hero figcaption{text-align:left}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin:40px 0 60px}
+.next a{display:block;text-decoration:none;border-top:1px solid var(--gold);padding:18px 0}
+.next b{display:block;font:500 clamp(26px,3.6vw,36px)/1.1 var(--display)}.next span{color:var(--soft)}.next a:hover b{font-style:italic}
+@media(max-width:620px){.top .mid{display:none}}
+</style>
+<header class="hero" data-view="home">
+  <div class="wrap">
+    <div class="top"><b>Christ Embraced</b><span class="mid">For the mind and for the heart</span><a href="#start">Start here</a></div>
+    <p class="num">A Catholic library for everyone who wonders</p>
+    <h1><i>C</i>hrist Embraced</h1>
+    <blockquote>&ldquo;You have made us for Yourself, O Lord, and our hearts are restless until they rest in You.&rdquo;<cite>St. Augustine, Confessions</cite></blockquote>
+    <div class="orn"><i></i></div>
+    <figure><img src="art/wilton.jpg" width="960" height="750" alt="The Wilton Diptych, Unknown master"><figcaption><b>The Wilton Diptych</b><span>Unknown master, c. 1395–99</span><span>National Gallery, London</span></figcaption></figure>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--gold)}
+.bar .wrap{display:flex;gap:20px;align-items:center}
+.bar nav{display:flex;gap:22px;overflow-x:auto;min-width:0;flex:1;scrollbar-width:none;padding:14px 0}
+.bar nav a{white-space:nowrap;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.bar nav a.on{border-bottom:1px solid var(--gold);padding-bottom:4px}
+.bar nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#q{flex:0 0 170px;min-width:0;font:400 15px var(--sans);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--gold);border-radius:0;padding:6px 0}
+#q::placeholder{color:var(--soft)}
+@media(max-width:620px){.bar .wrap{flex-direction:column-reverse;align-items:stretch;gap:0;padding-top:8px}#q{flex:auto}}
+</style>
+<div class="bar"><div class="wrap">
+  <nav aria-label="Pages"><a href="#contents">Contents</a><a href="#start">Start</a><a href="#media">Films · Music · Apps</a><a href="#library">Library</a></nav>
+  <input id="q" type="search" placeholder="Search the library" aria-label="Search the library">
+</div></div>
+
+<style>
+.path,.become{padding:70px 0 30px;scroll-margin-top:60px}
+.become h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+.path h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.doors{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.doors button{font:500 15px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--gold);padding:12px 16px;cursor:pointer;text-align:left}
+.doors button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.door{margin-bottom:34px}.door h3{font:italic 400 clamp(22px,3.4vw,30px)/1.2 var(--serif);margin-bottom:14px}
+.aside{font:italic 400 16px/1.6 var(--serif);color:var(--soft);margin:14px 0 0;max-width:34em}
+.stages{list-style:none;margin:0 0 34px;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--gold)}
+.stages li{counter-increment:st;padding:16px 16px 18px 0;border-bottom:1px solid var(--rule)}
+.stages li::before{content:counter(st,upper-roman);display:block;font:400 26px var(--display);color:var(--gold)}
+.stages b{display:block;font:400 19px/1.25 var(--serif);margin:4px 0}.stages span{font-size:14px;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin:10px 0 24px}
+.three>div{border-top:1px solid var(--gold);padding:16px 0 18px}
+.three h3{font:400 21px/1.25 var(--serif);margin-bottom:6px}.three p{margin:0;font-size:15px;color:var(--soft)}
+.steps a{display:grid;grid-template-columns:clamp(54px,9vw,110px) 1fr;align-items:baseline;gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.steps i{grid-row:span 2;font:400 clamp(40px,6vw,64px)/1 var(--display);font-style:normal;color:var(--gold)}
+.steps b{font:400 clamp(21px,3vw,28px)/1.2 var(--serif)}
+.steps span{color:var(--soft);font-size:15px}
+.steps a:hover b{font-style:italic}
+.key{margin:18px 0 0;font-size:13px;color:var(--soft)}
+.key i,.k i{font-style:normal;background:var(--sage);color:var(--ink);padding:1px 6px;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+</style>
+<main class="wrap" data-view="home">
+<nav class="toc" id="contents" aria-label="Contents">
+  <p class="num">The whole book</p><h2>Contents</h2>
+  <div class="tocg">
+    <div><h3>Begin</h3><a href="#start">Where are you starting from?</a><a href="#visiting">Visiting a church</a><a href="#become">Becoming Catholic</a></div>
+    <div><h3>Understand</h3><a href="#fiveways">The five ways, and the heart</a><a href="#doctors">The Doctors of the Church</a><a href="#history">History</a><a href="#worldviews">World views compared</a></div>
+    <div><h3>Live</h3><a href="#healed">Healing in Christ</a><a href="#thebody">What the body is for</a><a href="#wellbeing">Health and well-being</a><a href="#monastery">Staying in a monastery</a></div>
+    <div><h3>Watch and listen</h3><a href="#films">Films and series</a><a href="#music">Music</a><a href="#apps">Apps</a><a href="#podcasts">Podcasts</a><a href="#follow">People to follow</a></div>
+    <div><h3>The library</h3><a href="#library">All eleven rooms</a><a href="#pray">Prayer</a><a href="#scripture">Scripture</a><a href="#collection">The paintings</a></div>
+  </div>
+</nav>
+<section class="path" id="start">
+  <p class="num">The entrance hall</p>
+  <h2>Where are you starting from?</h2>
+  <p class="lede">There is no single road into the Church. Choose the sentence closest to you and take three small steps. Nobody is counting, and you can stop and think at any point.</p>
+  <div class="doors" role="tablist" aria-label="Starting points">
+    <button role="tab" data-d="d1" aria-selected="true">I'm not sure God exists</button>
+    <button role="tab" data-d="d2">I believe in something, or follow another faith</button>
+    <button role="tab" data-d="d3">I'm a Christian, but not Catholic</button>
+    <button role="tab" data-d="d4">I was baptised Catholic and drifted away</button>
+    <button role="tab" data-d="d5">I'm ready. How do I join?</button>
+  </div>
+  <div class="door" id="d1"><h3>Begin with the questions, not the answers</h3><ol class="steps">
+    <li><a href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><i>1</i><b>Watch one Sycamore film</b><span>Twenty minutes on happiness, meaning and whether God exists. No commitment asked.</span></a></li>
+    <li><a href="#fiveways"><i>2</i><b>Walk Aquinas's five ways</b><span>Five short arguments from the world to God, eight centuries old and still argued over.</span></a></li>
+    <li><a href="#visiting"><i>3</i><b>Visit a church and simply look</b><span>Sit at the back of a Mass. Here is what to expect, so nothing surprises you.</span></a></li></ol></div>
+  <div class="door" id="d2"><h3>Bring what is true with you</h3><ol class="steps">
+    <li><a href="#worldviews"><i>1</i><b>Compare the world views side by side</b><span>What each one says about God, the human person, what is wrong and how it is healed.</span></a></li>
+    <li><a href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><i>2</i><b>Hear the Christian claim in plain words</b><span>Sycamore explains who Jesus is without assuming you already agree.</span></a></li>
+    <li><a href="https://app.formed.org/app/collections/116436"><i>3</i><b>See the whole picture</b><span>The Catholic Faith Explained, a video course on Formed.</span></a></li></ol>
+    <p class="aside">The Church rejects nothing that is true and holy in other religions. You are not asked to despise where you come from.</p></div>
+  <div class="door" id="d3"><h3>You are already a brother or sister in Christ</h3><ol class="steps">
+    <li><a href="https://youtu.be/JohiCo_z3Ng"><i>1</i><b>Why be Catholic and not just Christian?</b><span>Brian Holdsworth's answer to the question most people ask first.</span></a></li>
+    <li><a href="https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"><i>2</i><b>Read what the Church actually teaches</b><span>The Compendium answers most objections in the Church's own words.</span></a></li>
+    <li><a href="#become"><i>3</i><b>See what reception involves</b><span>Your baptism is not repeated. You make a profession of faith and receive Confirmation and the Eucharist.</span></a></li></ol></div>
+  <div class="door" id="d4"><h3>You are still Catholic. You don't start over</h3><ol class="steps">
+    <li><a href="https://masstimes.org/"><i>1</i><b>Go to Mass this Sunday</b><span>Find a time near you. Slip in quietly; nobody will ask where you've been.</span></a></li>
+    <li><a href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><i>2</i><b>Go to Confession</b><span>However long it has been. Tell the priest it's been a while and he will help you through.</span></a></li>
+    <li><a href="https://hallow.app.link/Bh9px8hHl1b"><i>3</i><b>Rebuild ten minutes of daily prayer</b><span>Then ask the parish about Confirmation or First Communion if you never received them.</span></a></li></ol></div>
+  <div class="door" id="d5"><h3>The first step is a conversation</h3><ol class="steps">
+    <li><a href="https://masstimes.org/"><i>1</i><b>Find your nearest parish</b><span>Phone or email and say: I'd like to become Catholic. Ask for the priest or the OCIA coordinator.</span></a></li>
+    <li><a href="https://ascensionpress.com/blogs/articles/how-to-become-catholic-step-by-step"><i>2</i><b>Read the step-by-step guide</b><span>So you know what the months ahead look like.</span></a></li>
+    <li><a href="#become"><i>3</i><b>See the whole road</b><span>From first enquiry to the Easter Vigil, stage by stage.</span></a></li></ol></div>
+</section>
+
+<section class="become" id="become">
+  <p class="num">The road</p>
+  <h2>How someone becomes Catholic</h2>
+  <p class="lede">The Church calls it the Order of Christian Initiation of Adults (OCIA, formerly RCIA). It is a journey with a community, not a course with an exam, and its length adapts to you.</p>
+  <ol class="stages">
+    <li><b>Enquiry</b><span>You ask questions, hear the Gospel and decide whether to go further. No commitment.</span></li>
+    <li><b>Rite of Acceptance</b><span>You are welcomed as a catechumen, someone preparing for baptism.</span></li>
+    <li><b>Catechumenate</b><span>Learning the faith, praying with Scripture, sharing parish life. As long as real growth takes.</span></li>
+    <li><b>Rite of Election</b><span>Usually at the start of Lent, the Church formally chooses you for the Easter sacraments.</span></li>
+    <li><b>Purification and enlightenment</b><span>Lent: a time of prayer and conversion. The three Scrutinies are prayers over you, never tests.</span></li>
+    <li><b>The Easter Vigil</b><span>Baptism, Confirmation and the Eucharist in one night.</span></li>
+    <li><b>Mystagogy</b><span>The Easter season: growing into the sacraments you have received.</span></li>
+  </ol>
+  <div class="three">
+    <div><h3>Never baptised</h3><p>You follow the seven stages above and receive Baptism, Confirmation and the Eucharist.</p></div>
+    <div><h3>Baptised in another Christian community</h3><p>Your baptism is recognised and never repeated. After preparation suited to you, you make a profession of faith and are received into full communion, with Confirmation and the Eucharist.</p></div>
+    <div><h3>Baptised Catholic, never formed or long away</h3><p>You are already Catholic. The parish helps you prepare for any sacraments you have not received, and Confession is there for you.</p></div>
+  </div>
+  <div class="three">
+    <div><h3>Your first Mass</h3><p>Anyone may attend. Sit, stand and kneel with everyone else, or simply sit. At Communion, stay in your place, or where it is the custom come forward with arms crossed for a blessing. Receiving the Eucharist comes with full communion.</p></div>
+    <div><h3>No pressure, ever</h3><p>The Church teaches that faith must be a free act. Nobody may be pressured into conversion. You are invited, and the answer is yours.</p></div>
+    <div><h3>What it costs</h3><p>Nothing. Preparation in a parish is free. What it asks is time, honesty and a willingness to pray.</p></div>
+  </div>
+</section>
+
+<p class="back"><a href="#contents">See the whole contents &rarr;</a> &nbsp; <a href="#media">Films, music and apps</a> &nbsp; <a href="#library">The library</a></p>
+
+
+</main>
+<main class="wrap view" id="library" data-view="library">
+<div class="libhead"><p class="num">The library</p><h2 class="big">Eleven rooms, one painting in each</h2>
+<p class="lede">Every room gathers the best places to go deeper on one part of Catholic life. Wander, or search above.</p>
+<p class="roomnav"><a href="#believe">I Believe</a><a href="#scripture">II Scripture</a><a href="#teaching">III Teaching</a><a href="#pray">IV Prayer</a><a href="#mass">V Mass</a><a href="#healing">VI Healing</a><a href="#body">VII The body</a><a href="#listen">VIII Listen</a><a href="#watch">IX Watch</a><a href="#read">X Read</a><a href="#deeper">XI Deeper</a><a href="#collection">The paintings</a></p></div>
+
+<style>
+.roomnav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:14px 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--rule)}
+.roomnav a{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}.roomnav a:hover{text-decoration:underline;text-underline-offset:5px}
+.room,.ask{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,84px);padding:80px 0 20px;scroll-margin-top:50px;align-items:start}
+.room figure,.ask figure{position:sticky;top:76px}
+.room figure img,.ask figure img{width:100%;box-shadow:0 26px 44px -30px #b39a5c}
+.room:nth-of-type(even) figure{order:2}
+.room h2,.ask h2{font-size:clamp(36px,5.4vw,64px);line-height:1.02;margin:10px 0 14px}
+.note{margin:0 0 26px;max-width:32em;font:italic 400 17px/1.6 var(--serif);color:var(--soft)}
+.r{display:grid;grid-template-columns:118px 1fr 20px;gap:2px 16px;padding:16px 0;border-top:1px solid var(--rule);text-decoration:none}
+.list .r:last-child{border-bottom:1px solid var(--rule)}
+.k{grid-row:span 2;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding-top:6px;line-height:1.5}
+.k i{display:table;margin-top:6px}
+.n{font:400 21px/1.25 var(--serif)}
+.d{grid-column:2;font-size:14.5px;color:var(--soft)}
+.go{grid-column:3;grid-row:1;align-self:center;transition:transform .2s}
+a.r:hover .n{font-style:italic}a.r:hover .go{transform:translateX(5px)}
+.ask{background:var(--tint);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);margin:60px -24px 0;padding:70px 24px}
+.ask h3{font:600 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:26px 0 0;padding-bottom:8px;border-bottom:1px solid var(--gold)}
+.ask ol{margin:0;padding:0;list-style:none}
+.ask li{padding:12px 0;border-bottom:1px solid #e0cf9c;font:400 16.5px/1.5 var(--serif)}
+.ask li b{font:600 14px var(--sans)}
+.prayers{padding:34px 0 0}
+.prayers>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px;margin-top:10px;border-top:1px solid var(--gold)}
+details{border-bottom:1px solid var(--rule);padding:13px 0}
+summary{cursor:pointer;font:400 20px var(--serif)}
+details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
+@media(max-width:760px){.room,.ask{grid-template-columns:1fr;padding-top:60px}.room figure,.ask figure{position:static;order:0!important;max-width:440px}.r{grid-template-columns:1fr 20px}.k{grid-row:auto;grid-column:1/-1;padding:0}.k i{display:inline;margin:0 0 0 8px}.n{grid-column:1}.d{grid-column:1}.go{grid-column:2;grid-row:2}}
+#none{padding:70px 0;font:italic 400 19px var(--serif);color:var(--soft)}
+</style>
+<p class="key" style="padding-top:50px"><i>Added</i> not on the original link page &nbsp; <i>Wider Christian</i> made by other Christians: good for what it does well, and not a statement of Catholic teaching</p>
+
+<section class="room" id="believe">
+  <figure><img src="art/keys.jpg" width="960" height="579" alt="The Delivery of the Keys, Pietro Perugino" loading=lazy><figcaption><b>The Delivery of the Keys</b><span>Pietro Perugino, c. 1481–82</span><span>Sistine Chapel, Vatican City</span></figcaption></figure>
+  <div class="list"><p class="num">Room I</p><h2>Why believe, why Catholic</h2><p class="note">Christ places the keys in Peter's hands. The Church understands herself as something given, not invented.</p>
+<a class="r" href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><span class="k">Film series</span><span class="n">Sycamore</span><span class="d">How can we find happiness? What is the meaning of life? Is there a God? Does prayer make a difference?</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://app.formed.org/app/collections/116436"><span class="k">Video course</span><span class="n">The Catholic Faith Explained</span><span class="d">A full walk through what the Church believes and why, on Formed. Many parishes give free access.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/JohiCo_z3Ng"><span class="k">Video</span><span class="n">Why be Catholic and not just Christian?</span><span class="d">Brian Holdsworth answers the question most people ask first.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/vMEgmq356S0"><span class="k">Video</span><span class="n">Where are Catholic teachings in the Bible?</span><span class="d">Fr. Casey Cole, a Franciscan friar, on Scripture and Catholic belief.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://ascensionpress.com/blogs/articles/how-to-become-catholic-step-by-step"><span class="k">Guide</span><span class="n">How to become Catholic</span><span class="d">What happens between your first question and your reception into the Church.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/BB4YR9R74eg"><span class="k">Documentary</span><span class="n">History Proves Catholicism</span><span class="d">A full-length documentary by Distinguo, from the early Church Fathers to the development of doctrine.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.instagram.com/fathermikeschmitz"><span class="k">Follow</span><span class="n">Fr. Mike Schmitz</span><span class="d">Short, warm, clear teaching from a priest many newcomers start with.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.wordonfire.org"><span class="k">Website<i>Added</i></span><span class="n">Word on Fire</span><span class="d">Bishop Robert Barron&#x27;s articles, homilies and films on faith, beauty and culture.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<section class="ask" id="why">
+  <figure><img src="art/cestello.jpg" width="960" height="904" alt="The Cestello Annunciation, Sandro Botticelli" loading=lazy><figcaption><b>The Cestello Annunciation</b><span>Sandro Botticelli, 1489–90</span><span>Uffizi, Florence</span></figcaption></figure>
+  <div>
+  <p class="num">Interlude</p><h2>Have you ever questioned why?</h2>
+  <p class="note">How can this be? Mary asked the angel a question too. Questions to sit with, or to bring to a friend who sees things differently.</p>
+  <h3>Reality and existence</h3><ol>
+  <li><b>Origins.</b> If the universe began to exist, doesn't that imply a cause outside of space and time?</li>
+  <li><b>Nothing.</b> How did something come from nothing without a Creator?</li>
+  <li><b>Fine-tuning.</b> If the universe is fine-tuned for life, isn't that evidence of a designer?</li></ol>
+  <h3>Morality and meaning</h3><ol>
+  <li><b>Objective morality.</b> Without God, on what basis can you claim something is objectively wrong, rather than a personal preference or social convention?</li>
+  <li><b>Purpose.</b> If there is no higher power, what makes human life inherently valuable compared to a rock or a tree?</li>
+  <li><b>Values.</b> If we are just a collection of atoms with no soul, why do we have a sense of right and wrong, or a desire for transcendent meaning?</li></ol>
+  <h3>Logic and consciousness</h3><ol>
+  <li><b>Rationality.</b> If your brain is merely the product of unplanned evolution, why do you trust your reasoning to discover objective truth?</li>
+  <li><b>Logic.</b> Where do the laws of logic come from, and why are they immaterial?</li></ol>
+  <h3>For honest dialogue</h3><ol>
+  <li><b>Openness.</b> What would it take for you to believe in God? Is it possible for you to be convinced?</li>
+  <li><b>Evidence.</b> Are you willing to follow the evidence wherever it leads?</li>
+  <li><b>Definition.</b> When you say you don't believe in God, what exactly is the God you are rejecting?</li></ol>
+  </div>
+</section>
+
+<section class="room" id="scripture">
+  <figure><img src="art/leoann.jpg" width="960" height="435" alt="The Annunciation, Leonardo da Vinci" loading=lazy><figcaption><b>The Annunciation</b><span>Leonardo da Vinci, c. 1472–76</span><span>Uffizi, Florence</span></figcaption></figure>
+  <div class="list"><p class="num">Room II</p><h2>Scripture</h2><p class="note">The angel finds Mary at her reading desk. The Catholic Bible has 73 books, 46 in the Old Testament and 27 in the New; start with a Gospel, and Mark is the shortest.</p>
+<a class="r" href="https://open.spotify.com/show/4Pppt42NPK2XzKwNIoW7BR"><span class="k">Podcast</span><span class="n">The Bible in a Year</span><span class="d">The whole Bible in 365 short episodes, read and explained. Start on any day of the year.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://bible.usccb.org/daily-bible-reading"><span class="k">Daily<i>Added</i></span><span class="n">Today&#x27;s Mass readings</span><span class="d">The readings every Catholic church in the world hears today.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://bible.usccb.org/bible"><span class="k">Read online<i>Added</i></span><span class="n">The Bible online</span><span class="d">A complete Catholic translation (NABRE) with notes, free to read.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://bibleproject.com"><span class="k">Animation<i>Wider Christian</i></span><span class="n">BibleProject</span><span class="d">Animated overviews of every book and theme of the Bible.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://get.theapp.co/b170"><span class="k">App<i>Wider Christian</i></span><span class="n">Street Light</span><span class="d">The Bible through rap and music.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.ignatianspirituality.com"><span class="k">Practice<i>Added</i></span><span class="n">Praying with Scripture</span><span class="d">Ignatian ways of reading slowly and placing yourself inside the Gospel scene.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<section class="room" id="teaching">
+  <figure><img src="art/disputa.jpg" width="960" height="692" alt="The Disputation of the Holy Sacrament, Raphael" loading=lazy><figcaption><b>The Disputation of the Holy Sacrament</b><span>Raphael, 1509–10</span><span>Stanza della Segnatura, Vatican City</span></figcaption></figure>
+  <div class="list"><p class="num">Room III</p><h2>What the Church teaches</h2><p class="note">Heaven and earth gathered around one small white Host. The sources themselves, free from the Vatican.</p>
+<a class="r" href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM"><span class="k">Reference</span><span class="n">Catechism of the Catholic Church</span><span class="d">Four parts: the Profession of Faith, the Celebration of the Christian Mystery, Life in Christ, and Christian Prayer.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"><span class="k">Reference<i>Added</i></span><span class="n">Compendium of the Catechism</span><span class="d">The same faith in short questions and answers. A gentler place to begin.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://ascensionpress.com"><span class="k">Podcast<i>Added</i></span><span class="n">The Catechism in a Year</span><span class="d">Fr. Mike Schmitz reads the whole Catechism in daily episodes. Find it at Ascension or in any podcast app.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.youcat.org"><span class="k">Book and app<i>Added</i></span><span class="n">YOUCAT</span><span class="d">The Catechism written for young people, in clear language.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm"><span class="k">Documents<i>Added</i></span><span class="n">Second Vatican Council</span><span class="d">Sixteen documents: four constitutions, nine decrees, three declarations. Begin with Lumen Gentium and Dei Verbum.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.vatican.va"><span class="k">Website<i>Added</i></span><span class="n">The Holy See</span><span class="d">Encyclicals, homilies and letters of the popes in full.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<section class="room" id="pray">
+  <figure><img src="art/annunciation.jpg" width="960" height="665" alt="The Annunciation, Fra Angelico" loading=lazy><figcaption><b>The Annunciation</b><span>Fra Angelico, c. 1440–45</span><span>Convent of San Marco, Florence</span></figcaption></figure>
+  <div class="list"><p class="num">Room IV</p><h2>Prayer and devotion</h2><p class="note">Hail, full of grace. The first Hail Mary was spoken by an angel in a quiet room. Begin small and stay faithful.</p>
+<a class="r" href="https://hallow.app.link/Bh9px8hHl1b"><span class="k">App</span><span class="n">Hallow</span><span class="d">Guided prayer, the Rosary, sleep meditations and daily Gospel reflection.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://link.ascension-app.com/JLwnGim42Ab"><span class="k">App</span><span class="n">Ascension</span><span class="d">The Bible and Catechism side by side with the podcasts that explain them.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="#monastery"><span class="k">Page</span><span class="n">Staying in a monastery</span><span class="d">A few days of silence and prayer as a guest.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.usccb.org/how-to-pray-the-rosary"><span class="k">How to<i>Added</i></span><span class="n">Pray the Rosary</span><span class="d">Every prayer and all four sets of mysteries, step by step.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.ignatianspirituality.com/ignatian-prayer/the-examen/"><span class="k">Practice<i>Added</i></span><span class="n">The Daily Examen</span><span class="d">St. Ignatius&#x27;s evening prayer: where was God in my day?</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://universalis.com"><span class="k">Daily<i>Added</i></span><span class="n">Liturgy of the Hours</span><span class="d">The Church&#x27;s own daily prayer of psalms, morning and evening.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://pray-as-you-go.org"><span class="k">Audio<i>Added</i></span><span class="n">Pray As You Go</span><span class="d">A daily prayer of about twelve minutes with music and Scripture, from the Jesuits.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.thedivinemercy.org"><span class="k">Devotion<i>Added</i></span><span class="n">Divine Mercy</span><span class="d">The chaplet and message given through St. Faustina: Jesus, I trust in You.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.franciscanmedia.org/saint-of-the-day/"><span class="k">Daily<i>Added</i></span><span class="n">Saint of the Day</span><span class="d">One friend in heaven each morning.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<section class="prayers" aria-label="First prayers">
+  <p class="num">Four prayers to know by heart</p>
+  <div>
+  <details><summary>The Sign of the Cross</summary><p>In the name of the Father, and of the Son, and of the Holy Spirit. Amen.</p></details>
+  <details><summary>Our Father</summary><p>Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.</p></details>
+  <details><summary>Hail Mary</summary><p>Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.</p></details>
+  <details><summary>Glory Be</summary><p>Glory be to the Father, and to the Son, and to the Holy Spirit, as it was in the beginning, is now, and ever shall be, world without end. Amen.</p></details>
+  </div>
+</section>
+
+<section class="room" id="mass">
+  <figure><img src="art/supper.jpg" width="960" height="541" alt="The Last Supper, Leonardo da Vinci" loading=lazy><figcaption><b>The Last Supper</b><span>Leonardo da Vinci, c. 1495–98</span><span>Santa Maria delle Grazie, Milan</span></figcaption></figure>
+  <div class="list"><p class="num">Room V</p><h2>Mass and the sacraments</h2><p class="note">Do this in memory of me. What Leonardo painted on a refectory wall happens on every altar. The heart of Catholic life is lived in person.</p>
+<a class="r" href="https://masstimes.org/"><span class="k">Finder</span><span class="n">Find a Holy Mass</span><span class="d">Mass and confession times for churches near you, anywhere in the world.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="#visiting"><span class="k">Page</span><span class="n">Visiting a church</span><span class="d">What to expect on a first visit, and what everything means.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><span class="k">Sacrament<i>Added</i></span><span class="n">Confession</span><span class="d">What reconciliation is and how to go, including after many years away.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM"><span class="k">Catechism<i>Added</i></span><span class="n">The seven sacraments</span><span class="d">Baptism, Confirmation, Eucharist, Penance (also called Reconciliation), Anointing of the Sick, Holy Orders, Matrimony. See part two.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<section class="room" id="healing">
+  <figure><img src="art/meadow.jpg" width="960" height="1229" alt="Madonna of the Meadow, Raphael" loading=lazy><figcaption><b>Madonna of the Meadow</b><span>Raphael, 1505–06</span><span>Kunsthistorisches Museum, Vienna</span></figcaption></figure>
+  <div class="list"><p class="num">Room VI</p><h2>Healing</h2><p class="note">A mother watching over children at play. For the wounded places; faith and good professional care belong together.</p>
+<a class="r" href="https://youtu.be/euOy4JuzC3Y"><span class="k">Video</span><span class="n">Healing in the Gaze of Jesus</span><span class="d">Seeking healing? Fr. Mike Schmitz and Sr. Miriam James Heidland on letting Christ look at you as you are.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="#healed"><span class="k">Page</span><span class="n">Healing in Christ</span><span class="d">What the Church teaches about healing, and its honest limits.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<section class="room" id="body">
+  <figure><img src="art/adam.jpg" width="960" height="436" alt="The Creation of Adam, Michelangelo" loading=lazy><figcaption><b>The Creation of Adam</b><span>Michelangelo, c. 1512</span><span>Sistine Chapel, Vatican City</span></figcaption></figure>
+  <div class="list"><p class="num">Room VII</p><h2>Theology of the Body</h2><p class="note">Formed by a touch: the body is willed and loved by God. St. John Paul II on love, the body and what it means to be human.</p>
+<a class="r" href="#thebody"><span class="k">Page</span><span class="n">What the body is for</span><span class="d">The teaching in ten ideas.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/cqrD-d_jiw8"><span class="k">Video</span><span class="n">Theology of the Body crash course</span><span class="d">Fr. Mike Schmitz, session one: from the beginning.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/8BH5kaPFCTw"><span class="k">Video</span><span class="n">What Catholics do and don&#x27;t believe about the body</span><span class="d">Why the body matters and is never merely a shell.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU"><span class="k">Podcast</span><span class="n">Theology of the Body podcast</span><span class="d">The teaching unfolded slowly, episode by episode.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<section class="room" id="listen">
+  <figure><img src="art/magnificat.jpg" width="960" height="960" alt="Madonna of the Magnificat, Sandro Botticelli" loading=lazy><figcaption><b>Madonna of the Magnificat</b><span>Sandro Botticelli, c. 1483</span><span>Uffizi, Florence</span></figcaption></figure>
+  <div class="list"><p class="num">Room VIII</p><h2>Listen</h2><p class="note">Mary writes down her song: my soul magnifies the Lord. For the commute, the kitchen and the quiet hour.</p>
+<a class="r" href="https://open.spotify.com/show/4audpwYFJYOGvS5fdXU0Kn"><span class="k">Podcast</span><span class="n">Catholic Classics</span><span class="d">The great spiritual books read aloud with commentary.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://open.spotify.com/playlist/6ArbX1KUm3ecS5PNJbC7Qj"><span class="k">Playlist</span><span class="n">Catholic Music</span><span class="d">A Spotify playlist of Catholic music for prayer and praise.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://open.spotify.com/playlist/3CZtfPXQ3ZZLlKCVvfFG5Y"><span class="k">Playlist<i>Wider Christian</i></span><span class="n">Contemporary Christian Music</span><span class="d">Modern worship songs from across the Christian world.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<section class="room" id="watch">
+  <figure><img src="art/transfiguration.jpg" width="960" height="1447" alt="The Transfiguration, Raphael" loading=lazy><figcaption><b>The Transfiguration</b><span>Raphael, 1516–20</span><span>Pinacoteca Vaticana, Vatican City</span></figcaption></figure>
+  <div class="list"><p class="num">Room IX</p><h2>Watch</h2><p class="note">They saw his glory. Films that carry the faith in story.</p>
+<div class="r"><span class="k">Film, 1943<i>Rent or stream</i></span><span class="n">The Song of Bernadette</span><span class="d">The girl of Lourdes who saw Our Lady and would not deny it.</span></div>
+<div class="r"><span class="k">Film, 2004<i>Rent or stream</i></span><span class="n">The Passion of the Christ</span><span class="d">The last twelve hours of Jesus&#x27;s life. Very graphic.</span></div>
+<div class="r"><span class="k">Film, 2020<i>Rent or stream</i></span><span class="n">Fatima</span><span class="d">Three shepherd children and the apparitions of 1917 in Portugal.</span></div>
+<a class="r" href="https://watch.thechosen.tv/"><span class="k">Series<i>Wider Christian</i></span><span class="n">The Chosen</span><span class="d">The life of Jesus through the eyes of those he called.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/qJXmdY4lVR0"><span class="k">Film, 2019</span><span class="n">A Hidden Life</span><span class="d">Blessed Franz Jägerstätter, the Austrian farmer who refused to swear loyalty to Hitler. Official trailer.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/LhIfV67Fnc8"><span class="k">Film, 1965</span><span class="n">The Sound of Music</span><span class="d">Vocation, family and courage, with an abbey at its heart. On YouTube Movies.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/j2KDj7qxnds"><span class="k">Film, 2014<i>Wider Christian</i></span><span class="n">God&#x27;s Not Dead</span><span class="d">A student defends his belief in God before his philosophy class. Official trailer.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://youtu.be/eQm6xJ9W-aM"><span class="k">Film, 2017<i>Wider Christian</i></span><span class="n">The Case for Christ</span><span class="d">A sceptical journalist sets out to disprove the Resurrection.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<div class="r"><span class="k">Film, 2019<i>Rent or stream</i></span><span class="n">By the Grace of God</span><span class="d">A French drama about survivors of clergy abuse in Lyon seeking justice. Heavy, and unusual on a beginner&#x27;s list.</span></div>
+  </div>
+</section>
+<section class="room" id="read">
+  <figure><img src="art/pradoann.jpg" width="960" height="764" alt="The Annunciation, Fra Angelico" loading=lazy><figcaption><b>The Annunciation</b><span>Fra Angelico, c. 1426</span><span>Museo del Prado, Madrid</span></figcaption></figure>
+  <div class="list"><p class="num">Room X</p><h2>Read</h2><p class="note">The book lies open on her lap. Ten books for the first year, easiest first.</p>
+<div class="r"><span class="k">Scott and Kimberly Hahn<i>Added</i></span><span class="n">Rome Sweet Home</span><span class="d">A conversion story that reads like a letter from friends.</span></div>
+<div class="r"><span class="k">St. Thérèse of Lisieux<i>Added</i></span><span class="n">The Story of a Soul</span><span class="d">The little way of trust and love.</span></div>
+<div class="r"><span class="k">C.S. Lewis<i>Added</i></span><span class="n">Mere Christianity</span><span class="d">An Anglican&#x27;s case for the faith all Christians share.</span></div>
+<div class="r"><span class="k">Scott Hahn<i>Added</i></span><span class="n">The Lamb&#x27;s Supper</span><span class="d">The Mass seen as heaven on earth.</span></div>
+<div class="r"><span class="k">St. Augustine<i>Added</i></span><span class="n">Confessions</span><span class="d">The restless heart, in his own words.</span></div>
+<div class="r"><span class="k">St. Francis de Sales<i>Added</i></span><span class="n">Introduction to the Devout Life</span><span class="d">Holiness for people with ordinary lives.</span></div>
+<div class="r"><span class="k">Thomas à Kempis<i>Added</i></span><span class="n">The Imitation of Christ</span><span class="d">Short chapters to read one at a time.</span></div>
+<div class="r"><span class="k">G.K. Chesterton<i>Added</i></span><span class="n">Orthodoxy</span><span class="d">Joyful, paradoxical, bracing.</span></div>
+<div class="r"><span class="k">Benedict XVI<i>Added</i></span><span class="n">Jesus of Nazareth</span><span class="d">A pope&#x27;s portrait of the Lord.</span></div>
+<div class="r"><span class="k">St. John Paul II<i>Added</i></span><span class="n">Man and Woman He Created Them</span><span class="d">The Theology of the Body at its source.</span></div>
+  </div>
+</section>
+<section class="room" id="deeper">
+  <figure><img src="art/lamb.jpg" width="960" height="702" alt="The Ghent Altarpiece, Hubert and Jan van Eyck" loading=lazy><figcaption><b>The Ghent Altarpiece</b><span>Hubert and Jan van Eyck, 1432</span><span>St Bavo's Cathedral, Ghent</span></figcaption></figure>
+  <div class="list"><p class="num">Room XI</p><h2>Ask and go deeper</h2><p class="note">Twelve panels around one Lamb. When the questions get more specific.</p>
+<a class="r" href="https://www.catholic.com"><span class="k">Answers<i>Added</i></span><span class="n">Catholic Answers</span><span class="d">Thousands of clear replies to objections and honest questions.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.newadvent.org"><span class="k">Library<i>Added</i></span><span class="n">New Advent</span><span class="d">The Church Fathers, the Summa of St. Thomas Aquinas and the Catholic Encyclopedia.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.magisterium.com"><span class="k">Tool<i>Added</i></span><span class="n">Magisterium AI</span><span class="d">Ask a question and receive answers drawn from Church documents, with sources.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.vaticannews.va/en.html"><span class="k">News<i>Added</i></span><span class="n">Vatican News</span><span class="d">The Pope and the worldwide Church, day by day.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+<a class="r" href="https://www.ewtn.com"><span class="k">Media<i>Added</i></span><span class="n">EWTN</span><span class="d">Catholic television and radio, with daily Mass broadcast live.</span><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+<p id="none" hidden>Nothing matches that search. Try a simpler word, such as rosary, Bible or film.</p>
+
+<style>
+.coll{padding:100px 0 40px;scroll-margin-top:40px}
+.coll h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 30px}
+.hang{columns:3 260px;column-gap:34px}
+.hang figure{break-inside:avoid;margin-bottom:38px}
+</style>
+<section class="coll" id="collection">
+  <p class="num">The paintings on these walls</p>
+  <h2>The collection</h2>
+  <div class="hang"><figure><img src="art/wilton.jpg" width="960" height="750" alt="The Wilton Diptych, Unknown master" loading=lazy><figcaption><b>The Wilton Diptych</b><span>Unknown master, c. 1395–99</span><span>National Gallery, London</span></figcaption></figure><figure><img src="art/keys.jpg" width="960" height="579" alt="The Delivery of the Keys, Pietro Perugino" loading=lazy><figcaption><b>The Delivery of the Keys</b><span>Pietro Perugino, c. 1481–82</span><span>Sistine Chapel, Vatican City</span></figcaption></figure><figure><img src="art/cestello.jpg" width="960" height="904" alt="The Cestello Annunciation, Sandro Botticelli" loading=lazy><figcaption><b>The Cestello Annunciation</b><span>Sandro Botticelli, 1489–90</span><span>Uffizi, Florence</span></figcaption></figure><figure><img src="art/leoann.jpg" width="960" height="435" alt="The Annunciation, Leonardo da Vinci" loading=lazy><figcaption><b>The Annunciation</b><span>Leonardo da Vinci, c. 1472–76</span><span>Uffizi, Florence</span></figcaption></figure><figure><img src="art/disputa.jpg" width="960" height="692" alt="The Disputation of the Holy Sacrament, Raphael" loading=lazy><figcaption><b>The Disputation of the Holy Sacrament</b><span>Raphael, 1509–10</span><span>Stanza della Segnatura, Vatican City</span></figcaption></figure><figure><img src="art/annunciation.jpg" width="960" height="665" alt="The Annunciation, Fra Angelico" loading=lazy><figcaption><b>The Annunciation</b><span>Fra Angelico, c. 1440–45</span><span>Convent of San Marco, Florence</span></figcaption></figure><figure><img src="art/supper.jpg" width="960" height="541" alt="The Last Supper, Leonardo da Vinci" loading=lazy><figcaption><b>The Last Supper</b><span>Leonardo da Vinci, c. 1495–98</span><span>Santa Maria delle Grazie, Milan</span></figcaption></figure><figure><img src="art/meadow.jpg" width="960" height="1229" alt="Madonna of the Meadow, Raphael" loading=lazy><figcaption><b>Madonna of the Meadow</b><span>Raphael, 1505–06</span><span>Kunsthistorisches Museum, Vienna</span></figcaption></figure><figure><img src="art/adam.jpg" width="960" height="436" alt="The Creation of Adam, Michelangelo" loading=lazy><figcaption><b>The Creation of Adam</b><span>Michelangelo, c. 1512</span><span>Sistine Chapel, Vatican City</span></figcaption></figure><figure><img src="art/magnificat.jpg" width="960" height="960" alt="Madonna of the Magnificat, Sandro Botticelli" loading=lazy><figcaption><b>Madonna of the Magnificat</b><span>Sandro Botticelli, c. 1483</span><span>Uffizi, Florence</span></figcaption></figure><figure><img src="art/transfiguration.jpg" width="960" height="1447" alt="The Transfiguration, Raphael" loading=lazy><figcaption><b>The Transfiguration</b><span>Raphael, 1516–20</span><span>Pinacoteca Vaticana, Vatican City</span></figcaption></figure><figure><img src="art/pradoann.jpg" width="960" height="764" alt="The Annunciation, Fra Angelico" loading=lazy><figcaption><b>The Annunciation</b><span>Fra Angelico, c. 1426</span><span>Museo del Prado, Madrid</span></figcaption></figure><figure><img src="art/lamb.jpg" width="960" height="702" alt="The Ghent Altarpiece, Hubert and Jan van Eyck" loading=lazy><figcaption><b>The Ghent Altarpiece</b><span>Hubert and Jan van Eyck, 1432</span><span>St Bavo's Cathedral, Ghent</span></figcaption></figure><figure><img src="art/aquinas.jpg" width="960" height="1056" alt="The Triumph of St. Thomas Aquinas, Benozzo Gozzoli" loading=lazy><figcaption><b>The Triumph of St. Thomas Aquinas</b><span>Benozzo Gozzoli, c. 1470–75</span><span>Musée du Louvre, Paris</span></figcaption></figure><figure><img src="art/sistine.jpg" width="960" height="1316" alt="Sistine Madonna, Raphael" loading=lazy><figcaption><b>Sistine Madonna</b><span>Raphael, 1512–13</span><span>Gemäldegalerie Alte Meister, Dresden</span></figcaption></figure><figure><img src="art/immaculate.jpg" width="960" height="1408" alt="The Immaculate Conception of Los Venerables, Bartolomé Esteban Murillo" loading=lazy><figcaption><b>The Immaculate Conception of Los Venerables</b><span>Bartolomé Esteban Murillo, c. 1678</span><span>Museo del Prado, Madrid</span></figcaption></figure></div>
+</section>
+</main>
+
+<style>
+.time{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.time li{display:grid;grid-template-columns:clamp(96px,16vw,180px) 1fr;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.time time{font:400 clamp(19px,2.6vw,26px)/1.2 var(--display);color:var(--gold)}
+.time small{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.time .tW small{background:var(--sage);padding:1px 6px;color:var(--ink)}.time .tT small{border-bottom:1px solid var(--ink);color:var(--ink)}
+.time b{display:block;font:400 21px/1.25 var(--serif);margin:3px 0}.time p{margin:0;font-size:15px;color:var(--soft);max-width:40em}
+.wvs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px 34px;margin-bottom:40px}
+.wv{border-top:1px solid var(--gold);padding-top:14px}
+.wv:first-child{background:var(--tint);padding:14px 16px;border:1px solid var(--gold)}
+.wv h3{font:400 27px/1.15 var(--display);color:var(--gold);margin-bottom:10px}
+.wv dl{margin:0}.wv dt{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+.wv dd{margin:2px 0 0;font:400 15.5px/1.5 var(--serif)}
+.ch{margin-top:14px;padding-top:10px;border-top:1px solid var(--rule)}.ch p{margin:0 0 8px;font-size:14px;color:var(--soft)}.ch b{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.back{margin:30px 0;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+</style>
+<main class="wrap view" id="history" data-view="history">
+<p class="num">A short history</p><h2 class="big">Two thousand years, and what came before</h2>
+<p class="lede">The Church did not appear in an empty world. This timeline sets her story beside the great religions and world views, and it includes the chapters Catholics are not proud of. Dates are selected and many are approximate.</p>
+<ol class="time"><li class="tW"><time>c. 1800 BC</time><div><small>World religions</small><b>Abraham</b><p>By tradition, God calls Abraham and makes a covenant with him. Jews, Christians and Muslims all look back to him.</p></div></li><li class="tW"><time>c. 1500 BC</time><div><small>World religions</small><b>The Vedas</b><p>The oldest Hindu scriptures take shape in India. Hinduism has no single founder and grows over many centuries.</p></div></li><li class="tW"><time>c. 1250 BC</time><div><small>World religions</small><b>Moses and Sinai</b><p>By tradition, the Exodus from Egypt and the giving of the Law. Judaism's defining event.</p></div></li><li class="tW"><time>Date debated</time><div><small>World religions</small><b>Zarathustra</b><p>The Persian prophet of Zoroastrianism. Scholars place him anywhere between about 1500 and 600 BC.</p></div></li><li class="tW"><time>6th–5th c. BC</time><div><small>World religions</small><b>A century of teachers</b><p>Confucius (551–479 BC) in China; Laozi, by tradition the source of Taoism; Mahavira and Jainism in India; and Siddhartha Gautama, the Buddha, around the 5th century BC.</p></div></li><li class="tC"><time>c. 6–4 BC</time><div><small>The Church</small><b>The birth of Jesus</b><p>In Bethlehem, under Herod the Great. Christians confess him as God made man.</p></div></li><li class="tC"><time>c. AD 30–33</time><div><small>The Church</small><b>Cross, Resurrection, Pentecost</b><p>Jesus is crucified under Pontius Pilate and rises on the third day. Fifty days later the Holy Spirit descends on the apostles and the Church begins her mission.</p></div></li><li class="tC"><time>c. 50–100</time><div><small>The Church</small><b>The New Testament is written</b><p>Paul's letters come first, then the Gospels and the remaining books.</p></div></li><li class="tC"><time>c. 64–67</time><div><small>The Church</small><b>Peter and Paul die in Rome</b><p>Both are martyred under Nero. The exact years are uncertain.</p></div></li><li class="tC"><time>313</time><div><small>The Church</small><b>The Edict of Milan</b><p>Constantine and Licinius grant Christians toleration. It did not make Christianity the official religion of the empire.</p></div></li><li class="tC"><time>325</time><div><small>The Church</small><b>Council of Nicaea</b><p>The first ecumenical council confesses Christ as true God, 'consubstantial with the Father'.</p></div></li><li class="tC"><time>381</time><div><small>The Church</small><b>Council of Constantinople</b><p>Confesses the divinity of the Holy Spirit and completes the Creed still prayed at Mass.</p></div></li><li class="tC"><time>393 · 397</time><div><small>The Church</small><b>The Bible's contents are listed</b><p>Councils at Hippo and Carthage list the books received as Scripture, and a similar list is linked to a Roman synod of 382. St. Jerome translates them into Latin.</p></div></li><li class="tC"><time>431 · 451</time><div><small>The Church</small><b>Ephesus and Chalcedon</b><p>Mary is called Mother of God; Christ is confessed as one person in two natures, divine and human.</p></div></li><li class="tC"><time>c. 530</time><div><small>The Church</small><b>The Rule of St. Benedict</b><p>Monasteries become the schools, farms and libraries of Europe.</p></div></li><li class="tW"><time>622</time><div><small>World religions</small><b>Islam</b><p>Muhammad (c. 570–632) leaves Mecca for Medina, the event from which the Muslim calendar is counted.</p></div></li><li class="tT"><time>1054</time><div><small>Hard chapters</small><b>East and West part</b><p>The conventional date of the break between Rome and Constantinople. The separation in fact grew over centuries. In 1965 Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications; full communion is not yet restored.</p></div></li><li class="tT"><time>1095–1291</time><div><small>Hard chapters</small><b>The Crusades</b><p>The major armed expeditions to the Holy Land, from Urban II's call to the fall of Acre. Mixed in motive and often brutal in practice; a painful legacy for Jews, Muslims and Eastern Christians.</p></div></li><li class="tC"><time>c. 1209 · 1216</time><div><small>The Church</small><b>Francis and Dominic</b><p>Francis's brotherhood receives the pope's spoken approval; the Order of Preachers is confirmed. Together they renew the Church through poverty and preaching.</p></div></li><li class="tC"><time>1265–74</time><div><small>The Church</small><b>The Summa Theologiae</b><p>St. Thomas Aquinas sets out faith and reason together. He left it unfinished at his death.</p></div></li><li class="tW"><time>1469</time><div><small>World religions</small><b>Sikhism</b><p>Guru Nanak is born in the Punjab and teaches devotion to one God.</p></div></li><li class="tT"><time>1517</time><div><small>Hard chapters</small><b>The Reformation</b><p>Martin Luther's protest begins the divisions that produce the Protestant communities. England's break with Rome is made formal in 1534.</p></div></li><li class="tC"><time>1545–63</time><div><small>The Church</small><b>Council of Trent</b><p>Clarifies doctrine on Scripture, grace and the sacraments, and reforms the clergy.</p></div></li><li class="tT"><time>1633</time><div><small>Hard chapters</small><b>Galileo</b><p>Galileo is condemned for teaching that the earth moves. In 1992 St. John Paul II acknowledged serious errors in how the case was handled, above all the failure to tell a scientific question from a matter of faith.</p></div></li><li class="tW"><time>1700s–1800s</time><div><small>World religions</small><b>The Enlightenment and modern atheism</b><p>Reason is set against revelation; thinkers such as Feuerbach, Marx and Nietzsche argue that God is a human projection.</p></div></li><li class="tW"><time>1863</time><div><small>World religions</small><b>The Bahá'í Faith</b><p>Bahá'u'lláh announces his mission in Baghdad.</p></div></li><li class="tC"><time>1869–70</time><div><small>The Church</small><b>First Vatican Council</b><p>Teaches on faith and reason and defines papal infallibility, which covers only solemn definitions on faith and morals, not everything a pope says. Suspended in 1870.</p></div></li><li class="tC"><time>1962–65</time><div><small>The Church</small><b>Second Vatican Council</b><p>The 21st ecumenical council the Catholic Church recognises. Sixteen documents on the Church, Scripture, liturgy, religious freedom and other religions.</p></div></li><li class="tC"><time>1992</time><div><small>The Church</small><b>Catechism of the Catholic Church</b><p>St. John Paul II promulgates the first universal catechism in four centuries.</p></div></li><li class="tT"><time>2000</time><div><small>Hard chapters</small><b>The Day of Pardon</b><p>On 12 March, in the Jubilee year, St. John Paul II publicly asks God's forgiveness, on behalf of the Church, for the sins of her children through history.</p></div></li><li class="tT"><time>2002 onward</time><div><small>Hard chapters</small><b>The abuse crisis</b><p>The sexual abuse of minors by clergy, and its concealment, comes to light across the world. A grave wound, still being faced.</p></div></li><li class="tC"><time>2025</time><div><small>The Church</small><b>Pope Leo XIV</b><p>Elected on 8 May 2025, the successor of St. Peter today.</p></div></li></ol>
+<p class="back"><a href="#worldviews">Next: how the world views differ &rarr;</a> &nbsp; <a href="#library">Into the library</a></p>
+</main><main class="wrap view" id="worldviews" data-view="worldviews">
+<p class="num">Compare</p><h2 class="big">How the world views differ</h2>
+<p class="lede">Every world view, religious or not, answers the same six questions: what is ultimately real, what a human being is, what has gone wrong, how it is put right, what follows death, and who Jesus is. Each tradition below is summarised as its own followers would recognise it. Every one of them is more varied than a card can show, so read them in their own words as well.</p>
+<div class="wvs"><article class="wv"><h3>Catholic Christianity</h3><dl><dt>God or ultimate reality</dt><dd>One God in three Persons: Father, Son and Holy Spirit. A Creator who is love.</dd><dt>The human person</dt><dd>Made in God's image, body and soul, for communion with God.</dd><dt>What has gone wrong</dt><dd>Sin: a rupture in that communion which we cannot repair alone.</dd><dt>The remedy</dt><dd>Grace. God became man in Jesus, died and rose; this is received in faith and the sacraments and lived in love.</dd><dt>After death</dt><dd>Judgment; heaven, a purification for some on the way to it, or hell; the resurrection of the body.</dd><dt>Jesus</dt><dd>True God and true man, the one Saviour.</dd></dl><div class="ch"><p><b>The measure used on this page</b>The other entries are described first in their own terms, then in the light of what the Church teaches about them.</p></div></article><article class="wv"><h3>Eastern Orthodoxy</h3><dl><dt>God or ultimate reality</dt><dd>The Trinity, as in the Nicene Creed.</dd><dt>The human person</dt><dd>In God's image, called to share God's life (theosis).</dd><dt>What has gone wrong</dt><dd>Sin and death.</dd><dt>The remedy</dt><dd>Christ's death and resurrection, lived in the sacraments (holy mysteries) and prayer.</dd><dt>After death</dt><dd>Judgment, heaven or hell, the resurrection of the body.</dd><dt>Jesus</dt><dd>True God and true man, the Saviour.</dd></dl><div class="ch"><p><b>What the Church affirms</b>Apostolic succession, priesthood and true sacraments, above all the Eucharist; a very close bond.</p><p><b>Where she differs</b>The role of the Bishop of Rome. Full communion has been broken since about 1054 and is sought through prayer and dialogue.</p></div></article><article class="wv"><h3>Protestant Christianity</h3><dl><dt>God or ultimate reality</dt><dd>The Trinity, as in the Nicene Creed.</dd><dt>The human person</dt><dd>In God's image, fallen and loved.</dd><dt>What has gone wrong</dt><dd>Sin separates us from God.</dd><dt>The remedy</dt><dd>Christ's death and resurrection, received by faith; Scripture as the final authority. A very wide family of churches.</dd><dt>After death</dt><dd>Heaven or hell; the resurrection of the body.</dd><dt>Jesus</dt><dd>True God and true man, the Saviour.</dd></dl><div class="ch"><p><b>What the Church affirms</b>Baptism joins them to Christ. Scripture, faith, hope, charity and gifts of the Holy Spirit are truly present.</p><p><b>Where she differs</b>Authority and the Church, the number and meaning of the sacraments, Holy Orders and the fullness of the Eucharist.</p></div></article><article class="wv"><h3>Judaism</h3><dl><dt>God or ultimate reality</dt><dd>One God, Creator of all, who made a covenant with Israel.</dd><dt>The human person</dt><dd>Made in God's image, free and responsible.</dd><dt>What has gone wrong</dt><dd>Turning away from God and his commandments.</dd><dt>The remedy</dt><dd>Faithfulness to the Torah, repentance, prayer and deeds of justice and mercy.</dd><dt>After death</dt><dd>Beliefs vary; many affirm a world to come and the resurrection of the dead.</dd><dt>Jesus</dt><dd>Not the Messiah and not divine.</dd></dl><div class="ch"><p><b>What the Church affirms</b>The Church received the Old Testament through the Jewish people. God's gifts and call to Israel are irrevocable. Antisemitism is rejected.</p><p><b>Where she differs</b>The Church confesses Jesus as the Messiah in whom God's plan reaches its fullness.</p></div></article><article class="wv"><h3>Islam</h3><dl><dt>God or ultimate reality</dt><dd>One God (Allah), absolutely one, merciful and all-powerful.</dd><dt>The human person</dt><dd>God's servant and steward on earth, born without inherited sin.</dd><dt>What has gone wrong</dt><dd>Forgetting God and disobeying him.</dd><dt>The remedy</dt><dd>Submission to God: the Five Pillars and the guidance of the Qur'an revealed to Muhammad.</dd><dt>After death</dt><dd>Judgment; paradise or hell.</dd><dt>Jesus</dt><dd>Isa, a great prophet born of the Virgin Mary; not God's Son, and in the majority view not crucified.</dd></dl><div class="ch"><p><b>What the Church affirms</b>Worship of the one Creator, reverence for Jesus and Mary, expectation of judgment, prayer, almsgiving and fasting.</p><p><b>Where she differs</b>Jesus is the Son of God and the unique Saviour; God is Trinity.</p></div></article><article class="wv"><h3>Hinduism</h3><dl><dt>God or ultimate reality</dt><dd>Very diverse. One ultimate reality (Brahman), worshipped in many forms; some traditions are devoted to one personal God.</dd><dt>The human person</dt><dd>An eternal self (atman) passing through many lives.</dd><dt>What has gone wrong</dt><dd>Ignorance of our true nature; karma binds us to the cycle of rebirth.</dd><dt>The remedy</dt><dd>Paths of knowledge, devotion and selfless action leading to liberation (moksha).</dd><dt>After death</dt><dd>Rebirth, until liberation.</dd><dt>Jesus</dt><dd>Often honoured as a holy teacher or a manifestation of the divine.</dd></dl><div class="ch"><p><b>What the Church affirms</b>Its contemplation of the divine mystery and its search for liberation through asceticism, meditation and loving devotion.</p><p><b>Where she differs</b>Christ is the way, the truth and the life, and not one revelation among several.</p></div></article><article class="wv"><h3>Buddhism</h3><dl><dt>God or ultimate reality</dt><dd>No creator God at the centre; the question is set aside. Traditions vary.</dd><dt>The human person</dt><dd>No permanent self; a stream of changing states.</dd><dt>What has gone wrong</dt><dd>Suffering, which arises from craving and attachment.</dd><dt>The remedy</dt><dd>The Noble Eightfold Path, leading to awakening (nirvana).</dd><dt>After death</dt><dd>Rebirth, until nirvana.</dd><dt>Jesus</dt><dd>Respected by many as a wise teacher; no role in the teaching.</dd></dl><div class="ch"><p><b>What the Church affirms</b>Its recognition that this changing world cannot satisfy us and its serious pursuit of liberation.</p><p><b>Where she differs</b>Salvation is a gift from a personal God, given in Christ.</p></div></article><article class="wv"><h3>Sikhism</h3><dl><dt>God or ultimate reality</dt><dd>One God, formless and eternal.</dd><dt>The human person</dt><dd>Able to be united with God.</dd><dt>What has gone wrong</dt><dd>Self-centredness, which hides God from us.</dd><dt>The remedy</dt><dd>Remembering God's name, honest work, sharing and service, following the Gurus' teaching.</dd><dt>After death</dt><dd>Rebirth, until union with God.</dd><dt>Jesus</dt><dd>Respected; no role in the teaching.</dd></dl><div class="ch"><p><b>What the Church affirms</b>Devotion to one God and generous service of others.</p><p><b>Where she differs</b>God has spoken definitively in his Son, Jesus Christ.</p></div></article><article class="wv"><h3>Atheism and secular humanism</h3><dl><dt>God or ultimate reality</dt><dd>No God. Nature is all there is.</dd><dt>The human person</dt><dd>A product of evolution; dignity grounded in reason and empathy.</dd><dt>What has gone wrong</dt><dd>Ignorance, suffering and injustice.</dd><dt>The remedy</dt><dd>Science, reason and human solidarity.</dd><dt>After death</dt><dd>Death is the end of the person.</dd><dt>Jesus</dt><dd>A historical figure; for many, a moral teacher.</dd></dl><div class="ch"><p><b>What the Church affirms</b>The Church takes atheism seriously and recognises that it can spring from a desire for human freedom, or from the failures of believers.</p><p><b>Where she differs</b>The desire for God is written in the human heart; without God, human dignity loses its foundation.</p></div></article><article class="wv"><h3>Agnosticism</h3><dl><dt>God or ultimate reality</dt><dd>Whether God exists is unknown, perhaps unknowable.</dd><dt>The human person</dt><dd>Views vary.</dd><dt>What has gone wrong</dt><dd>Views vary.</dd><dt>The remedy</dt><dd>Honest suspension of judgment; living well without certainty.</dd><dt>After death</dt><dd>Unknown.</dd><dt>Jesus</dt><dd>Views vary.</dd></dl><div class="ch"><p><b>What the Church affirms</b>The honesty of someone who will not pretend to know.</p><p><b>Where she differs</b>Everyone is called to keep seeking the truth, and God can be known; the search should not stop at a shrug.</p></div></article><article class="wv"><h3>Spiritual but not religious</h3><dl><dt>God or ultimate reality</dt><dd>Varied: a universal energy, the universe, or the divine within.</dd><dt>The human person</dt><dd>A spiritual being on a personal journey.</dd><dt>What has gone wrong</dt><dd>Disconnection from one's true self or from the whole.</dd><dt>The remedy</dt><dd>Self-discovery, meditation and practices chosen from many traditions.</dd><dt>After death</dt><dd>Often reincarnation or a return to the source.</dd><dt>Jesus</dt><dd>An enlightened teacher among others.</dd></dl><div class="ch"><p><b>What the Church affirms</b>A real hunger for meaning, silence and transcendence.</p><p><b>Where she differs</b>God is personal, has spoken, and comes to us; we are found more than we find.</p></div></article></div>
+<div class="three"><div><h3>What the Church holds about all of them</h3><p>She rejects nothing that is true and holy in other religions, and she proclaims Christ as the fullness of truth. Both at once.</p></div>
+<div><h3>Those who have never known Christ</h3><p>Those who, through no fault of their own, do not know Christ or his Church, but seek God sincerely and follow their conscience, can be saved, always through Christ.</p></div>
+<div><h3>Freedom</h3><p>Every person has the right to religious freedom and the duty to seek the truth. Faith that is forced is not faith.</p></div></div>
+<p class="back"><a href="#history">The history behind these &rarr;</a> &nbsp; <a href="#library">Into the library</a></p>
+</main><main class="wrap view" id="media" data-view="media">
+<p class="num">Watch, listen, follow</p><h2 class="big">Films, music, apps and voices</h2>
+<p class="lede">Everything to put on your phone, your screen and your headphones, in one place.</p>
+<p class="roomnav"><a href="#apps">Apps</a><a href="#films">Films and series</a><a href="#music">Music</a><a href="#podcasts">Podcasts</a><a href="#follow">People to follow</a></p>
+<section class="msec" id="apps"><h3 class="grp">Apps</h3><p class="note">Start with one. Hallow for prayer, or Ascension for the Bible.</p><div class="list"><a class="r" href="https://hallow.app.link/Bh9px8hHl1b"><span class="k">Prayer</span><span class="n">Hallow</span><span class="d">Guided prayer, the Rosary, sleep meditations and daily Gospel reflection.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://link.ascension-app.com/JLwnGim42Ab"><span class="k">Bible and Catechism</span><span class="n">Ascension</span><span class="d">The Bible and Catechism side by side with the podcasts that explain them.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://app.formed.org/app/collections/116436"><span class="k">Films and courses</span><span class="n">Formed</span><span class="d">Catholic films, talks and courses on demand. Many parishes give free access.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://pray-as-you-go.org"><span class="k">Daily prayer<i>Added</i></span><span class="n">Pray As You Go</span><span class="d">About twelve minutes a day of music, Scripture and silence, from the Jesuits.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://universalis.com"><span class="k">Liturgy of the Hours<i>Added</i></span><span class="n">Universalis</span><span class="d">The Church&#x27;s daily prayer and Mass readings on your phone.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.youcat.org"><span class="k">Catechism<i>Added</i></span><span class="n">YOUCAT</span><span class="d">The faith explained for young people, with a daily app.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.magisterium.com"><span class="k">Questions<i>Added</i></span><span class="n">Magisterium AI</span><span class="d">Answers drawn from Church documents, with sources.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://get.theapp.co/b170"><span class="k">Bible<i>Wider Christian</i></span><span class="n">Street Light</span><span class="d">The Bible through rap and music.</span><span class="go" aria-hidden="true">&rarr;</span></a></div></section>
+<section class="msec" id="films"><h3 class="grp">Films and series</h3><p class="note">Where a film is marked rent or stream, look for it on your usual service; this site links only to official sources.</p><div class="list"><div class="r"><span class="k">Film, 1943<i>Rent or stream</i></span><span class="n">The Song of Bernadette</span><span class="d">The girl of Lourdes who saw Our Lady and would not deny it.</span></div><div class="r"><span class="k">Film, 2004<i>Rent or stream</i></span><span class="n">The Passion of the Christ</span><span class="d">The last twelve hours of Jesus&#x27;s life. Very graphic.</span></div><div class="r"><span class="k">Film, 2020<i>Rent or stream</i></span><span class="n">Fatima</span><span class="d">Three shepherd children and the apparitions of 1917 in Portugal.</span></div><a class="r" href="https://watch.thechosen.tv/"><span class="k">Series<i>Wider Christian</i></span><span class="n">The Chosen</span><span class="d">The life of Jesus through the eyes of those he called.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://youtu.be/qJXmdY4lVR0"><span class="k">Film, 2019</span><span class="n">A Hidden Life</span><span class="d">Blessed Franz Jägerstätter, the Austrian farmer who refused to swear loyalty to Hitler. Official trailer.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://youtu.be/LhIfV67Fnc8"><span class="k">Film, 1965</span><span class="n">The Sound of Music</span><span class="d">Vocation, family and courage, with an abbey at its heart. On YouTube Movies.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://youtu.be/j2KDj7qxnds"><span class="k">Film, 2014<i>Wider Christian</i></span><span class="n">God&#x27;s Not Dead</span><span class="d">A student defends his belief in God before his philosophy class. Official trailer.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://youtu.be/eQm6xJ9W-aM"><span class="k">Film, 2017<i>Wider Christian</i></span><span class="n">The Case for Christ</span><span class="d">A sceptical journalist sets out to disprove the Resurrection.</span><span class="go" aria-hidden="true">&rarr;</span></a><div class="r"><span class="k">Film, 2019<i>Rent or stream</i></span><span class="n">By the Grace of God</span><span class="d">A French drama about survivors of clergy abuse in Lyon seeking justice. Heavy, and unusual on a beginner&#x27;s list.</span></div></div></section>
+<section class="msec" id="music"><h3 class="grp">Music</h3><p class="note">Two playlists from Christ Embraced.</p><div class="list"><a class="r" href="https://open.spotify.com/playlist/6ArbX1KUm3ecS5PNJbC7Qj"><span class="k">Playlist</span><span class="n">Catholic Music</span><span class="d">A Spotify playlist of Catholic music for prayer and praise.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://open.spotify.com/playlist/3CZtfPXQ3ZZLlKCVvfFG5Y"><span class="k">Playlist<i>Wider Christian</i></span><span class="n">Contemporary Christian Music</span><span class="d">Modern worship songs from across the Christian world.</span><span class="go" aria-hidden="true">&rarr;</span></a></div></section>
+<section class="msec" id="podcasts"><h3 class="grp">Podcasts</h3><p class="note">For the commute, the kitchen and the quiet hour.</p><div class="list"><a class="r" href="https://open.spotify.com/show/4Pppt42NPK2XzKwNIoW7BR"><span class="k">Daily</span><span class="n">The Bible in a Year</span><span class="d">The whole Bible in 365 short episodes with Fr. Mike Schmitz.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://ascensionpress.com"><span class="k">Daily<i>Added</i></span><span class="n">The Catechism in a Year</span><span class="d">The whole Catechism, read and explained. Find it at Ascension or in any podcast app.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://open.spotify.com/show/4audpwYFJYOGvS5fdXU0Kn"><span class="k">Books</span><span class="n">Catholic Classics</span><span class="d">The great spiritual books read aloud with commentary.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU"><span class="k">Love and the body</span><span class="n">Theology of the Body podcast</span><span class="d">The teaching unfolded slowly, episode by episode.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.abidingtogetherpodcast.com"><span class="k">Healing<i>Added</i></span><span class="n">Abiding Together</span><span class="d">Sr. Miriam James Heidland, Michelle Benzinger and Heather Khym on healing and friendship with God.</span><span class="go" aria-hidden="true">&rarr;</span></a></div></section>
+<section class="msec" id="follow"><h3 class="grp">People to follow</h3><p class="note">Teachers worth your attention online. Being listed here does not mean agreement with everything each has said, and no screen replaces a parish.</p><div class="list"><a class="r" href="https://www.youtube.com/@AscensionPresents"><span class="k">Priest · YouTube</span><span class="n">Fr. Mike Schmitz</span><span class="d">Warm, quick and clear. On the Ascension Presents channel, and on Instagram.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.youtube.com/@BishopBarron"><span class="k">Bishop · YouTube<i>Added</i></span><span class="n">Bishop Robert Barron</span><span class="d">Faith, philosophy, film and culture from the founder of Word on Fire.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.youtube.com/@BreakingInTheHabit"><span class="k">Friar · YouTube<i>Added</i></span><span class="n">Fr. Casey Cole, OFM</span><span class="d">Breaking In The Habit: a Franciscan explains Catholic life with humour.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.youtube.com/@BrianHoldsworth"><span class="k">Layman · YouTube<i>Added</i></span><span class="n">Brian Holdsworth</span><span class="d">A convert&#x27;s thoughtful essays on why he believes.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.youtube.com/@ThomisticInstitute"><span class="k">Dominicans · YouTube<i>Added</i></span><span class="n">The Thomistic Institute</span><span class="d">Aquinas 101: short animated courses on St. Thomas, including the Five Ways.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.youtube.com/@pintswithaquinas"><span class="k">Layman · YouTube<i>Added</i></span><span class="n">Matt Fradd</span><span class="d">Pints With Aquinas: long conversations on theology and the Christian life.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.instagram.com/father_david_michael"><span class="k">Priest · Instagram<i>Added</i></span><span class="n">Fr. David Michael Moses</span><span class="d">A young Texan parish priest showing ordinary priestly life.</span><span class="go" aria-hidden="true">&rarr;</span></a><a class="r" href="https://www.abidingtogetherpodcast.com"><span class="k">Sister · Podcast<i>Added</i></span><span class="n">Sr. Miriam James Heidland, SOLT</span><span class="d">Speaks and writes on healing; co-host of Abiding Together.</span><span class="go" aria-hidden="true">&rarr;</span></a></div></section>
+</main><main class="wrap view" id="healed" data-view="healed">
+<p class="num">The physician</p><h2 class="big">Healing in Christ</h2>
+<p class="lede">People do not usually come to faith through arguments alone. They come carrying something: grief, shame, a wound someone else gave them, a thing they did and cannot undo. The Gospels show Jesus spending much of his time with exactly such people.</p>
+<div class="two"><figure class="fig"><img src="art/transfiguration.jpg" width="960" height="1447" alt="The Transfiguration, Raphael" loading=lazy><figcaption><b>The Transfiguration</b><span>Raphael, 1516–20</span><span>Pinacoteca Vaticana, Vatican City</span></figcaption><p class="aside">Look at the lower half: a father has brought his suffering son, and nobody can help. Glory above, need below, and Christ comes down to it.</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Christ heals the whole person</h3><p>He cured the sick and was moved by suffering. His healing also goes deeper than the body: freedom from sin and a restored friendship with God.</p></div>
+<div><h3>Two sacraments of healing</h3><p>The Church names two. In Confession, Christ forgives and reconciles. In the Anointing of the Sick, he strengthens those who are seriously ill.</p></div>
+<div><h3>Forgiveness received and given</h3><p>Being forgiven, and slowly learning to forgive, can heal what nothing else reaches. It is a road, and rarely a single moment.</p></div>
+</div></div>
+<div class="three">
+<div><h3>Pray for healing</h3><p>The Church encourages it, for yourself and for others, with confidence and with the outcome left in God's hands.</p></div>
+<div><h3>Healing is not guaranteed</h3><p>Even earnest prayer does not always bring recovery. The Catechism says so plainly, and St. Paul himself was not cured.</p></div>
+<div><h3>Staying ill is not weak faith</h3><p>Nobody should ever tell you that you are still suffering because you did not believe enough. The Church does not teach that.</p></div>
+<div><h3>Medicine and therapy remain</h3><p>Prayer does not replace treatment. See your doctor; see a therapist. Grace works with ordinary care and never against it.</p></div>
+<div><h3>Suffering can carry meaning</h3><p>Suffering is not good in itself. United with Christ on the Cross, it need not be wasted, and it can become love for others.</p></div>
+<div><h3>You need not do this alone</h3><p>A priest, a spiritual director, a trusted friend, a parish. Healing in Christ nearly always happens through people.</p></div>
+</div>
+<p class="num" style="margin-top:44px">Where to begin</p>
+<ol class="steps">
+<li><a href="https://youtu.be/euOy4JuzC3Y"><i>1</i><b>Healing in the Gaze of Jesus</b><span>Fr. Mike Schmitz and Sr. Miriam James Heidland on letting Christ look at you as you are.</span></a></li>
+<li><a href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><i>2</i><b>Go to Confession</b><span>If you are Catholic. If you are not yet, you may still ask a priest simply to talk.</span></a></li>
+<li><a href="https://www.abidingtogetherpodcast.com"><i>3</i><b>Abiding Together</b><span>A podcast on healing and friendship with God, hosted by Sr. Miriam, Michelle Benzinger and Heather Khym.</span></a></li>
+</ol>
+<p class="back"><a href="#wellbeing">Health, well-being and the Church &rarr;</a> &nbsp; <a href="#visiting">Visiting a church</a></p>
+</main><main class="wrap view" id="visiting" data-view="visiting">
+<p class="num">Your first visit</p><h2 class="big">Visiting a church</h2>
+<p class="lede">You do not need to be Catholic, to believe anything, or to know what to do. Churches are open to everyone. The only thing asked of a visitor is quiet respect; everything else on this page is explanation, so that nothing takes you by surprise.</p>
+<div class="two"><figure class="fig"><img src="art/keys.jpg" width="960" height="579" alt="The Delivery of the Keys, Pietro Perugino" loading=lazy><figcaption><b>The Delivery of the Keys</b><span>Pietro Perugino, c. 1481–82</span><span>Sistine Chapel, Vatican City</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Before you go</h3><p>Find a Mass time, arrive ten minutes early, silence your phone. Dress as you would for something that matters to your host: neat and modest is enough.</p></div>
+<div><h3>Where to sit</h3><p>Anywhere. The back is fine. Nobody will ask who you are, and nobody will mind.</p></div>
+<div><h3>What is expected of you</h3><p>Stillness and a low voice. You may follow what others do or simply sit throughout. Never make a gesture of faith you do not mean.</p></div>
+</div></div>
+<p class="num" style="margin-top:40px">What you will see, and what it means</p>
+<ol class="time">
+<li><time>The font</time><div><small>At the door</small><b>Holy water and the sign of the cross</b><p>Catholics dip their fingers and cross themselves, recalling their baptism. A visitor may, and need not.</p></div></li>
+<li><time>The lamp</time><div><small>Near the altar</small><b>Genuflecting towards the tabernacle</b><p>A red lamp burns beside a gold box, the tabernacle, where the Eucharist is kept. Catholics go down on one knee to adore Christ present there. You may bow, or do nothing.</p></div></li>
+<li><time>Standing</time><div><small>During Mass</small><b>Stand, sit, kneel</b><p>People stand for the opening, the Gospel and the Creed, sit for the readings and the homily, and kneel during the central prayer. Follow along if you wish, or stay seated.</p></div></li>
+<li><time>Peace</time><div><small>Before Communion</small><b>The sign of peace</b><p>People turn to those nearby with a nod or a handshake and say "Peace be with you". A nod in return is plenty.</p></div></li>
+<li><time>Communion</time><div><small>The heart of the Mass</small><b>If you are not Catholic, stay in your place</b><p>Receiving Communion expresses full communion with the Catholic Church, so visitors do not receive. Remain seated, or where it is the custom come forward with arms crossed for a blessing. Nobody will think it odd.</p></div></li>
+<li><time>The basket</time><div><small>The collection</small><b>Giving is optional</b><p>Pass it on without embarrassment.</p></div></li>
+</ol>
+<div class="three">
+<div><h3>Visiting outside Mass</h3><p>Come in, sit, look, light a candle. Keep to the side if a service is under way, and ask before photographing.</p></div>
+<div><h3>Rules that are not for you</h3><p>The Sunday obligation and the one-hour fast before Communion bind Catholics. A visitor takes on neither.</p></div>
+<div><h3>Afterwards</h3><p>If you want to talk, tell the priest at the door it was your first time. He will be glad you came.</p></div>
+</div>
+<p class="back"><a href="https://masstimes.org/">Find a Mass near you &rarr;</a> &nbsp; <a href="#become">How someone becomes Catholic</a> &nbsp; <a href="#monastery">Staying in a monastery</a></p>
+</main><main class="wrap view" id="monastery" data-view="monastery">
+<p class="num">A few days apart</p><h2 class="big">Staying in a monastery</h2>
+<p class="lede">For fifteen centuries monasteries have kept rooms for strangers. St. Benedict's Rule tells the monks to receive every guest as they would receive Christ. Many abbeys still do, and a few days in one can teach more about prayer than a shelf of books.</p>
+<div class="two"><figure class="fig"><img src="art/annunciation.jpg" width="960" height="665" alt="The Annunciation, Fra Angelico" loading=lazy><figcaption><b>The Annunciation</b><span>Fra Angelico, c. 1440–45</span><span>Convent of San Marco, Florence</span></figcaption><p class="aside">Fra Angelico painted this at the top of the stairs in his own friary, where the brothers passed it on the way to their cells.</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Who may come</h3><p>Many monasteries welcome guests of any faith or none, but each house sets its own policy. Write and ask.</p></div>
+<div><h3>How to arrange it</h3><p>Look for an abbey with a guesthouse, write to the guestmaster, and book well ahead. Two or three nights is a good first stay.</p></div>
+<div><h3>What it costs</h3><p>Usually a modest suggested donation for room and meals. Ask when you book.</p></div>
+</div></div>
+<p class="num" style="margin-top:40px">The shape of a monastic day</p>
+<ol class="time"><li><time>Vigils</time><div><small>In the night or before dawn</small><p>Psalms and readings while the world sleeps. Also called Matins.</p></div></li><li><time>Lauds</time><div><small>Daybreak</small><p>Morning praise.</p></div></li><li><time>Terce</time><div><small>Mid-morning</small><p>A short pause in the work.</p></div></li><li><time>Sext</time><div><small>Midday</small><p>Prayer at the sixth hour.</p></div></li><li><time>None</time><div><small>Mid-afternoon</small><p>Prayer at the ninth hour.</p></div></li><li><time>Vespers</time><div><small>Evening</small><p>Evening prayer, often the most beautiful to attend.</p></div></li><li><time>Compline</time><div><small>Before bed</small><p>Night prayer, after which the great silence begins.</p></div></li></ol>
+<p class="aside">The names are constant; the clock times differ from house to house. Guests are normally free to attend as many or as few as they like.</p>
+<div class="three">
+<div><h3>Silence</h3><p>The gift most guests remember. Meals may be silent, and after Compline the house is quiet until morning. Leave the phone in your bag.</p></div>
+<div><h3>Ora et labora</h3><p>Pray and work: the Benedictine day gives ordered time to both. Some houses invite guests to help in the garden or kitchen.</p></div>
+<div><h3>Lectio divina</h3><p>Slow, prayerful reading of Scripture: read a few lines, stay with a word, let it turn into prayer.</p></div>
+<div><h3>What to bring</h3><p>A Bible, a notebook, warm clothes for an early chapel, and very little else.</p></div>
+<div><h3>What to expect of yourself</h3><p>Restlessness on the first day is normal. By the second, the rhythm begins to carry you.</p></div>
+<div><h3>Someone to talk to</h3><p>Most guesthouses can arrange a conversation with a monk or a nun if you ask.</p></div>
+</div>
+<p class="back"><a href="https://universalis.com">Pray the Hours at home with Universalis &rarr;</a> &nbsp; <a href="#visiting">Visiting a church</a> &nbsp; <a href="#pray">The prayer room</a></p>
+</main><main class="wrap view" id="fiveways" data-view="fiveways">
+<p class="num">For the mind</p><h2 class="big">The five ways of St. Thomas Aquinas</h2>
+<p class="lede">Around 1265 a Dominican friar set down, in a single page of his Summa Theologiae, five paths by which reason can travel from the world we see to the God we do not. Each begins with something anyone can observe.</p>
+<div class="two"><figure class="fig"><img src="art/aquinas.jpg" width="960" height="1056" alt="The Triumph of St. Thomas Aquinas, Benozzo Gozzoli" loading=lazy><figcaption><b>The Triumph of St. Thomas Aquinas</b><span>Benozzo Gozzoli, c. 1470–75</span><span>Musée du Louvre, Paris</span></figcaption></figure>
+<div><div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>What they claim</h3><p>That God exists: a first mover, first cause, necessary being, source of all perfection and guiding intelligence. They do not yet show that God is Trinity or that Jesus is his Son. That is known by revelation.</p></div>
+<div><h3>What they rest on</h3><p>Aquinas gives them in outline. Their force depends on his account of change, cause and purpose, and philosophers still dispute them. Test them; they were written to be tested.</p></div>
+<div><h3>What the Church holds</h3><p>That God can be known with certainty from the things he has made, by the natural light of reason, and that he has also freely revealed what reason alone could never reach (First Vatican Council, Dei Filius).</p></div>
+</div></div></div>
+<ol class="ways"><li><span class="rn">I</span><small>Prima via</small><b>The way of change</b><p><span>We see</span>Things change: what is only potentially so becomes actually so.</p><p><span>The step</span>Nothing can bring itself from potential to actual in the same respect, so every change depends, here and now, on something already actual. That dependence cannot run on without a first.</p><p><span>Therefore</span>A first mover, itself unmoved. <i>And this everyone understands to be God.</i></p></li><li><span class="rn">II</span><small>Secunda via</small><b>The way of causes</b><p><span>We see</span>Causes produce effects, in ordered chains.</p><p><span>The step</span>Nothing can be the cause of itself, for it would have to exist before itself. Take away the first cause in such a chain and the intermediate causes and their effects vanish too.</p><p><span>Therefore</span>A first cause of all that is caused. <i>And this everyone understands to be God.</i></p></li><li><span class="rn">III</span><small>Tertia via</small><b>The way of the possible and the necessary</b><p><span>We see</span>Things come to be and pass away; they need not exist.</p><p><span>The step</span>If everything were like that, nothing would explain why there is anything now. There must be something that exists of necessity and does not borrow that necessity from another.</p><p><span>Therefore</span>A being necessary in itself. <i>And this everyone understands to be God.</i></p></li><li><span class="rn">IV</span><small>Quarta via</small><b>The way of degrees</b><p><span>We see</span>Things are more or less good, true and noble.</p><p><span>The step</span>More and less are said by reference to a greatest. What is greatest in being and goodness is the source of being and goodness in everything else.</p><p><span>Therefore</span>The source of every perfection. <i>And this everyone understands to be God.</i></p></li><li><span class="rn">V</span><small>Quinta via</small><b>The way of order</b><p><span>We see</span>Things without understanding act regularly towards an end.</p><p><span>The step</span>What lacks intelligence cannot aim itself, any more than an arrow can without an archer.</p><p><span>Therefore</span>An intelligence that directs all natural things to their end. <i>And this everyone understands to be God.</i></p></li></ol>
+<div class="three">
+<div><h3>Not a first moment in time</h3><p>The first way is about dependence now, as a staff moves only while a hand moves it. It is not an argument about how the universe began.</p></div>
+<div><h3>Not "everything has a cause"</h3><p>The second way says nothing causes itself, and that an ordered chain of dependent causes needs a first. God is not one more link.</p></div>
+<div><h3>Not "intelligent design"</h3><p>The fifth way starts from the ordinary regularity of nature, not from gaps in what science can explain.</p></div>
+</div>
+<p class="back"><a href="https://www.newadvent.org/summa/1002.htm">Read Aquinas's own page: Summa Theologiae I, q. 2, a. 3 &rarr;</a></p>
+
+<section class="heart" id="heart">
+<p class="num">For the heart</p><h2>And then the heart is captivated</h2>
+<p class="lede">Arguments can bring the mind to the door. Nobody was ever argued across the threshold. Scripture and the saints speak of something else: of being drawn, sought and won.</p>
+<div class="two"><figure class="fig"><img src="art/immaculate.jpg" width="960" height="1408" alt="The Immaculate Conception of Los Venerables, Bartolomé Esteban Murillo" loading=lazy><figcaption><b>The Immaculate Conception of Los Venerables</b><span>Bartolomé Esteban Murillo, c. 1678</span><span>Museo del Prado, Madrid</span></figcaption></figure>
+<ul class="voices">
+<li><q>Our hearts are restless until they rest in You.</q><small>St. Augustine, Confessions I, 1</small><p>The restlessness is not a fault to cure. It is the heart remembering what it was made for.</p></li>
+<li><q>With bands of love.</q><small>Hosea 11:4</small><p>God describes how he draws an unfaithful people back: not by force, but by kindness.</p></li>
+<li><q>Put me as a seal upon thy heart.</q><small>Song of Songs 8:6</small><p>The Bible's love poem, read for centuries as the bond between God and the soul.</p></li>
+<li><q>You enticed me, and I let myself be enticed.</q><small>After Jeremiah 20:7</small><p>The prophet's startled confession that God had won him over.</p></li>
+<li><q>Behold this Heart.</q><small>Words reported by St. Margaret Mary Alacoque, 1675</small><p>Devotion to the Sacred Heart is devotion to the love of God made visible in the pierced Heart of Jesus (Pius XII, Haurietis Aquas).</p></li>
+</ul></div>
+<p class="back"><a href="https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html">Read Haurietis Aquas &rarr;</a> &nbsp; <a href="#start">Take a first step</a> &nbsp; <a href="#library">Into the library</a></p>
+</section>
+</main><main class="wrap view" id="doctors" data-view="doctors">
+<p class="num">The teachers</p><h2 class="big">The Doctors of the Church</h2>
+<p class="lede">Out of two thousand years of saints, the Church has given thirty-eight the title Doctor, which simply means teacher. Three things are asked: outstanding holiness, teaching of lasting depth, and a formal declaration by the Church. Thirty-four are men and four are women; they include bishops and hermits, a laywoman, a composer and a young nun who died at twenty-four.</p>
+<div class="two"><figure class="fig"><img src="art/disputa.jpg" width="960" height="692" alt="The Disputation of the Holy Sacrament, Raphael" loading=lazy><figcaption><b>The Disputation of the Holy Sacrament</b><span>Raphael, 1509–10</span><span>Stanza della Segnatura, Vatican City</span></figcaption></figure>
+<div><p class="num">Where to begin</p><ul class="voices">
+<li><q>Confessions</q><small>St. Augustine</small><p>The first autobiography, and still the best account of a heart finding its way home.</p></li>
+<li><q>Story of a Soul</q><small>St. Thérèse of Lisieux</small><p>Short, simple and disarming. The easiest Doctor to read.</p></li>
+<li><q>Introduction to the Devout Life</q><small>St. Francis de Sales</small><p>Practical holiness for busy people.</p></li>
+<li><q>The Interior Castle</q><small>St. Teresa of Ávila</small><p>For when you want to understand prayer from the inside.</p></li>
+<li><q>Apologia Pro Vita Sua</q><small>St. John Henry Newman</small><p>How one of the finest minds of his century reasoned his way into the Church.</p></li>
+</ul></div></div>
+<h3 class="grp">The Fathers, East and West</h3><ul class="docs"><li><b>St. Irenaeus of Lyon</b><small>c. 130–c. 202 · Doctor since 2022 · Doctor of Unity</small><p>Answered the Gnostics with the faith handed down from the apostles, and with the conviction that matter and the body are good.</p></li><li><b>St. Athanasius</b><small>c. 296–373 · Doctor since 1568</small><p>Stood almost alone, through five exiles, for the truth that the Son is fully God.</p></li><li><b>St. Ephrem the Syrian</b><small>c. 306–373 · Doctor since 1920 · Harp of the Holy Spirit</small><p>Taught theology in hymns and poetry, so that doctrine could be sung.</p></li><li><b>St. Hilary of Poitiers</b><small>c. 310–367 · Doctor since 1851</small><p>Defended the divinity of Christ in the West when emperors pressed for compromise.</p></li><li><b>St. Cyril of Jerusalem</b><small>c. 313–386 · Doctor since 1883</small><p>His lectures to converts explain the Creed and the sacraments to people just arriving.</p></li><li><b>St. Basil the Great</b><small>c. 330–379 · Doctor since 1568</small><p>Wrote on the Holy Spirit, shaped monastic life in the East, and built a city for the sick and poor.</p></li><li><b>St. Gregory of Nazianzus</b><small>c. 329–390 · Doctor since 1568 · The Theologian</small><p>Gave the Church her most exact and most beautiful language for the Trinity.</p></li><li><b>St. Ambrose</b><small>c. 339–397 · Doctor since 1298</small><p>Bishop of Milan, teacher of Augustine, who told an emperor that he too stood inside the Church and not above it.</p></li><li><b>St. John Chrysostom</b><small>c. 347–407 · Doctor since 1568 · Golden-mouthed</small><p>Preached Scripture verse by verse and never let the rich forget the poor at their door.</p></li><li><b>St. Jerome</b><small>c. 347–420 · Doctor since 1298</small><p>Translated the Bible into Latin. To be ignorant of Scripture, he held, is to be ignorant of Christ.</p></li><li><b>St. Augustine</b><small>354–430 · Doctor since 1298 · Doctor of Grace</small><p>The restless heart, the primacy of grace, the two cities: no one has shaped Western Christianity more.</p></li><li><b>St. Cyril of Alexandria</b><small>c. 376–444 · Doctor since 1883</small><p>Defended the unity of Christ's person and Mary's title Mother of God.</p></li><li><b>St. Peter Chrysologus</b><small>c. 400–c. 450 · Doctor since 1729</small><p>Short, clear sermons: the art of saying much in little.</p></li><li><b>St. Leo the Great</b><small>c. 400–461 · Doctor since 1754</small><p>His teaching on Christ's two natures was acclaimed at the Council of Chalcedon.</p></li><li><b>St. Gregory the Great</b><small>c. 540–604 · Doctor since 1298</small><p>Monk and pope; his Pastoral Rule taught generations how to care for souls.</p></li><li><b>St. Isidore of Seville</b><small>c. 560–636 · Doctor since 1722</small><p>Gathered the learning of the ancient world into one work so that it would not be lost.</p></li><li><b>St. Bede the Venerable</b><small>c. 673–735 · Doctor since 1899</small><p>Monk, historian and commentator on Scripture in early England.</p></li><li><b>St. John Damascene</b><small>c. 675–749 · Doctor since 1890</small><p>Defended sacred images: because God took flesh, he can be depicted.</p></li></ul><h3 class="grp">The medieval masters</h3><ul class="docs"><li><b>St. Gregory of Narek</b><small>c. 951–c. 1003 · Doctor since 2015</small><p>Armenian monk and poet whose Book of Lamentations is one long prayer from the depths.</p></li><li><b>St. Peter Damian</b><small>1007–1072 · Doctor since 1828</small><p>Hermit and reformer who called a lax clergy back to holiness.</p></li><li><b>St. Anselm</b><small>c. 1033–1109 · Doctor since 1720</small><p>Faith seeking understanding: he reasoned about God's existence and about why God became man.</p></li><li><b>St. Bernard of Clairvaux</b><small>1090–1153 · Doctor since 1830 · Mellifluous Doctor</small><p>Made the love of Christ, and the soul's answering love, the heart of theology.</p></li><li><b>St. Hildegard of Bingen</b><small>1098–1179 · Doctor since 2012</small><p>Abbess, composer, naturalist and visionary, who saw all creation as alive with God's greenness.</p></li><li><b>St. Anthony of Padua</b><small>1195–1231 · Doctor since 1946 · Evangelical Doctor</small><p>A Franciscan preacher with an extraordinary command of the Scriptures.</p></li><li><b>St. Albert the Great</b><small>c. 1200–1280 · Doctor since 1931 · Universal Doctor</small><p>Scientist and theologian, teacher of Aquinas, patron of the natural sciences.</p></li><li><b>St. Bonaventure</b><small>c. 1221–1274 · Doctor since 1588 · Seraphic Doctor</small><p>Described the mind's journey into God, with all creation as a ladder.</p></li><li><b>St. Thomas Aquinas</b><small>c. 1225–1274 · Doctor since 1567 · Angelic Doctor</small><p>Showed that faith and reason cannot finally contradict, since both come from the one God.</p></li><li><b>St. Catherine of Siena</b><small>1347–1380 · Doctor since 1970</small><p>A laywoman who dictated her Dialogue and told popes the truth to their faces.</p></li></ul><h3 class="grp">Reform and renewal</h3><ul class="docs"><li><b>St. John of Ávila</b><small>c. 1499–1569 · Doctor since 2012</small><p>Preacher and spiritual guide of Spain's golden age, and friend of its saints.</p></li><li><b>St. Teresa of Ávila</b><small>1515–1582 · Doctor since 1970</small><p>Mapped the life of prayer room by room in The Interior Castle. The first woman named a Doctor.</p></li><li><b>St. Peter Canisius</b><small>1521–1597 · Doctor since 1925</small><p>Answered the Reformation with catechisms, schools and courtesy.</p></li><li><b>St. John of the Cross</b><small>1542–1591 · Doctor since 1926 · Mystical Doctor</small><p>Poet of the dark night, in which God purifies love by seeming absent.</p></li><li><b>St. Robert Bellarmine</b><small>1542–1621 · Doctor since 1931</small><p>Set out Catholic doctrine with clarity and fairness to his opponents.</p></li><li><b>St. Lawrence of Brindisi</b><small>1559–1619 · Doctor since 1959 · Apostolic Doctor</small><p>Capuchin preacher and linguist who read the Bible in its original languages.</p></li><li><b>St. Francis de Sales</b><small>1567–1622 · Doctor since 1877</small><p>Taught that holiness is for everyone, in the kitchen and the workshop as much as the cloister.</p></li><li><b>St. Alphonsus Liguori</b><small>1696–1787 · Doctor since 1871</small><p>Brought mercy and good sense to moral theology; patron of confessors.</p></li></ul><h3 class="grp">Modern voices</h3><ul class="docs"><li><b>St. John Henry Newman</b><small>1801–1890 · Doctor since 2025</small><p>Convert from Anglicanism who wrote on conscience, on how doctrine develops, and on what a university is for.</p></li><li><b>St. Thérèse of Lisieux</b><small>1873–1897 · Doctor since 1997</small><p>Her little way: to do small things with great love and to trust like a child.</p></li></ul>
+<p class="back"><a href="https://www.newadvent.org/fathers/">Read the Fathers free at New Advent &rarr;</a> &nbsp; <a href="#fiveways">Aquinas's five ways</a> &nbsp; <a href="#library">Into the library</a></p>
+</main><main class="wrap view" id="thebody" data-view="thebody">
+<p class="num">Theology of the Body</p><h2 class="big">What the body is for</h2>
+<p class="lede">Between September 1979 and November 1984, St. John Paul II gave 129 short talks at his Wednesday audiences. Together they form the Church's most developed answer to a modern question: what does it mean that we are bodies, male and female, and that we long to love and be loved?</p>
+<div class="two"><figure class="fig"><img src="art/adam.jpg" width="960" height="436" alt="The Creation of Adam, Michelangelo" loading=lazy><figcaption><b>The Creation of Adam</b><span>Michelangelo, c. 1512</span><span>Sistine Chapel, Vatican City</span></figcaption></figure>
+<ul class="voices"><li><q>&ldquo;&hellip;capable of making visible what is invisible: the spiritual and the divine.&rdquo;</q><small>St. John Paul II on the body, 20 February 1980</small><p>This is the centre of it. The body is not a shell around the real person, and not a thing to be used. It is the person made visible, and a sign of the God who is love.</p></li>
+<li><q>Neither idol nor enemy</q><small>Two errors it avoids</small><p>One age despises the body; another worships it. The Church says it is good, wounded, and destined for glory.</p></li></ul></div>
+<ol class="ways"><li><span class="rn">I</span><b>Original solitude</b><p>Before anything else, the human being stands before God as someone, not something: different from every animal, and made for relationship.</p></li><li><span class="rn">II</span><b>Original unity</b><p>Man and woman share one humanity and are made for a communion of persons. 'One flesh' is a union of bodies that expresses a union of lives.</p></li><li><span class="rn">III</span><b>Original nakedness</b><p>Before sin they see one another without shame, because neither is looking at the other as an object to be used.</p></li><li><span class="rn">IV</span><b>The spousal meaning of the body</b><p>The body is more than biology. As male and female it carries a call to love: the capacity to express that a person can become a gift.</p></li><li><span class="rn">V</span><b>The gift of self</b><p>We do not find ourselves by grasping or by using others. We find ourselves by giving ourselves, freely and sincerely.</p></li><li><span class="rn">VI</span><b>The wound, and the redemption of the body</b><p>Sin damages our ability to see the other as a gift, and pulls towards using and possessing. Christ does not discard the body; he heals desire from within.</p></li><li><span class="rn">VII</span><b>The resurrection</b><p>The body's destiny is neither to be thrown away nor escaped. It is to be raised and transfigured.</p></li><li><span class="rn">VIII</span><b>Celibacy for the Kingdom</b><p>Giving up marriage for God does not deny the body's meaning. It points to the union with God for which every person is finally made.</p></li><li><span class="rn">IX</span><b>Marriage and the language of the body</b><p>In marriage the body speaks. Its acts say 'I give myself to you entirely', and the question is whether what the body says is true.</p></li><li><span class="rn">X</span><b>Love and life together</b><p>John Paul II reads Humanae Vitae in this light: the love-giving and life-giving meanings of the marital act belong together and are not to be deliberately separated.</p></li></ol>
+<div class="three">
+<div><h3>The hardest part</h3><p>The last point, on contraception, is the teaching people most often struggle with or reject. It deserves to be read in his own reasoning before it is judged.</p></div>
+<div><h3>For everyone</h3><p>It is not only for the married. Single people, the widowed, priests and religious all live the same call to make a gift of themselves.</p></div>
+<div><h3>Go on</h3><p><a href="https://youtu.be/cqrD-d_jiw8">Fr. Mike Schmitz's crash course</a>, <a href="https://youtu.be/8BH5kaPFCTw">what Catholics do and don't believe about the body</a>, and <a href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU">the podcast</a>.</p></div>
+</div>
+<p class="back"><a href="#wellbeing">Health, well-being and the Church &rarr;</a> &nbsp; <a href="#body">The library room</a></p>
+</main><main class="wrap view" id="wellbeing" data-view="wellbeing">
+<p class="num">Body and soul</p><h2 class="big">Health, well-being and the Church</h2>
+<p class="lede">Christianity is a faith of the body: God took flesh, healed the sick, and rose bodily. So the Church has always cared about health, and the hospital as an institution grew out of Christian care for the sick. Here is what she teaches, and what careful research does and does not show.</p>
+<div class="two"><figure class="fig"><img src="art/meadow.jpg" width="960" height="1229" alt="Madonna of the Meadow, Raphael" loading=lazy><figcaption><b>Madonna of the Meadow</b><span>Raphael, 1505–06</span><span>Kunsthistorisches Museum, Vienna</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>One person, body and soul</h3><p>You are not a soul trapped in a body. You are both, together, and the body shares in the dignity of God's image.</p></div>
+<div><h3>Health is a gift to look after</h3><p>Life and physical health are precious gifts. We are asked to take reasonable care of them, with an eye to the needs of others too.</p></div>
+<div><h3>But not an idol</h3><p>The Catechism warns against a cult of the body, in which fitness, looks or performance become what a life is measured by.</p></div>
+</div></div>
+<div class="three">
+<div><h3>Medicine is good</h3><p>Seeking treatment is not a failure of faith. The Church cares for the sick with prayer and with practical care, both together.</p></div>
+<div><h3>So is psychological help</h3><p>Illness of the mind is illness, and its treatment belongs to medical science. Therapy and prayer are not rivals.</p></div>
+<div><h3>Temperance</h3><p>The virtue that keeps pleasure in proportion: food, alcohol, tobacco, medicine, screens.</p></div>
+<div><h3>Rest</h3><p>Sunday is commanded rest: time for worship, family, friendship and joy. You are not a machine.</p></div>
+<div><h3>Fasting</h3><p>A discipline of freedom, never contempt for the body, and never to be practised in a way that harms your health.</p></div>
+<div><h3>When you are ill</h3><p>The Anointing of the Sick is for those in danger from serious illness or old age, not only the dying. Suffering is not good in itself; borne with Christ, it need not be meaningless.</p></div>
+</div>
+<p class="num" style="margin-top:50px">What the research shows</p>
+<ol class="time">
+<li><time>2016</time><div><small>Cohort study · 74,534 women</small><b>Attending services and living longer</b><p>In the Nurses' Health Study, women who attended religious services more than once a week had a 33% lower risk of death over sixteen years than those who never attended, after adjusting for lifestyle and health. <a href="https://doi.org/10.1001/jamainternmed.2016.1615">JAMA Internal Medicine, via PubMed</a></p></div></li>
+<li><time>2017</time><div><small>Cohort study · 36,613 women</small><b>Community, more than private practice</b><p>In the Black Women's Health Study, attending services was linked to lower mortality, but frequent private prayer on its own was not. Belonging seems to matter. <a href="https://doi.org/10.1093/aje/kww179">American Journal of Epidemiology, via PubMed</a></p></div></li>
+<li><time>2022</time><div><small>Systematic review · 586 studies</small><b>A recognised factor in health</b><p>A review in JAMA concluded that spiritual community is associated with better health outcomes and that spiritual care belongs in the care of the seriously ill. <a href="https://doi.org/10.1001/jama.2022.11086">JAMA, via PubMed</a></p></div></li>
+<li class="tT"><time>2006</time><div><small>Randomised trial · 1,802 patients</small><b>Prayer is not a treatment</b><p>The largest trial of intercessory prayer, in heart-surgery patients, found that being prayed for by strangers made no difference to recovery. <a href="https://doi.org/10.1016/j.ahj.2005.05.028">American Heart Journal, via PubMed</a></p></div></li>
+</ol>
+<div class="three">
+<div><h3>Read this carefully</h3><p>The first three findings are associations, mostly from the United States. They cannot prove that faith causes health; healthier or better-connected people may simply attend more.</p></div>
+<div><h3>Faith is not a wellness plan</h3><p>Nobody should believe in God for their blood pressure. The Church proposes faith because she holds it to be true, and saints have been sick, depressed and short-lived.</p></div>
+<div><h3>If you are struggling</h3><p>See your doctor or a mental-health professional, and tell someone you trust. If you wish, talk to a priest as well. One does not replace the other.</p></div>
+</div>
+<p class="back"><a href="#thebody">Theology of the Body &rarr;</a> &nbsp; <a href="#healing">The healing room in the library</a></p>
+</main>
+<main class="wrap view" id="about" data-view="about">
+<p class="num">The small print</p><h2 class="big">About and privacy</h2>
+<p class="lede">Christ Embraced is a personal initiative, offered freely. It is not an official website of the Catholic Church or of any diocese, and it is not a registered charity.</p>
+<div class="three">
+<div><h3>Your privacy</h3><p>This site sets no cookies, runs no analytics, has no forms and asks for no account. What you type in the search box never leaves your device.</p></div>
+<div><h3>Hosting</h3><p>The pages are served by GitHub Pages. Like any web host, GitHub may log technical data such as your IP address; see GitHub's own privacy statement.</p></div>
+<div><h3>Links to other sites</h3><p>Films, apps, podcasts and articles open on other organisations' websites, which have their own terms and privacy policies. Some are free and some need a subscription.</p></div>
+<div><h3>How the content was checked</h3><p>Statements of Catholic teaching were checked against Church documents with Magisterium AI in December 2026. Health research is cited from PubMed with a link to each study.</p></div>
+<div><h3>What this site is not</h3><p>It is not medical, psychological or legal advice, and it does not replace a doctor, a therapist, a priest or a parish.</p></div>
+<div><h3>Images</h3><p>The paintings are works in the public domain, in reproductions from Wikimedia Commons. Fonts are Cormorant Garamond, Cormorant SC and EB Garamond, under the SIL Open Font License.</p></div>
+</div>
+<p class="back"><a href="https://linkbio.co/Godislove">Contact: the Christ Embraced link page &rarr;</a> &nbsp; <a href="#contents">Back to the contents</a></p>
+</main>
+<style>
+.num,.k,.bar nav a,.roomnav a,.time small,.wv dt,.ch b,.back,.ask h3,.hero cite,.key i,.k i{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.num,.k,.wv dt,.time small{color:var(--rubric)}
+.time .tW small{background:var(--lapis);color:var(--ink)}.time .tT small{color:var(--ink)}
+.key i,.k i{background:var(--lapis);color:var(--ink);font-size:11px}
+.d,.steps span,.stages span,.three p,.time p,.ch p,.key,.next span{font-size:17px;line-height:1.5}
+figcaption{font-size:15px;border-left:1px solid var(--gold)}figcaption b{font:italic 500 20px/1.25 var(--display)}
+footer p{font-size:15.5px}
+.n,.steps b,.stages b,.three h3,.time b,summary{font-family:var(--display);font-weight:500}
+.n{font-size:25px}.steps b{font-size:clamp(24px,3.2vw,31px)}.stages b{font-size:22px}.three h3{font-size:25px}.time b{font-size:25px}summary{font-size:23px}
+.wv dd{font-size:17.5px}.wv h3{color:var(--ink);font-weight:500;font-size:31px}
+.note,.aside,.door h3,details p{font-family:var(--serif)}.note{font-size:19px}
+.lede{font-size:20px}
+.big::first-letter,.path h2::first-letter,.become h2::first-letter,.room h2::first-letter,.ask h2::first-letter,.coll h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.r,.steps,.doors,.stages,.time,.wvs,.roomnav,.hang,.ways,.three,.prayers,.heart,.two,.docs,.msec,.tocg{clear:both}
+.list .r:first-of-type{margin-top:8px}
+.room figure img,.ask figure img,.hang img,.hero figure img,.fig img{box-shadow:none;border:1px solid var(--gold);padding:6px;background:#fff;outline:1px solid var(--gold);outline-offset:3px}
+.room figure,.ask figure,.hang figure,.hero figure,.fig{padding:4px}
+.doors button{font:500 18px var(--serif)}
+.doors button[aria-selected=true]{background:var(--lapis);border-color:var(--gold);color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
+.steps i,.time time,.stages li::before{color:var(--gold);font-weight:500}
+.bar{border-bottom:1px solid var(--gold)}#q{font:400 17px var(--serif)}
+footer .bless{color:var(--ink)}
+.grp{font:500 30px/1.2 var(--display);margin:46px 0 10px;clear:both}
+.msec{scroll-margin-top:60px}.msec .note{margin-bottom:10px}
+.toc{padding:60px 0 10px;scroll-margin-top:50px}.toc h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 24px}
+.toc h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.tocg{clear:both;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 40px}
+.tocg h3{font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--rubric);padding-bottom:8px;border-bottom:1px solid var(--gold);margin:14px 0 0}
+.tocg a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;font:500 23px/1.2 var(--display);padding:11px 0;border-bottom:1px solid var(--rule)}
+.tocg a::after{content:'\2192';color:var(--gold)}.tocg a:hover{font-style:italic}
+.fig .aside,figure .aside{font-size:16px;margin-top:10px}
+.docs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 34px;border-top:1px solid var(--gold)}
+.docs li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.docs b{display:block;font:500 24px/1.2 var(--display)}
+.docs small{display:block;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric);margin:3px 0 5px}
+.docs p{margin:0;font-size:17px;line-height:1.45;color:var(--soft)}
+.time a,.three a{text-underline-offset:3px}
+.ways{list-style:none;margin:0 0 40px;padding:0;border-top:1px solid var(--gold)}
+.ways li{display:grid;grid-template-columns:clamp(64px,11vw,130px) 1fr;gap:4px 22px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.ways li>*{grid-column:2}.ways .rn{grid-column:1;grid-row:1/span 5;font:500 clamp(46px,7vw,84px)/.9 var(--display);color:var(--gold)}
+.ways small{font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.ways b{font:500 clamp(26px,3.4vw,34px)/1.15 var(--display)}
+.ways p{margin:4px 0 0;max-width:38em}.ways p span{font:600 12px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-right:8px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,80px);align-items:start;margin:30px 0 20px}
+.heart{margin-top:70px;padding-top:50px;border-top:1px solid var(--gold)}
+.heart h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+.heart h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.voices{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.voices li{padding:18px 0;border-bottom:1px solid var(--rule)}
+.voices q{display:block;font:italic 500 clamp(22px,2.8vw,28px)/1.3 var(--display);quotes:none}
+.voices small{display:block;margin-top:4px;font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.voices p{margin:6px 0 0;color:var(--soft);font-size:17px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.fig{max-width:440px}}
+</style>
+
+
+<style>
+footer{background:var(--tint);border-top:1px solid var(--gold);padding:60px 0 80px;text-align:center}
+footer .bless{font:400 clamp(34px,6vw,64px)/1.05 var(--display);margin:0 0 18px}
+footer p{margin:0 auto;max-width:36em;font-size:13px;color:var(--soft)}
+</style>
+<footer><div class="wrap">
+  <div class="orn"><i></i></div>
+  <p class="bless">Come as you are.<br>You are expected.</p>
+  <p>A library gathered by Christ Embraced. Links lead to other organisations' sites and apps; some are free, some need a subscription or a parish code. The paintings are public-domain works; reproductions from Wikimedia Commons.</p>
+  <p style="margin-top:10px">Statements of Catholic teaching, the steps of initiation and the Church-history dates were checked against Church documents with Magisterium AI in December 2026. Summaries of other traditions' own beliefs are general descriptions; ask their own teachers too.</p>
+  <p style="margin-top:10px">Health research is cited from PubMed with links to each study. Nothing on this site is medical advice.</p>
+  <p class="back" style="margin-bottom:0"><a href="#about">About and privacy</a> &nbsp; <a href="#contents">Contents</a></p>
+</div></footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q'),none=document.getElementById('none');
+  var rooms=[].slice.call(document.querySelectorAll('.room'));
+  var extras=[].slice.call(document.querySelectorAll('.libhead,.ask,.prayers,.coll,.key'));
+  function run(){
+    var t=q.value.trim().toLowerCase(),any=false;
+    rooms.forEach(function(s){
+      var shown=0;
+      s.querySelectorAll('.r').forEach(function(el){var ok=!t||el.textContent.toLowerCase().indexOf(t)>-1;el.hidden=!ok;if(ok)shown++;});
+      s.hidden=!shown;if(shown)any=true;
+    });
+    extras.forEach(function(e){e.hidden=!!t});
+    none.hidden=any;
+  }
+  q.addEventListener('input',function(){if(cur!=='library'){history.replaceState(null,'','#library');route()}run()});run();
+  var tabs=[].slice.call(document.querySelectorAll('.doors button'));
+  function pick(b){tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.d).hidden=!on})}
+  tabs.forEach(function(b){b.addEventListener('click',function(){pick(b)})});pick(tabs[0]);
+  var cur='home';
+  function route(){
+    var h=location.hash.slice(1),el=h&&document.getElementById(h),root=el&&el.closest('[data-view]');
+    cur=root?root.dataset.view:'home';
+    document.querySelectorAll('[data-view]').forEach(function(e){e.hidden=e.dataset.view!==cur});
+    if(el&&el!==root&&!el.hidden){el.scrollIntoView({behavior:'instant'})}else{scrollTo({top:0,behavior:'instant'})}
+    document.querySelectorAll('.bar nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+(cur==='home'?(h==='contents'?'contents':'start'):cur))});
+  }
+  addEventListener('hashchange',route);route();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
