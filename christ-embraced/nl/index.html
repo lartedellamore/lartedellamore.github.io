@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Christ Embraced katholieke bibliotheek</title>
+<link href="https://lartedellamore.github.io/christ-embraced/" hreflang="en" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/nl/" hreflang="nl" rel="alternate"/>
+<meta content="Een gratis katholieke bibliotheek voor iedereen die het geloof verkent: waar te beginnen, de vijf wegen van Thomas van Aquino, de Kerkleraren, een kerk bezoeken, katholiek worden, films, muziek, apps en meer." name="description"/>
+<meta content="Christ Embraced" property="og:title"/>
+<meta content="Een katholieke bibliotheek voor het verstand en voor het hart." property="og:description"/>
+<meta content="https://lartedellamore.github.io/christ-embraced/art/wilton.jpg" property="og:image"/>
+<meta content="website" property="og:type"/>
+<meta content="Een katholieke bibliotheek in de stijl van een modern verlucht handschrift, voor iedereen die het geloof verkent, in het Nederlands. Met de vijf wegen van Thomas van Aquino en het hart dat tot God wordt getrokken. Kies je beginpunt voor een pad van drie stappen, zie hoe iemand katholiek wordt, blader door elf zalen met links die elk een beroemd religieus schilderij dragen, lees een tijdlijn van de kerkgeschiedenis naast de wereldgodsdiensten en vergelijk wereldbeelden. Opent als een boek. Wit perkament, vergulde initialen op lichtblauw, stralende renaissanceschilderijen." name="claude:search"/>
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:italic;font-display:swap;src:url(../fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/eb-garamond-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/eb-garamond-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/eb-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant SC";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/cormorant-sc-latin-600-normal.woff2) format("woff2")}
+/* Plan: a book of hours made modern. White vellum, blue-black ink, gilded initials on pale lapis, rose rubrics, luminous paintings framed in a double gold line. */
+:root{--wall:#fff;--paper:#fff;--ink:#2a3f5f;--soft:#566b88;--rule:#e6dab4;--sage:#e8eef8;--gold:#a8842c;--tint:#fbf8ef;--lapis:#dfe9f6;--rubric:#a5506a;
+--display:"Cormorant Garamond",Georgia,serif;--serif:"EB Garamond",Georgia,serif;--sans:"EB Garamond",Georgia,serif;--label:"Cormorant SC","EB Garamond",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--serif)}
+body::before{content:"";position:fixed;inset:7px;border:1px solid var(--gold);pointer-events:none;z-index:60}
+a{color:inherit}img{max-width:100%;height:auto;display:block}figure{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}h1,h2{color:var(--ink);font-weight:500}
+.view{padding-top:70px;padding-bottom:40px}.big{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}.lede{max-width:36em;font:400 18px/1.6 var(--serif);margin:0 0 28px}
+.emblem{width:150px;height:auto;display:block;margin:0 auto 6px;fill:none;stroke:var(--gold);stroke-width:1.4}
+.num{margin:0;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+figcaption{margin-top:12px;padding-left:12px;border-left:1px solid var(--gold);font-size:12px;line-height:1.5;color:var(--soft)}
+figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink)}figcaption span{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+#intro{position:fixed;inset:0;z-index:50;overflow:hidden;background:#fff;text-align:center;transition:opacity 1s ease .75s}
+#intro.go{opacity:0;pointer-events:none}
+.ways5{position:absolute;inset:0;width:100%;height:100%;transition:opacity .6s}
+.ways5 path{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:1;animation:draw 1.5s cubic-bezier(.5,0,.2,1) backwards,dim 1.2s ease 5.4s forwards}
+.ways5 .w1{animation-delay:.6s,5.4s}.ways5 .w2{animation-delay:1.3s,5.4s}.ways5 .w3{animation-delay:2s,5.4s}.ways5 .w4{animation-delay:2.7s,5.4s}.ways5 .w5{animation-delay:3.4s,5.4s}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes dim{to{opacity:.3}}
+@keyframes out{to{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.glow,.rays{position:absolute;left:50%;top:calc(50% - 6vmax);width:74vmin;height:74vmin;margin:-37vmin 0 0 -37vmin;border-radius:50%;pointer-events:none}
+.glow{background:radial-gradient(circle,rgba(255,255,255,1) 0,rgba(244,226,160,.85) 12%,rgba(223,233,246,.55) 38%,rgba(255,255,255,0) 68%);animation:bloom 1.6s cubic-bezier(.2,.7,.2,1) 4.7s backwards,beat 1.5s ease-in-out 6.3s infinite;transition:transform 1.5s cubic-bezier(.6,0,.3,1),opacity .8s ease .9s}
+.rays{background:repeating-conic-gradient(rgba(168,132,44,.22) 0 1.2deg,transparent 1.2deg 9deg);-webkit-mask:radial-gradient(circle,transparent 0 17%,#000 22%,transparent 66%);mask:radial-gradient(circle,transparent 0 17%,#000 22%,transparent 66%);animation:bloom 2s ease 5s backwards,turn 90s linear infinite;transition:opacity .5s}
+@keyframes bloom{from{transform:scale(0);opacity:0}}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.07)}24%{transform:scale(1)}36%{transform:scale(1.045)}50%{transform:scale(1)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+.gate{position:absolute;left:50%;top:calc(50% - 6vmax - 48px);width:min(90vw,560px);transform:translateX(-50%);transition:opacity .5s}
+.gate>*{animation:rise 1.1s ease backwards}
+.cap{display:inline-grid;place-items:center;width:96px;height:96px;font:600 78px/1 var(--display);color:var(--gold);border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis);animation-delay:5.3s!important}
+.gate h2{font-size:clamp(42px,10.5vw,70px);line-height:1;margin:18px 0 12px;animation-delay:5.9s}
+.gate .then{margin:0;font:italic 400 clamp(18px,4.6vw,21px)/1.45 var(--serif);color:var(--ink);animation-delay:6.5s}
+.gate .then small{display:block;margin-top:4px;font:600 12px var(--label);letter-spacing:.16em;font-style:normal;text-transform:uppercase;color:var(--rubric)}
+.gate .sub{margin:16px 0 0;font:400 17px var(--serif);color:var(--soft);animation-delay:7s}
+#enter{margin-top:22px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation-delay:7.5s}
+#enter:hover{background:var(--lapis)}
+#skip{position:absolute;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
+.lbl5{position:absolute;left:50%;top:calc(50% - 6vmax + 34px);transform:translateX(-50%);width:max-content;max-width:88vw;list-style:none;margin:0;padding:0;text-align:left;animation:out .8s ease 4.9s forwards}
+.lbl5 li{display:grid;grid-template-columns:2.2em 1fr;font:500 clamp(20px,5vw,26px)/1.2 var(--display);padding:6px 0;animation:rise .9s ease backwards}
+.lbl5 i{display:inline-block;width:2.2em;font:600 .8em var(--label);font-style:normal;color:var(--gold);letter-spacing:.1em}
+.lbl5 li:nth-child(1){animation-delay:.9s}.lbl5 li:nth-child(2){animation-delay:1.6s}.lbl5 li:nth-child(3){animation-delay:2.3s}.lbl5 li:nth-child(4){animation-delay:3s}.lbl5 li:nth-child(5){animation-delay:3.7s}
+.hint{position:absolute;left:24px;right:120px;top:28px;margin:0;text-align:left;font:600 12px var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);animation:rise 1s ease .2s backwards}
+#intro.go .glow{transform:scale(9);animation:none}
+#intro.go .gate,#intro.go .ways5,#intro.go .rays,#intro.go #skip,#intro.go .hint,#intro.go .lbl5{opacity:0}
+body.locked{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.lbl5{display:none}.ways5 path{opacity:.3}}
+</style>
+<div aria-label="Welkom" id="intro" role="dialog">
+<svg aria-hidden="true" class="ways5" preserveaspectratio="xMidYMid slice" viewbox="0 0 1000 1000">
+<path class="w1" d="M-60 380C160 380 360 425 500 440" pathlength="1"></path>
+<path class="w2" d="M80 -60C200 150 380 330 500 440" pathlength="1"></path>
+<path class="w3" d="M500 -60L500 440" pathlength="1"></path>
+<path class="w4" d="M920 -60C800 150 620 330 500 440" pathlength="1"></path>
+<path class="w5" d="M1060 380C840 380 640 425 500 440" pathlength="1"></path>
+</svg>
+<p class="hint">Vijf wegen · H. Thomas van Aquino</p>
+<ol class="lbl5"><li><i>I</i>Dingen veranderen</li><li><i>II</i>Dingen worden veroorzaakt</li><li><i>III</i>Dingen zijn er, maar hoeven er niet te zijn</li><li><i>IV</i>Dingen zijn goed, sommige beter</li><li><i>V</i>Dingen streven naar een doel</li></ol>
+<div class="rays"></div><div class="glow"></div>
+<button id="skip" type="button">Overslaan</button>
+<div class="gate">
+<span aria-hidden="true" class="cap">C</span>
+<h2>Christ Embraced</h2>
+<p class="then">“…en dit noemt iedereen God.”<small>Summa Theologiae I, 2, 3</small></p>
+<p class="sub">Het verstand komt aan. Het hart wordt veroverd.</p>
+<button id="enter" type="button">Open het boek</button>
+</div>
+</div>
+<script>
+(function(){
+  var intro=document.getElementById('intro');
+  if(location.hash.length>1){intro.remove();return}
+  document.body.classList.add('locked');
+  var go=function(){
+    intro.classList.add('go');document.body.classList.remove('locked');
+    setTimeout(function(){intro.remove()},1900);
+  };
+  document.getElementById('enter').addEventListener('click',go);document.getElementById('skip').addEventListener('click',go);
+})();
+</script>
+<style>
+.hero{text-align:center;padding:26px 0 50px}
+.top{display:flex;justify-content:space-between;gap:16px;padding:8px 0 34px;font:600 13px var(--label);letter-spacing:.16em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.top b{font:italic 500 21px var(--display);letter-spacing:0}
+.hero h1{font-size:clamp(54px,13vw,150px);line-height:.95;letter-spacing:-.01em;margin:6px 0 0}
+.hero h1 i{font-style:normal;display:inline-block;color:var(--gold);font-weight:600;padding:.02em .14em 0;margin-right:.06em;border:4px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/10px 10px var(--lapis)}
+.hero blockquote{margin:30px auto 0;max-width:26em;font:italic 400 clamp(19px,2.6vw,24px)/1.5 var(--serif)}
+.hero cite{display:block;margin-top:10px;font-style:normal;color:var(--rubric)}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:34px auto;max-width:340px}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:var(--gold)}
+.orn i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+.hero figure{max-width:820px;margin:0 auto}.hero figcaption{text-align:left}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin:40px 0 60px}
+.next a{display:block;text-decoration:none;border-top:1px solid var(--gold);padding:18px 0}
+.next b{display:block;font:500 clamp(26px,3.6vw,36px)/1.1 var(--display)}.next span{color:var(--soft)}.next a:hover b{font-style:italic}
+@media(max-width:620px){.top .mid{display:none}}
+</style>
+<header class="hero" data-view="home">
+<div class="wrap">
+<div class="top"><b>Christ Embraced</b><span class="mid">Voor het verstand en voor het hart</span><a href="#start">Begin hier</a></div>
+<p class="num">Een katholieke bibliotheek voor iedereen die zich verwondert</p>
+<h1><i>C</i>hrist Embraced</h1>
+<blockquote>“U hebt ons gemaakt voor Uzelf, Heer, en onrustig is ons hart totdat het rust vindt in U.”<cite>H. Augustinus, Belijdenissen</cite></blockquote>
+<div class="orn"><i></i></div>
+<figure><img alt="Het Wilton-diptiek, onbekende meester" height="750" src="../art/wilton.jpg" width="960"/><figcaption><b>Het Wilton-diptiek</b><span>Onbekende meester, ca. 1395–99</span><span>National Gallery, Londen</span></figcaption></figure>
+</div>
+</header>
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--gold)}
+.bar .wrap{display:flex;gap:20px;align-items:center}
+.bar nav{display:flex;gap:22px;overflow-x:auto;min-width:0;flex:1;scrollbar-width:none;padding:14px 0}
+.bar nav a{white-space:nowrap;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.lang{flex:none;font:600 13px var(--label);letter-spacing:.16em;text-decoration:none;color:var(--ink);border:1px solid var(--gold);padding:5px 9px}.lang:hover{background:var(--lapis)}
+@media(max-width:620px){.bar .wrap{position:relative}.lang{position:absolute;right:16px;top:10px}#q{margin-right:56px}}
+.bar nav a.on{border-bottom:1px solid var(--gold);padding-bottom:4px}
+.bar nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#q{flex:0 0 170px;min-width:0;font:400 15px var(--sans);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--gold);border-radius:0;padding:6px 0}
+#q::placeholder{color:var(--soft)}
+@media(max-width:620px){.bar .wrap{flex-direction:column-reverse;align-items:stretch;gap:0;padding-top:8px}#q{flex:auto}}
+</style>
+<div class="bar"><div class="wrap">
+<nav aria-label="Pagina's"><a href="#contents">Inhoud</a><a href="#start">Start</a><a href="#media">Films · Muziek · Apps</a><a href="#library">Bibliotheek</a></nav>
+<a class="lang" href="../" hreflang="en" lang="en" title="English">EN</a>
+<input aria-label="Zoek in de bibliotheek" id="q" placeholder="Zoek in de bibliotheek" type="search"/>
+</div></div>
+<style>
+.path,.become{padding:70px 0 30px;scroll-margin-top:60px}
+.become h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+.path h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.doors{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.doors button{font:500 15px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--gold);padding:12px 16px;cursor:pointer;text-align:left}
+.doors button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.door{margin-bottom:34px}.door h3{font:italic 400 clamp(22px,3.4vw,30px)/1.2 var(--serif);margin-bottom:14px}
+.aside{font:italic 400 16px/1.6 var(--serif);color:var(--soft);margin:14px 0 0;max-width:34em}
+.stages{list-style:none;margin:0 0 34px;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--gold)}
+.stages li{counter-increment:st;padding:16px 16px 18px 0;border-bottom:1px solid var(--rule)}
+.stages li::before{content:counter(st,upper-roman);display:block;font:400 26px var(--display);color:var(--gold)}
+.stages b{display:block;font:400 19px/1.25 var(--serif);margin:4px 0}.stages span{font-size:14px;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin:10px 0 24px}
+.three>div{border-top:1px solid var(--gold);padding:16px 0 18px}
+.three h3{font:400 21px/1.25 var(--serif);margin-bottom:6px}.three p{margin:0;font-size:15px;color:var(--soft)}
+.steps a{display:grid;grid-template-columns:clamp(54px,9vw,110px) 1fr;align-items:baseline;gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.steps i{grid-row:span 2;font:400 clamp(40px,6vw,64px)/1 var(--display);font-style:normal;color:var(--gold)}
+.steps b{font:400 clamp(21px,3vw,28px)/1.2 var(--serif)}
+.steps span{color:var(--soft);font-size:15px}
+.steps a:hover b{font-style:italic}
+.key{margin:18px 0 0;font-size:13px;color:var(--soft)}
+.key i,.k i{font-style:normal;background:var(--sage);color:var(--ink);padding:1px 6px;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+</style>
+<main class="wrap" data-view="home">
+<nav aria-label="Inhoud" class="toc" id="contents">
+<p class="num">Het hele boek</p><h2>Inhoud</h2>
+<div class="tocg">
+<div><h3>Beginnen</h3><a href="#start">Waar begin jij?</a><a href="#visiting">Een kerk bezoeken</a><a href="#become">Katholiek worden</a></div>
+<div><h3>Begrijpen</h3><a href="#fiveways">De vijf wegen, en het hart</a><a href="#doctors">De Kerkleraren</a><a href="#history">Geschiedenis</a><a href="#worldviews">Wereldbeelden vergeleken</a></div>
+<div><h3>Leven</h3><a href="#healed">Heling in Christus</a><a href="#thebody">Waartoe het lichaam dient</a><a href="#wellbeing">Gezondheid en welzijn</a><a href="#monastery">Verblijven in een klooster</a></div>
+<div><h3>Kijken en luisteren</h3><a href="#films">Films en series</a><a href="#music">Muziek</a><a href="#apps">Apps</a><a href="#podcasts">Podcasts</a><a href="#follow">Mensen om te volgen</a></div>
+<div><h3>De bibliotheek</h3><a href="#library">Alle elf zalen</a><a href="#pray">Gebed</a><a href="#scripture">De Schrift</a><a href="#collection">De schilderijen</a></div>
+</div>
+</nav>
+<section class="path" id="start">
+<p class="num">De ontvangsthal</p>
+<h2>Waar begin jij?</h2>
+<p class="lede">Er is niet één weg naar de Kerk. Kies de zin die het dichtst bij je ligt en zet drie kleine stappen. Niemand houdt bij hoe snel je gaat, en je kunt op elk moment stilstaan en nadenken.</p>
+<div aria-label="Beginpunten" class="doors" role="tablist">
+<button aria-selected="true" data-d="d1" role="tab">Ik weet niet zeker of God bestaat</button>
+<button data-d="d2" role="tab">Ik geloof in iets, of hang een ander geloof aan</button>
+<button data-d="d3" role="tab">Ik ben christen, maar niet katholiek</button>
+<button data-d="d4" role="tab">Ik ben katholiek gedoopt en ben afgedwaald</button>
+<button data-d="d5" role="tab">Ik ben er klaar voor. Hoe word ik katholiek?</button>
+</div>
+<div class="door" id="d1"><h3>Begin bij de vragen, niet bij de antwoorden</h3><ol class="steps">
+<li><a href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><i>1</i><b>Bekijk één Sycamore-film</b><span>Twintig minuten over geluk, zin en de vraag of God bestaat. Er wordt niets van je gevraagd.</span></a></li>
+<li><a href="#fiveways"><i>2</i><b>Loop de vijf wegen van Thomas</b><span>Vijf korte argumenten van de wereld naar God, acht eeuwen oud en nog steeds onderwerp van discussie.</span></a></li>
+<li><a href="#visiting"><i>3</i><b>Bezoek een kerk en kijk gewoon</b><span>Ga achterin zitten tijdens een Mis. Hier lees je wat je kunt verwachten, zodat niets je verrast.</span></a></li></ol></div>
+<div class="door" id="d2"><h3>Neem mee wat waar is</h3><ol class="steps">
+<li><a href="#worldviews"><i>1</i><b>Vergelijk de wereldbeelden naast elkaar</b><span>Wat elk ervan zegt over God, de mens, wat er mis is en hoe het wordt geheeld.</span></a></li>
+<li><a href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><i>2</i><b>Hoor de christelijke boodschap in gewone woorden</b><span>Sycamore legt uit wie Jezus is, zonder ervan uit te gaan dat je het al eens bent.</span></a></li>
+<li><a href="https://app.formed.org/app/collections/116436"><i>3</i><b>Zie het geheel</b><span>The Catholic Faith Explained, een videocursus op Formed.</span></a></li></ol>
+<p class="aside">De Kerk verwerpt niets van wat waar en heilig is in andere godsdiensten. Er wordt niet van je gevraagd neer te kijken op waar je vandaan komt.</p></div>
+<div class="door" id="d3"><h3>Je bent al een broer of zus in Christus</h3><ol class="steps">
+<li><a href="https://youtu.be/JohiCo_z3Ng"><i>1</i><b>Waarom katholiek, en niet alleen christen?</b><span>Het antwoord van Brian Holdsworth op de vraag die de meeste mensen als eerste stellen.</span></a></li>
+<li><a href="https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"><i>2</i><b>Lees wat de Kerk werkelijk leert</b><span>Het Compendium beantwoordt de meeste bezwaren in de eigen woorden van de Kerk.</span></a></li>
+<li><a href="#become"><i>3</i><b>Zie wat de opname in de Kerk inhoudt</b><span>Je doop wordt niet herhaald. Je legt een geloofsbelijdenis af en ontvangt het Vormsel en de Eucharistie.</span></a></li></ol></div>
+<div class="door" id="d4"><h3>Je bent nog steeds katholiek. Je begint niet opnieuw</h3><ol class="steps">
+<li><a href="https://masstimes.org/"><i>1</i><b>Ga deze zondag naar de Mis</b><span>Zoek een tijd bij jou in de buurt. Glip stilletjes naar binnen; niemand vraagt waar je bent geweest.</span></a></li>
+<li><a href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><i>2</i><b>Ga biechten</b><span>Hoe lang het ook geleden is. Zeg tegen de priester dat het een tijd geleden is, en hij helpt je erdoorheen.</span></a></li>
+<li><a href="https://hallow.app.link/Bh9px8hHl1b"><i>3</i><b>Bouw tien minuten dagelijks gebed weer op</b><span>Vraag daarna in de parochie naar het Vormsel of de Eerste Communie, als je die nooit hebt ontvangen.</span></a></li></ol></div>
+<div class="door" id="d5"><h3>De eerste stap is een gesprek</h3><ol class="steps">
+<li><a href="https://masstimes.org/"><i>1</i><b>Zoek de dichtstbijzijnde parochie</b><span>Bel of mail en zeg: ik zou graag katholiek worden. Vraag naar de priester of naar wie de voorbereiding van volwassenen begeleidt.</span></a></li>
+<li><a href="https://ascensionpress.com/blogs/articles/how-to-become-catholic-step-by-step"><i>2</i><b>Lees de stapsgewijze gids</b><span>Zodat je weet hoe de komende maanden eruitzien.</span></a></li>
+<li><a href="#become"><i>3</i><b>Zie de hele weg</b><span>Van de eerste vraag tot de Paaswake, fase voor fase.</span></a></li></ol></div>
+</section>
+<section class="become" id="become">
+<p class="num">De weg</p>
+<h2>Hoe iemand katholiek wordt</h2>
+<p class="lede">De Kerk noemt het de christelijke initiatie van volwassenen, het catechumenaat. Het is een weg samen met een gemeenschap, geen cursus met een examen, en de duur past zich aan jou aan.</p>
+<ol class="stages">
+<li><b>Kennismaking</b><span>Je stelt vragen, hoort het Evangelie en besluit of je verder wilt gaan. Zonder verplichting.</span></li>
+<li><b>Ritus van aanvaarding</b><span>Je wordt verwelkomd als catechumeen: iemand die zich voorbereidt op het doopsel.</span></li>
+<li><b>Catechumenaat</b><span>Het geloof leren kennen, bidden met de Schrift, het parochieleven delen. Zo lang als echte groei nodig heeft.</span></li>
+<li><b>Ritus van de verkiezing</b><span>Meestal aan het begin van de Veertigdagentijd kiest de Kerk je officieel uit voor de sacramenten van Pasen.</span></li>
+<li><b>Zuivering en verlichting</b><span>De Veertigdagentijd: een tijd van gebed en bekering. De drie scrutinia zijn gebeden over jou, nooit toetsen.</span></li>
+<li><b>De Paaswake</b><span>Doopsel, Vormsel en Eucharistie in één nacht.</span></li>
+<li><b>Mystagogie</b><span>De Paastijd: groeien in de sacramenten die je hebt ontvangen.</span></li>
+</ol>
+<div class="three">
+<div><h3>Nooit gedoopt</h3><p>Je volgt de zeven fasen hierboven en ontvangt het Doopsel, het Vormsel en de Eucharistie.</p></div>
+<div><h3>Gedoopt in een andere christelijke gemeenschap</h3><p>Je doop wordt erkend en nooit herhaald. Na een voorbereiding die bij jou past, leg je een geloofsbelijdenis af en word je opgenomen in de volle gemeenschap, met het Vormsel en de Eucharistie.</p></div>
+<div><h3>Katholiek gedoopt, nooit gevormd in het geloof of lang weggeweest</h3><p>Je bent al katholiek. De parochie helpt je je voor te bereiden op de sacramenten die je nog niet hebt ontvangen, en de biecht is er voor jou.</p></div>
+</div>
+<div class="three">
+<div><h3>Je eerste Mis</h3><p>Iedereen mag komen. Zit, sta en kniel met de anderen mee, of blijf gewoon zitten. Blijf tijdens de communie op je plaats, of kom, waar dat gebruikelijk is, naar voren met je armen gekruist voor een zegen. De Eucharistie ontvangen hoort bij de volle gemeenschap met de Kerk.</p></div>
+<div><h3>Nooit enige druk</h3><p>De Kerk leert dat geloof een vrije daad moet zijn. Niemand mag onder druk worden gezet om zich te bekeren. Je bent uitgenodigd, en het antwoord is aan jou.</p></div>
+<div><h3>Wat het kost</h3><p>Niets. De voorbereiding in een parochie is gratis. Wat het vraagt is tijd, eerlijkheid en de bereidheid om te bidden.</p></div>
+</div>
+</section>
+<p class="back"><a href="#contents">Bekijk de hele inhoud →</a>   <a href="#media">Films, muziek en apps</a>   <a href="#library">De bibliotheek</a></p>
+</main>
+<main class="wrap view" data-view="library" id="library">
+<div class="libhead"><p class="num">De bibliotheek</p><h2 class="big">Elf zalen, in elke zaal één schilderij</h2>
+<p class="lede">Elke zaal verzamelt de beste plekken om dieper in te gaan op één deel van het katholieke leven. Dwaal rond, of zoek hierboven.</p>
+<p class="roomnav"><a href="#believe">I Geloven</a><a href="#scripture">II De Schrift</a><a href="#teaching">III De leer</a><a href="#pray">IV Gebed</a><a href="#mass">V De Mis</a><a href="#healing">VI Heling</a><a href="#body">VII Het lichaam</a><a href="#listen">VIII Luisteren</a><a href="#watch">IX Kijken</a><a href="#read">X Lezen</a><a href="#deeper">XI Dieper</a><a href="#collection">De schilderijen</a></p></div>
+<style>
+.roomnav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:14px 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--rule)}
+.roomnav a{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}.roomnav a:hover{text-decoration:underline;text-underline-offset:5px}
+.room,.ask{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,84px);padding:80px 0 20px;scroll-margin-top:50px;align-items:start}
+.room figure,.ask figure{position:sticky;top:76px}
+.room figure img,.ask figure img{width:100%;box-shadow:0 26px 44px -30px #b39a5c}
+.room:nth-of-type(even) figure{order:2}
+.room h2,.ask h2{font-size:clamp(36px,5.4vw,64px);line-height:1.02;margin:10px 0 14px}
+.note{margin:0 0 26px;max-width:32em;font:italic 400 17px/1.6 var(--serif);color:var(--soft)}
+.r{display:grid;grid-template-columns:118px 1fr 20px;gap:2px 16px;padding:16px 0;border-top:1px solid var(--rule);text-decoration:none}
+.list .r:last-child{border-bottom:1px solid var(--rule)}
+.k{grid-row:span 2;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding-top:6px;line-height:1.5}
+.k i{display:table;margin-top:6px}
+.n{font:400 21px/1.25 var(--serif)}
+.d{grid-column:2;font-size:14.5px;color:var(--soft)}
+.go{grid-column:3;grid-row:1;align-self:center;transition:transform .2s}
+a.r:hover .n{font-style:italic}a.r:hover .go{transform:translateX(5px)}
+.ask{background:var(--tint);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);margin:60px -24px 0;padding:70px 24px}
+.ask h3{font:600 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:26px 0 0;padding-bottom:8px;border-bottom:1px solid var(--gold)}
+.ask ol{margin:0;padding:0;list-style:none}
+.ask li{padding:12px 0;border-bottom:1px solid #e0cf9c;font:400 16.5px/1.5 var(--serif)}
+.ask li b{font:600 14px var(--sans)}
+.prayers{padding:34px 0 0}
+.prayers>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px;margin-top:10px;border-top:1px solid var(--gold)}
+details{border-bottom:1px solid var(--rule);padding:13px 0}
+summary{cursor:pointer;font:400 20px var(--serif)}
+details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
+@media(max-width:760px){.room,.ask{grid-template-columns:1fr;padding-top:60px}.room figure,.ask figure{position:static;order:0!important;max-width:440px}.r{grid-template-columns:1fr 20px}.k{grid-row:auto;grid-column:1/-1;padding:0}.k i{display:inline;margin:0 0 0 8px}.n{grid-column:1}.d{grid-column:1}.go{grid-column:2;grid-row:2}}
+#none{padding:70px 0;font:italic 400 19px var(--serif);color:var(--soft)}
+</style>
+<p class="key" style="padding-top:50px"><i>Toegevoegd</i> niet op de oorspronkelijke linkpagina   <i>Breder christelijk</i> gemaakt door andere christenen: goed in wat het goed doet, en geen weergave van de katholieke leer</p>
+<section class="room" id="believe">
+<figure><img alt="De overhandiging van de sleutels, Pietro Perugino" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>De overhandiging van de sleutels</b><span>Pietro Perugino, ca. 1481–82</span><span>Sixtijnse Kapel, Vaticaanstad</span></figcaption></figure>
+<div class="list"><p class="num">Zaal I</p><h2>Waarom geloven, waarom katholiek</h2><p class="note">Christus legt de sleutels in de handen van Petrus. De Kerk begrijpt zichzelf als iets wat gegeven is, niet bedacht.</p>
+<a class="r" href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><span class="k">Filmreeks</span><span class="n">Sycamore</span><span class="d">Hoe vinden we geluk? Wat is de zin van het leven? Bestaat God? Maakt bidden verschil?</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://app.formed.org/app/collections/116436"><span class="k">Videocursus</span><span class="n">The Catholic Faith Explained</span><span class="d">Een volledige rondgang langs wat de Kerk gelooft en waarom, op Formed. Veel parochies geven gratis toegang.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/JohiCo_z3Ng"><span class="k">Video</span><span class="n">Waarom katholiek, en niet alleen christen?</span><span class="d">Brian Holdsworth beantwoordt de vraag die de meeste mensen als eerste stellen.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/vMEgmq356S0"><span class="k">Video</span><span class="n">Waar staat de katholieke leer in de Bijbel?</span><span class="d">Pater Casey Cole, een franciscaan, over de Schrift en het katholieke geloof.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://ascensionpress.com/blogs/articles/how-to-become-catholic-step-by-step"><span class="k">Gids</span><span class="n">Hoe word je katholiek</span><span class="d">Wat er gebeurt tussen je eerste vraag en je opname in de Kerk.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/BB4YR9R74eg"><span class="k">Documentaire</span><span class="n">History Proves Catholicism</span><span class="d">Een lange documentaire van Distinguo, van de vroege kerkvaders tot de ontwikkeling van de leer.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.instagram.com/fathermikeschmitz"><span class="k">Volgen</span><span class="n">Pater Mike Schmitz</span><span class="d">Kort, warm en helder onderricht van een priester bij wie veel nieuwkomers beginnen.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.wordonfire.org"><span class="k">Website<i>Toegevoegd</i></span><span class="n">Word on Fire</span><span class="d">Artikelen, preken en films van bisschop Robert Barron over geloof, schoonheid en cultuur.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="ask" id="why">
+<figure><img alt="De Annunciatie van Cestello, Sandro Botticelli" height="904" loading="lazy" src="../art/cestello.jpg" width="960"/><figcaption><b>De Annunciatie van Cestello</b><span>Sandro Botticelli, 1489–90</span><span>Uffizi, Florence</span></figcaption></figure>
+<div>
+<p class="num">Intermezzo</p><h2>Heb jij je ooit afgevraagd waarom?</h2>
+<p class="note">Hoe zal dit geschieden? Ook Maria stelde de engel een vraag. Vragen om bij stil te staan, of om voor te leggen aan een vriend die er anders over denkt.</p>
+<h3>Werkelijkheid en bestaan</h3><ol>
+<li><b>Oorsprong.</b> Als het heelal ooit is begonnen te bestaan, wijst dat dan niet op een oorzaak buiten ruimte en tijd?</li>
+<li><b>Niets.</b> Hoe kwam iets voort uit niets, zonder Schepper?</li>
+<li><b>Fijnafstemming.</b> Als het heelal fijn is afgestemd op leven, wijst dat dan niet op een ontwerper?</li></ol>
+<h3>Moraal en zin</h3><ol>
+<li><b>Objectieve moraal.</b> Op welke grond kun je zonder God zeggen dat iets objectief verkeerd is, en niet alleen een persoonlijke voorkeur of maatschappelijke afspraak?</li>
+<li><b>Doel.</b> Als er geen hogere macht is, wat maakt een mensenleven dan wezenlijk waardevoller dan een steen of een boom?</li>
+<li><b>Waarden.</b> Als we slechts een verzameling atomen zonder ziel zijn, waarom hebben we dan besef van goed en kwaad, of een verlangen naar een zin die ons overstijgt?</li></ol>
+<h3>Logica en bewustzijn</h3><ol>
+<li><b>Redelijkheid.</b> Als je hersenen slechts het product zijn van ongeplande evolutie, waarom vertrouw je er dan op dat je denken objectieve waarheid kan vinden?</li>
+<li><b>Logica.</b> Waar komen de wetten van de logica vandaan, en waarom zijn ze niet stoffelijk?</li></ol>
+<h3>Voor een eerlijk gesprek</h3><ol>
+<li><b>Openheid.</b> Wat zou ervoor nodig zijn om in God te geloven? Is het mogelijk dat je overtuigd raakt?</li>
+<li><b>Bewijs.</b> Ben je bereid het bewijs te volgen, waar het ook heen leidt?</li>
+<li><b>Definitie.</b> Als je zegt dat je niet in God gelooft, welke God wijs je dan precies af?</li></ol>
+</div>
+</section>
+<section class="room" id="scripture">
+<figure><img alt="De Annunciatie, Leonardo da Vinci" height="435" loading="lazy" src="../art/leoann.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Leonardo da Vinci, ca. 1472–76</span><span>Uffizi, Florence</span></figcaption></figure>
+<div class="list"><p class="num">Zaal II</p><h2>De Schrift</h2><p class="note">De engel vindt Maria aan haar lezenaar. De katholieke Bijbel telt 73 boeken: 46 in het Oude Testament en 27 in het Nieuwe. Begin met een Evangelie; dat van Marcus is het kortst.</p>
+<a class="r" href="https://open.spotify.com/show/4Pppt42NPK2XzKwNIoW7BR"><span class="k">Podcast</span><span class="n">The Bible in a Year</span><span class="d">De hele Bijbel in 365 korte afleveringen, voorgelezen en uitgelegd. Je kunt op elke dag van het jaar beginnen.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bible.usccb.org/daily-bible-reading"><span class="k">Dagelijks<i>Toegevoegd</i></span><span class="n">De lezingen van vandaag</span><span class="d">De lezingen die vandaag in elke katholieke kerk ter wereld klinken.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bible.usccb.org/bible"><span class="k">Online lezen<i>Toegevoegd</i></span><span class="n">De Bijbel online</span><span class="d">Een volledige katholieke vertaling (NABRE, Engels) met aantekeningen, gratis te lezen.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bibleproject.com"><span class="k">Animatie<i>Breder christelijk</i></span><span class="n">BibleProject</span><span class="d">Geanimeerde overzichten van elk boek en elk thema van de Bijbel.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://get.theapp.co/b170"><span class="k">App<i>Breder christelijk</i></span><span class="n">Street Light</span><span class="d">De Bijbel via rap en muziek.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ignatianspirituality.com"><span class="k">Oefening<i>Toegevoegd</i></span><span class="n">Bidden met de Schrift</span><span class="d">Ignatiaanse manieren om langzaam te lezen en jezelf in een scène uit het Evangelie te plaatsen.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="teaching">
+<figure><img alt="De Disputa van het Heilig Sacrament, Rafaël" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>De Disputa van het Heilig Sacrament</b><span>Rafaël, 1509–10</span><span>Stanza della Segnatura, Vaticaanstad</span></figcaption></figure>
+<div class="list"><p class="num">Zaal III</p><h2>Wat de Kerk leert</h2><p class="note">Hemel en aarde verzameld rond één kleine witte Hostie. De bronnen zelf, gratis van het Vaticaan.</p>
+<a class="r" href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM"><span class="k">Naslag</span><span class="n">Katechismus van de Katholieke Kerk</span><span class="d">Vier delen: de geloofsbelijdenis, de viering van het christelijk mysterie, het leven in Christus en het christelijk gebed.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"><span class="k">Naslag<i>Toegevoegd</i></span><span class="n">Compendium van de Katechismus</span><span class="d">Hetzelfde geloof in korte vragen en antwoorden. Een zachtere plek om te beginnen.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://ascensionpress.com"><span class="k">Podcast<i>Toegevoegd</i></span><span class="n">The Catechism in a Year</span><span class="d">Pater Mike Schmitz leest de hele Katechismus voor in dagelijkse afleveringen. Te vinden bij Ascension of in elke podcastapp.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.youcat.org"><span class="k">Boek en app<i>Toegevoegd</i></span><span class="n">YOUCAT</span><span class="d">De Katechismus geschreven voor jongeren, in heldere taal.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm"><span class="k">Documenten<i>Toegevoegd</i></span><span class="n">Tweede Vaticaans Concilie</span><span class="d">Zestien documenten: vier constituties, negen decreten en drie verklaringen. Begin met Lumen Gentium en Dei Verbum.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va"><span class="k">Website<i>Toegevoegd</i></span><span class="n">De Heilige Stoel</span><span class="d">Encyclieken, preken en brieven van de pausen, volledig.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="pray">
+<figure><img alt="De Annunciatie, Fra Angelico" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Fra Angelico, ca. 1440–45</span><span>Klooster van San Marco, Florence</span></figcaption></figure>
+<div class="list"><p class="num">Zaal IV</p><h2>Gebed en devotie</h2><p class="note">Wees gegroet, vol van genade. Het eerste Weesgegroet werd uitgesproken door een engel, in een stille kamer. Begin klein en blijf trouw.</p>
+<a class="r" href="https://hallow.app.link/Bh9px8hHl1b"><span class="k">App</span><span class="n">Hallow</span><span class="d">Begeleid gebed, de rozenkrans, meditaties voor het slapengaan en een dagelijkse overweging bij het Evangelie.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://link.ascension-app.com/JLwnGim42Ab"><span class="k">App</span><span class="n">Ascension</span><span class="d">De Bijbel en de Katechismus naast elkaar, met de podcasts die ze uitleggen.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#monastery"><span class="k">Pagina</span><span class="n">Verblijven in een klooster</span><span class="d">Een paar dagen stilte en gebed als gast.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.usccb.org/how-to-pray-the-rosary"><span class="k">Zo doe je het<i>Toegevoegd</i></span><span class="n">De rozenkrans bidden</span><span class="d">Elk gebed en alle vier de reeksen mysteries, stap voor stap.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ignatianspirituality.com/ignatian-prayer/the-examen/"><span class="k">Oefening<i>Toegevoegd</i></span><span class="n">Het dagelijks gewetensonderzoek</span><span class="d">Het avondgebed van de H. Ignatius: waar was God in mijn dag?</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://universalis.com"><span class="k">Dagelijks<i>Toegevoegd</i></span><span class="n">Getijdengebed</span><span class="d">Het eigen dagelijkse gebed van de Kerk, met psalmen, 's morgens en 's avonds.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://pray-as-you-go.org"><span class="k">Audio<i>Toegevoegd</i></span><span class="n">Pray As You Go</span><span class="d">Een dagelijks gebed van ongeveer twaalf minuten met muziek en de Schrift, van de jezuïeten.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.thedivinemercy.org"><span class="k">Devotie<i>Toegevoegd</i></span><span class="n">Goddelijke Barmhartigheid</span><span class="d">De rozenkrans en de boodschap die via de H. Faustina werden gegeven: Jezus, ik vertrouw op U.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.franciscanmedia.org/saint-of-the-day/"><span class="k">Dagelijks<i>Toegevoegd</i></span><span class="n">Heilige van de dag</span><span class="d">Elke ochtend een vriend in de hemel.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section aria-label="Eerste gebeden" class="prayers">
+<p class="num">Vier gebeden om uit het hoofd te kennen</p>
+<div>
+<details><summary>Het kruisteken</summary><p>In de naam van de Vader en de Zoon en de Heilige Geest. Amen.</p></details>
+<details><summary>Onze Vader</summary><p>Onze Vader, die in de hemel zijt, uw naam worde geheiligd, uw rijk kome, uw wil geschiede op aarde zoals in de hemel. Geef ons heden ons dagelijks brood, en vergeef ons onze schulden, zoals ook wij aan anderen hun schulden vergeven; en leid ons niet in bekoring, maar verlos ons van het kwade. Amen.</p></details>
+<details><summary>Weesgegroet</summary><p>Wees gegroet, Maria, vol van genade, de Heer is met u. Gij zijt de gezegende onder de vrouwen, en gezegend is Jezus, de vrucht van uw schoot. Heilige Maria, Moeder van God, bid voor ons, zondaars, nu en in het uur van onze dood. Amen.</p></details>
+<details><summary>Eer aan de Vader</summary><p>Eer aan de Vader en de Zoon en de Heilige Geest. Zoals het was in het begin en nu en altijd, en in de eeuwen der eeuwen. Amen.</p></details>
+</div>
+</section>
+<section class="room" id="mass">
+<figure><img alt="Het Laatste Avondmaal, Leonardo da Vinci" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>Het Laatste Avondmaal</b><span>Leonardo da Vinci, ca. 1495–98</span><span>Santa Maria delle Grazie, Milaan</span></figcaption></figure>
+<div class="list"><p class="num">Zaal V</p><h2>De Mis en de sacramenten</h2><p class="note">Doet dit tot mijn gedachtenis. Wat Leonardo op de muur van een refter schilderde, gebeurt op elk altaar. Het hart van het katholieke leven wordt in levenden lijve beleefd.</p>
+<a class="r" href="https://masstimes.org/"><span class="k">Zoeker</span><span class="n">Vind een Heilige Mis</span><span class="d">Mis- en biechttijden van kerken bij jou in de buurt, overal ter wereld.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#visiting"><span class="k">Pagina</span><span class="n">Een kerk bezoeken</span><span class="d">Wat je kunt verwachten bij een eerste bezoek, en wat alles betekent.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><span class="k">Sacrament<i>Toegevoegd</i></span><span class="n">De biecht</span><span class="d">Wat verzoening is en hoe je gaat biechten, ook na vele jaren.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM"><span class="k">Katechismus<i>Toegevoegd</i></span><span class="n">De zeven sacramenten</span><span class="d">Doopsel, Vormsel, Eucharistie, Boete (ook Verzoening genoemd), Ziekenzalving, Wijding en Huwelijk. Zie deel twee.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="healing">
+<figure><img alt="Madonna in het groen, Rafaël" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>Madonna in het groen</b><span>Rafaël, 1505–06</span><span>Kunsthistorisches Museum, Wenen</span></figcaption></figure>
+<div class="list"><p class="num">Zaal VI</p><h2>Heling</h2><p class="note">Een moeder die over spelende kinderen waakt. Voor de gekwetste plekken; geloof en goede professionele zorg horen bij elkaar.</p>
+<a class="r" href="https://youtu.be/euOy4JuzC3Y"><span class="k">Video</span><span class="n">Heling in de blik van Jezus</span><span class="d">Op zoek naar heling? Pater Mike Schmitz en zuster Miriam James Heidland over je door Christus laten aankijken zoals je bent.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#healed"><span class="k">Pagina</span><span class="n">Heling in Christus</span><span class="d">Wat de Kerk leert over heling, en de eerlijke grenzen ervan.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="body">
+<figure><img alt="De schepping van Adam, Michelangelo" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>De schepping van Adam</b><span>Michelangelo, ca. 1512</span><span>Sixtijnse Kapel, Vaticaanstad</span></figcaption></figure>
+<div class="list"><p class="num">Zaal VII</p><h2>Theologie van het Lichaam</h2><p class="note">Gevormd door een aanraking: het lichaam is gewild en bemind door God. De H. Johannes Paulus II over liefde, het lichaam en wat het betekent mens te zijn.</p>
+<a class="r" href="#thebody"><span class="k">Pagina</span><span class="n">Waartoe het lichaam dient</span><span class="d">De leer in tien gedachten.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/cqrD-d_jiw8"><span class="k">Video</span><span class="n">Spoedcursus Theologie van het Lichaam</span><span class="d">Pater Mike Schmitz, deel één: vanaf het begin.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/8BH5kaPFCTw"><span class="k">Video</span><span class="n">Wat katholieken wel en niet geloven over het lichaam</span><span class="d">Waarom het lichaam ertoe doet en nooit alleen een omhulsel is.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU"><span class="k">Podcast</span><span class="n">Podcast Theologie van het Lichaam</span><span class="d">De leer langzaam ontvouwd, aflevering na aflevering.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="listen">
+<figure><img alt="Madonna van het Magnificat, Sandro Botticelli" height="960" loading="lazy" src="../art/magnificat.jpg" width="960"/><figcaption><b>Madonna van het Magnificat</b><span>Sandro Botticelli, ca. 1483</span><span>Uffizi, Florence</span></figcaption></figure>
+<div class="list"><p class="num">Zaal VIII</p><h2>Luisteren</h2><p class="note">Maria schrijft haar lied op: mijn ziel prijst de Heer. Voor onderweg, in de keuken en voor het stille uur.</p>
+<a class="r" href="https://open.spotify.com/show/4audpwYFJYOGvS5fdXU0Kn"><span class="k">Podcast</span><span class="n">Catholic Classics</span><span class="d">De grote spirituele boeken voorgelezen, met toelichting.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/playlist/6ArbX1KUm3ecS5PNJbC7Qj"><span class="k">Afspeellijst</span><span class="n">Katholieke muziek</span><span class="d">Een Spotify-afspeellijst met katholieke muziek voor gebed en lofprijzing.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/playlist/3CZtfPXQ3ZZLlKCVvfFG5Y"><span class="k">Afspeellijst<i>Breder christelijk</i></span><span class="n">Hedendaagse christelijke muziek</span><span class="d">Moderne aanbiddingsliederen uit de hele christelijke wereld.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="watch">
+<figure><img alt="De Transfiguratie, Rafaël" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>De Transfiguratie</b><span>Rafaël, 1516–20</span><span>Pinacoteca Vaticana, Vaticaanstad</span></figcaption></figure>
+<div class="list"><p class="num">Zaal IX</p><h2>Kijken</h2><p class="note">Zij zagen zijn heerlijkheid. Films die het geloof in een verhaal dragen.</p>
+<div class="r"><span class="k">Film, 1943<i>Huren of streamen</i></span><span class="n">Het lied van Bernadette</span><span class="d">Het meisje van Lourdes dat Onze-Lieve-Vrouw zag en dat niet wilde verloochenen.</span></div>
+<div class="r"><span class="k">Film, 2004<i>Huren of streamen</i></span><span class="n">The Passion of the Christ</span><span class="d">De laatste twaalf uur van het leven van Jezus. Zeer expliciet geweld.</span></div>
+<div class="r"><span class="k">Film, 2020<i>Huren of streamen</i></span><span class="n">Fatima</span><span class="d">Drie herderskinderen en de verschijningen van 1917 in Portugal.</span></div>
+<a class="r" href="https://watch.thechosen.tv/"><span class="k">Serie<i>Breder christelijk</i></span><span class="n">The Chosen</span><span class="d">Het leven van Jezus door de ogen van wie hij riep.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/qJXmdY4lVR0"><span class="k">Film, 2019</span><span class="n">A Hidden Life</span><span class="d">De zalige Franz Jägerstätter, de Oostenrijkse boer die weigerde trouw te zweren aan Hitler. Officiële trailer.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/LhIfV67Fnc8"><span class="k">Film, 1965</span><span class="n">The Sound of Music</span><span class="d">Roeping, gezin en moed, met een abdij in het hart van het verhaal. Op YouTube Movies.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/j2KDj7qxnds"><span class="k">Film, 2014<i>Breder christelijk</i></span><span class="n">God's Not Dead</span><span class="d">Een student verdedigt zijn geloof in God tegenover zijn filosofieklas. Officiële trailer.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/eQm6xJ9W-aM"><span class="k">Film, 2017<i>Breder christelijk</i></span><span class="n">The Case for Christ</span><span class="d">Een sceptische journalist wil de Verrijzenis weerleggen.</span><span aria-hidden="true" class="go">→</span></a>
+<div class="r"><span class="k">Film, 2019<i>Huren of streamen</i></span><span class="n">By the Grace of God</span><span class="d">Een Frans drama over overlevenden van misbruik door geestelijken in Lyon die gerechtigheid zoeken. Zwaar, en ongebruikelijk op een lijst voor beginners.</span></div>
+</div>
+</section>
+<section class="room" id="read">
+<figure><img alt="De Annunciatie, Fra Angelico" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Fra Angelico, ca. 1426</span><span>Museo del Prado, Madrid</span></figcaption></figure>
+<div class="list"><p class="num">Zaal X</p><h2>Lezen</h2><p class="note">Het boek ligt open op haar schoot. Tien boeken voor het eerste jaar, de gemakkelijkste eerst. De titels zijn veelal Engelstalig.</p>
+<div class="r"><span class="k">Scott and Kimberly Hahn<i>Toegevoegd</i></span><span class="n">Rome Sweet Home</span><span class="d">Een bekeringsverhaal dat leest als een brief van vrienden.</span></div>
+<div class="r"><span class="k">H. Theresia van Lisieux<i>Toegevoegd</i></span><span class="n">Het verhaal van een ziel</span><span class="d">De kleine weg van vertrouwen en liefde.</span></div>
+<div class="r"><span class="k">C.S. Lewis<i>Toegevoegd</i></span><span class="n">Mere Christianity</span><span class="d">Een anglicaan over het geloof dat alle christenen delen.</span></div>
+<div class="r"><span class="k">Scott Hahn<i>Toegevoegd</i></span><span class="n">The Lamb's Supper</span><span class="d">De Mis gezien als de hemel op aarde.</span></div>
+<div class="r"><span class="k">H. Augustinus<i>Toegevoegd</i></span><span class="n">Belijdenissen</span><span class="d">Het onrustige hart, in zijn eigen woorden.</span></div>
+<div class="r"><span class="k">H. Franciscus van Sales<i>Toegevoegd</i></span><span class="n">Inleiding tot het devote leven</span><span class="d">Heiligheid voor mensen met een gewoon leven.</span></div>
+<div class="r"><span class="k">Thomas à Kempis<i>Toegevoegd</i></span><span class="n">De navolging van Christus</span><span class="d">Korte hoofdstukken om er één tegelijk te lezen.</span></div>
+<div class="r"><span class="k">G.K. Chesterton<i>Toegevoegd</i></span><span class="n">Orthodoxie</span><span class="d">Vreugdevol, paradoxaal, verfrissend.</span></div>
+<div class="r"><span class="k">Benedictus XVI<i>Toegevoegd</i></span><span class="n">Jezus van Nazareth</span><span class="d">Het portret van de Heer door een paus.</span></div>
+<div class="r"><span class="k">H. Johannes Paulus II<i>Toegevoegd</i></span><span class="n">Man and Woman He Created Them</span><span class="d">De Theologie van het Lichaam bij de bron.</span></div>
+</div>
+</section>
+<section class="room" id="deeper">
+<figure><img alt="Het Lam Gods, Hubert en Jan van Eyck" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>Het Lam Gods</b><span>Hubert en Jan van Eyck, 1432</span><span>Sint-Baafskathedraal, Gent</span></figcaption></figure>
+<div class="list"><p class="num">Zaal XI</p><h2>Vragen en verdiepen</h2><p class="note">Twaalf panelen rond één Lam. Voor als de vragen specifieker worden.</p>
+<a class="r" href="https://www.catholic.com"><span class="k">Antwoorden<i>Toegevoegd</i></span><span class="n">Catholic Answers</span><span class="d">Duizenden heldere antwoorden op bezwaren en eerlijke vragen.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.newadvent.org"><span class="k">Bibliotheek<i>Toegevoegd</i></span><span class="n">New Advent</span><span class="d">De kerkvaders, de Summa van de H. Thomas van Aquino en de Catholic Encyclopedia.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.magisterium.com"><span class="k">Hulpmiddel<i>Toegevoegd</i></span><span class="n">Magisterium AI</span><span class="d">Stel een vraag en krijg antwoorden uit kerkelijke documenten, met bronvermelding.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vaticannews.va/en.html"><span class="k">Nieuws<i>Toegevoegd</i></span><span class="n">Vatican News</span><span class="d">De paus en de wereldkerk, dag na dag.</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ewtn.com"><span class="k">Media<i>Toegevoegd</i></span><span class="n">EWTN</span><span class="d">Katholieke televisie en radio, met dagelijks een live uitgezonden Mis.</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<p hidden="" id="none">Niets gevonden. Probeer een eenvoudiger woord, zoals rozenkrans, Bijbel of film.</p>
+<style>
+.coll{padding:100px 0 40px;scroll-margin-top:40px}
+.coll h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 30px}
+.hang{columns:3 260px;column-gap:34px}
+.hang figure{break-inside:avoid;margin-bottom:38px}
+</style>
+<section class="coll" id="collection">
+<p class="num">De schilderijen aan deze muren</p>
+<h2>De collectie</h2>
+<div class="hang"><figure><img alt="Het Wilton-diptiek, onbekende meester" height="750" loading="lazy" src="../art/wilton.jpg" width="960"/><figcaption><b>Het Wilton-diptiek</b><span>Onbekende meester, ca. 1395–99</span><span>National Gallery, Londen</span></figcaption></figure><figure><img alt="De overhandiging van de sleutels, Pietro Perugino" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>De overhandiging van de sleutels</b><span>Pietro Perugino, ca. 1481–82</span><span>Sixtijnse Kapel, Vaticaanstad</span></figcaption></figure><figure><img alt="De Annunciatie van Cestello, Sandro Botticelli" height="904" loading="lazy" src="../art/cestello.jpg" width="960"/><figcaption><b>De Annunciatie van Cestello</b><span>Sandro Botticelli, 1489–90</span><span>Uffizi, Florence</span></figcaption></figure><figure><img alt="De Annunciatie, Leonardo da Vinci" height="435" loading="lazy" src="../art/leoann.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Leonardo da Vinci, ca. 1472–76</span><span>Uffizi, Florence</span></figcaption></figure><figure><img alt="De Disputa van het Heilig Sacrament, Rafaël" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>De Disputa van het Heilig Sacrament</b><span>Rafaël, 1509–10</span><span>Stanza della Segnatura, Vaticaanstad</span></figcaption></figure><figure><img alt="De Annunciatie, Fra Angelico" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Fra Angelico, ca. 1440–45</span><span>Klooster van San Marco, Florence</span></figcaption></figure><figure><img alt="Het Laatste Avondmaal, Leonardo da Vinci" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>Het Laatste Avondmaal</b><span>Leonardo da Vinci, ca. 1495–98</span><span>Santa Maria delle Grazie, Milaan</span></figcaption></figure><figure><img alt="Madonna in het groen, Rafaël" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>Madonna in het groen</b><span>Rafaël, 1505–06</span><span>Kunsthistorisches Museum, Wenen</span></figcaption></figure><figure><img alt="De schepping van Adam, Michelangelo" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>De schepping van Adam</b><span>Michelangelo, ca. 1512</span><span>Sixtijnse Kapel, Vaticaanstad</span></figcaption></figure><figure><img alt="Madonna van het Magnificat, Sandro Botticelli" height="960" loading="lazy" src="../art/magnificat.jpg" width="960"/><figcaption><b>Madonna van het Magnificat</b><span>Sandro Botticelli, ca. 1483</span><span>Uffizi, Florence</span></figcaption></figure><figure><img alt="De Transfiguratie, Rafaël" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>De Transfiguratie</b><span>Rafaël, 1516–20</span><span>Pinacoteca Vaticana, Vaticaanstad</span></figcaption></figure><figure><img alt="De Annunciatie, Fra Angelico" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Fra Angelico, ca. 1426</span><span>Museo del Prado, Madrid</span></figcaption></figure><figure><img alt="Het Lam Gods, Hubert en Jan van Eyck" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>Het Lam Gods</b><span>Hubert en Jan van Eyck, 1432</span><span>Sint-Baafskathedraal, Gent</span></figcaption></figure><figure><img alt="De triomf van de H. Thomas van Aquino, Benozzo Gozzoli" height="1056" loading="lazy" src="../art/aquinas.jpg" width="960"/><figcaption><b>De triomf van de H. Thomas van Aquino</b><span>Benozzo Gozzoli, ca. 1470–75</span><span>Musée du Louvre, Parijs</span></figcaption></figure><figure><img alt="Sixtijnse Madonna, Rafaël" height="1316" loading="lazy" src="../art/sistine.jpg" width="960"/><figcaption><b>Sixtijnse Madonna</b><span>Rafaël, 1512–13</span><span>Gemäldegalerie Alte Meister, Dresden</span></figcaption></figure><figure><img alt="De Onbevlekte Ontvangenis van Los Venerables, Bartolomé Esteban Murillo" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>De Onbevlekte Ontvangenis van Los Venerables</b><span>Bartolomé Esteban Murillo, ca. 1678</span><span>Museo del Prado, Madrid</span></figcaption></figure></div>
+</section>
+</main>
+<style>
+.time{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.time li{display:grid;grid-template-columns:clamp(96px,16vw,180px) 1fr;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.time time{font:400 clamp(19px,2.6vw,26px)/1.2 var(--display);color:var(--gold)}
+.time small{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.time .tW small{background:var(--sage);padding:1px 6px;color:var(--ink)}.time .tT small{border-bottom:1px solid var(--ink);color:var(--ink)}
+.time b{display:block;font:400 21px/1.25 var(--serif);margin:3px 0}.time p{margin:0;font-size:15px;color:var(--soft);max-width:40em}
+.wvs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px 34px;margin-bottom:40px}
+.wv{border-top:1px solid var(--gold);padding-top:14px}
+.wv:first-child{background:var(--tint);padding:14px 16px;border:1px solid var(--gold)}
+.wv h3{font:400 27px/1.15 var(--display);color:var(--gold);margin-bottom:10px}
+.wv dl{margin:0}.wv dt{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+.wv dd{margin:2px 0 0;font:400 15.5px/1.5 var(--serif)}
+.ch{margin-top:14px;padding-top:10px;border-top:1px solid var(--rule)}.ch p{margin:0 0 8px;font-size:14px;color:var(--soft)}.ch b{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.back{margin:30px 0;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+</style>
+<main class="wrap view" data-view="history" id="history">
+<p class="num">Een korte geschiedenis</p><h2 class="big">Tweeduizend jaar, en wat eraan voorafging</h2>
+<p class="lede">De Kerk verscheen niet in een lege wereld. Deze tijdlijn zet haar verhaal naast de grote godsdiensten en wereldbeelden, en bevat ook de hoofdstukken waar katholieken niet trots op zijn. De data zijn een selectie, en veel ervan zijn bij benadering.</p>
+<ol class="time"><li class="tW"><time>ca. 1800 v.Chr.</time><div><small>Wereldgodsdiensten</small><b>Abraham</b><p>Volgens de overlevering roept God Abraham en sluit een verbond met hem. Joden, christenen en moslims zien allen naar hem terug.</p></div></li><li class="tW"><time>ca. 1500 v.Chr.</time><div><small>Wereldgodsdiensten</small><b>De Veda's</b><p>De oudste hindoeïstische geschriften krijgen vorm in India. Het hindoeïsme heeft geen enkele stichter en groeit over vele eeuwen.</p></div></li><li class="tW"><time>ca. 1250 v.Chr.</time><div><small>Wereldgodsdiensten</small><b>Mozes en de Sinaï</b><p>Volgens de overlevering de uittocht uit Egypte en het geven van de Wet. De bepalende gebeurtenis van het jodendom.</p></div></li><li class="tW"><time>Datum omstreden</time><div><small>Wereldgodsdiensten</small><b>Zarathustra</b><p>De Perzische profeet van het zoroastrisme. Geleerden plaatsen hem ergens tussen ongeveer 1500 en 600 v.Chr.</p></div></li><li class="tW"><time>6e–5e eeuw v.Chr.</time><div><small>Wereldgodsdiensten</small><b>Een eeuw van leraren</b><p>Confucius (551–479 v.Chr.) in China; Laozi, volgens de overlevering de bron van het taoïsme; Mahavira en het jaïnisme in India; en Siddhartha Gautama, de Boeddha, rond de 5e eeuw v.Chr.</p></div></li><li class="tC"><time>ca. 6–4 v.Chr.</time><div><small>De Kerk</small><b>De geboorte van Jezus</b><p>In Bethlehem, onder Herodes de Grote. Christenen belijden hem als God die mens werd.</p></div></li><li class="tC"><time>ca. 30–33 n.Chr.</time><div><small>De Kerk</small><b>Kruis, Verrijzenis, Pinksteren</b><p>Jezus wordt gekruisigd onder Pontius Pilatus en verrijst op de derde dag. Vijftig dagen later daalt de Heilige Geest neer op de apostelen en begint de Kerk aan haar zending.</p></div></li><li class="tC"><time>ca. 50–100</time><div><small>De Kerk</small><b>Het Nieuwe Testament wordt geschreven</b><p>Eerst de brieven van Paulus, dan de Evangeliën en de overige boeken.</p></div></li><li class="tC"><time>ca. 64–67</time><div><small>De Kerk</small><b>Petrus en Paulus sterven in Rome</b><p>Beiden sterven als martelaar onder Nero. De precieze jaren zijn onzeker.</p></div></li><li class="tC"><time>313</time><div><small>De Kerk</small><b>Het Edict van Milaan</b><p>Constantijn en Licinius verlenen christenen verdraagzaamheid. Het maakte het christendom niet tot officiële godsdienst van het rijk.</p></div></li><li class="tC"><time>325</time><div><small>De Kerk</small><b>Concilie van Nicea</b><p>Het eerste oecumenische concilie belijdt Christus als waarachtig God, 'één in wezen met de Vader'.</p></div></li><li class="tC"><time>381</time><div><small>De Kerk</small><b>Concilie van Constantinopel</b><p>Belijdt de godheid van de Heilige Geest en voltooit de geloofsbelijdenis die nog steeds in de Mis wordt gebeden.</p></div></li><li class="tC"><time>393 · 397</time><div><small>De Kerk</small><b>De inhoud van de Bijbel wordt vastgelegd</b><p>Concilies in Hippo en Carthago sommen de boeken op die als Schrift worden aanvaard, en een vergelijkbare lijst wordt verbonden met een Romeinse synode van 382. De H. Hiëronymus vertaalt ze in het Latijn.</p></div></li><li class="tC"><time>431 · 451</time><div><small>De Kerk</small><b>Efeze en Chalcedon</b><p>Maria wordt Moeder van God genoemd; Christus wordt beleden als één persoon in twee naturen, goddelijk en menselijk.</p></div></li><li class="tC"><time>ca. 530</time><div><small>De Kerk</small><b>De Regel van de H. Benedictus</b><p>Kloosters worden de scholen, boerderijen en bibliotheken van Europa.</p></div></li><li class="tW"><time>622</time><div><small>Wereldgodsdiensten</small><b>Islam</b><p>Mohammed (ca. 570–632) vertrekt van Mekka naar Medina, de gebeurtenis vanaf waar de islamitische jaartelling begint.</p></div></li><li class="tT"><time>1054</time><div><small>Moeilijke hoofdstukken</small><b>Oost en West gaan uiteen</b><p>De gangbare datum van de breuk tussen Rome en Constantinopel. In werkelijkheid groeide de scheiding over eeuwen. In 1965 hieven paus Paulus VI en patriarch Athenagoras de wederzijdse excommunicaties op; de volle gemeenschap is nog niet hersteld.</p></div></li><li class="tT"><time>1095–1291</time><div><small>Moeilijke hoofdstukken</small><b>De kruistochten</b><p>De grote gewapende tochten naar het Heilig Land, van de oproep van Urbanus II tot de val van Akko. Gemengd in motief en vaak wreed in de praktijk; een pijnlijke erfenis voor joden, moslims en oosterse christenen.</p></div></li><li class="tC"><time>ca. 1209 · 1216</time><div><small>De Kerk</small><b>Franciscus en Dominicus</b><p>De broederschap van Franciscus krijgt de mondelinge goedkeuring van de paus; de Orde der Predikers wordt bevestigd. Samen vernieuwen zij de Kerk door armoede en prediking.</p></div></li><li class="tC"><time>1265–74</time><div><small>De Kerk</small><b>De Summa Theologiae</b><p>De H. Thomas van Aquino zet geloof en rede samen uiteen. Bij zijn dood liet hij het onvoltooid.</p></div></li><li class="tW"><time>1469</time><div><small>Wereldgodsdiensten</small><b>Sikhisme</b><p>Goeroe Nanak wordt geboren in de Punjab en leert toewijding aan één God.</p></div></li><li class="tT"><time>1517</time><div><small>Moeilijke hoofdstukken</small><b>De Reformatie</b><p>Het protest van Maarten Luther begint de verdeeldheid waaruit de protestantse gemeenschappen voortkomen. De breuk van Engeland met Rome wordt in 1534 officieel.</p></div></li><li class="tC"><time>1545–63</time><div><small>De Kerk</small><b>Concilie van Trente</b><p>Verheldert de leer over de Schrift, de genade en de sacramenten, en hervormt de clerus.</p></div></li><li class="tT"><time>1633</time><div><small>Moeilijke hoofdstukken</small><b>Galilei</b><p>Galilei wordt veroordeeld omdat hij leert dat de aarde beweegt. In 1992 erkende de H. Johannes Paulus II ernstige fouten in de behandeling van de zaak, vooral dat een wetenschappelijke vraag niet werd onderscheiden van een geloofskwestie.</p></div></li><li class="tW"><time>18e–19e eeuw</time><div><small>Wereldgodsdiensten</small><b>De Verlichting en het moderne atheïsme</b><p>De rede wordt tegenover de openbaring geplaatst; denkers als Feuerbach, Marx en Nietzsche stellen dat God een menselijke projectie is.</p></div></li><li class="tW"><time>1863</time><div><small>Wereldgodsdiensten</small><b>Het bahá'í-geloof</b><p>Bahá'u'lláh maakt zijn zending bekend in Bagdad.</p></div></li><li class="tC"><time>1869–70</time><div><small>De Kerk</small><b>Eerste Vaticaans Concilie</b><p>Leert over geloof en rede en definieert de pauselijke onfeilbaarheid, die alleen geldt voor plechtige uitspraken over geloof en zeden, niet voor alles wat een paus zegt. In 1870 geschorst.</p></div></li><li class="tC"><time>1962–65</time><div><small>De Kerk</small><b>Tweede Vaticaans Concilie</b><p>Het 21e oecumenische concilie dat de Katholieke Kerk erkent. Zestien documenten over de Kerk, de Schrift, de liturgie, godsdienstvrijheid en andere godsdiensten.</p></div></li><li class="tC"><time>1992</time><div><small>De Kerk</small><b>Katechismus van de Katholieke Kerk</b><p>De H. Johannes Paulus II kondigt de eerste wereldwijde katechismus in vier eeuwen af.</p></div></li><li class="tT"><time>2000</time><div><small>Moeilijke hoofdstukken</small><b>De Dag van Vergeving</b><p>Op 12 maart, in het jubeljaar, vraagt de H. Johannes Paulus II namens de Kerk publiekelijk Gods vergeving voor de zonden van haar kinderen door de geschiedenis heen.</p></div></li><li class="tT"><time>Vanaf 2002</time><div><small>Moeilijke hoofdstukken</small><b>De misbruikcrisis</b><p>Seksueel misbruik van minderjarigen door geestelijken, en het verzwijgen ervan, komt wereldwijd aan het licht. Een diepe wond, waarmee de Kerk nog steeds in het reine moet komen.</p></div></li><li class="tC"><time>2025</time><div><small>De Kerk</small><b>Paus Leo XIV</b><p>Gekozen op 8 mei 2025, de opvolger van de H. Petrus vandaag.</p></div></li></ol>
+<p class="back"><a href="#worldviews">Verder: hoe de wereldbeelden verschillen →</a>   <a href="#library">Naar de bibliotheek</a></p>
+</main><main class="wrap view" data-view="worldviews" id="worldviews">
+<p class="num">Vergelijken</p><h2 class="big">Hoe de wereldbeelden verschillen</h2>
+<p class="lede">Elk wereldbeeld, religieus of niet, beantwoordt dezelfde zes vragen: wat uiteindelijk werkelijk is, wat een mens is, wat er misging, hoe het wordt hersteld, wat er na de dood komt, en wie Jezus is. Elke traditie hieronder is samengevat zoals de eigen aanhangers haar zouden herkennen. Elk is veelkleuriger dan een kaart kan tonen, dus lees ze ook in hun eigen woorden.</p>
+<div class="wvs"><article class="wv"><h3>Katholiek christendom</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Eén God in drie Personen: Vader, Zoon en Heilige Geest. Een Schepper die liefde is.</dd><dt>De mens</dt><dd>Geschapen naar Gods beeld, lichaam en ziel, voor gemeenschap met God.</dd><dt>Wat er misging</dt><dd>Zonde: een breuk in die gemeenschap die we niet alleen kunnen herstellen.</dd><dt>Het herstel</dt><dd>Genade. God werd mens in Jezus, stierf en verrees; dit wordt ontvangen in geloof en sacramenten en beleefd in liefde.</dd><dt>Na de dood</dt><dd>Het oordeel; de hemel, voor sommigen een zuivering op weg ernaartoe, of de hel; de verrijzenis van het lichaam.</dd><dt>Jezus</dt><dd>Waarachtig God en waarachtig mens, de enige Verlosser.</dd></dl><div class="ch"><p><b>De maatstaf op deze pagina</b>De andere tradities worden eerst in hun eigen termen beschreven, en daarna in het licht van wat de Kerk erover leert.</p></div></article><article class="wv"><h3>Oosters-orthodoxie</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>De Drie-eenheid, zoals in de geloofsbelijdenis van Nicea.</dd><dt>De mens</dt><dd>Naar Gods beeld, geroepen om deel te hebben aan Gods leven (theosis).</dd><dt>Wat er misging</dt><dd>Zonde en dood.</dd><dt>Het herstel</dt><dd>De dood en verrijzenis van Christus, beleefd in de sacramenten (heilige mysteriën) en het gebed.</dd><dt>Na de dood</dt><dd>Het oordeel, hemel of hel, de verrijzenis van het lichaam.</dd><dt>Jezus</dt><dd>Waarachtig God en waarachtig mens, de Verlosser.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>De apostolische opvolging, het priesterschap en ware sacramenten, vooral de Eucharistie; een zeer nauwe band.</p><p><b>Waar zij verschilt</b>De rol van de bisschop van Rome. De volle gemeenschap is sinds ongeveer 1054 verbroken en wordt gezocht in gebed en dialoog.</p></div></article><article class="wv"><h3>Protestants christendom</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>De Drie-eenheid, zoals in de geloofsbelijdenis van Nicea.</dd><dt>De mens</dt><dd>Naar Gods beeld, gevallen en bemind.</dd><dt>Wat er misging</dt><dd>De zonde scheidt ons van God.</dd><dt>Het herstel</dt><dd>De dood en verrijzenis van Christus, ontvangen door het geloof; de Schrift als hoogste gezag. Een zeer brede familie van kerken.</dd><dt>Na de dood</dt><dd>Hemel of hel; de verrijzenis van het lichaam.</dd><dt>Jezus</dt><dd>Waarachtig God en waarachtig mens, de Verlosser.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>Het doopsel verbindt hen met Christus. De Schrift, geloof, hoop, liefde en gaven van de Heilige Geest zijn werkelijk aanwezig.</p><p><b>Waar zij verschilt</b>Gezag en de Kerk, het aantal en de betekenis van de sacramenten, de wijding en de volheid van de Eucharistie.</p></div></article><article class="wv"><h3>Jodendom</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Eén God, Schepper van alles, die een verbond sloot met Israël.</dd><dt>De mens</dt><dd>Geschapen naar Gods beeld, vrij en verantwoordelijk.</dd><dt>Wat er misging</dt><dd>Zich afkeren van God en zijn geboden.</dd><dt>Het herstel</dt><dd>Trouw aan de Thora, berouw, gebed en daden van gerechtigheid en barmhartigheid.</dd><dt>Na de dood</dt><dd>De opvattingen lopen uiteen; velen geloven in een komende wereld en de opstanding van de doden.</dd><dt>Jezus</dt><dd>Niet de Messias en niet goddelijk.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>De Kerk ontving het Oude Testament via het Joodse volk. Gods gaven en roeping aan Israël zijn onherroepelijk. Antisemitisme wordt verworpen.</p><p><b>Waar zij verschilt</b>De Kerk belijdt Jezus als de Messias in wie Gods plan zijn volheid bereikt.</p></div></article><article class="wv"><h3>Islam</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Eén God (Allah), volstrekt één, barmhartig en almachtig.</dd><dt>De mens</dt><dd>Dienaar en rentmeester van God op aarde, geboren zonder erfzonde.</dd><dt>Wat er misging</dt><dd>God vergeten en Hem ongehoorzaam zijn.</dd><dt>Het herstel</dt><dd>Overgave aan God: de vijf zuilen en de leiding van de Koran, geopenbaard aan Mohammed.</dd><dt>Na de dood</dt><dd>Het oordeel; paradijs of hel.</dd><dt>Jezus</dt><dd>Isa, een groot profeet geboren uit de Maagd Maria; niet Gods Zoon, en volgens de meeste moslims niet gekruisigd.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>De aanbidding van de ene Schepper, eerbied voor Jezus en Maria, de verwachting van het oordeel, gebed, aalmoezen en vasten.</p><p><b>Waar zij verschilt</b>Jezus is de Zoon van God en de enige Verlosser; God is Drie-eenheid.</p></div></article><article class="wv"><h3>Hindoeïsme</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Zeer verscheiden. Eén uiteindelijke werkelijkheid (Brahman), vereerd in vele vormen; sommige stromingen zijn toegewijd aan één persoonlijke God.</dd><dt>De mens</dt><dd>Een eeuwig zelf (atman) dat door vele levens gaat.</dd><dt>Wat er misging</dt><dd>Onwetendheid over onze ware natuur; karma bindt ons aan de kringloop van wedergeboorte.</dd><dt>Het herstel</dt><dd>Wegen van kennis, toewijding en onzelfzuchtig handelen die leiden tot bevrijding (moksha).</dd><dt>Na de dood</dt><dd>Wedergeboorte, tot de bevrijding.</dd><dt>Jezus</dt><dd>Vaak geëerd als heilige leraar of als verschijning van het goddelijke.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>De beschouwing van het goddelijk mysterie en het zoeken naar bevrijding door ascese, meditatie en liefdevolle toewijding.</p><p><b>Waar zij verschilt</b>Christus is de weg, de waarheid en het leven, en niet één openbaring onder vele.</p></div></article><article class="wv"><h3>Boeddhisme</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Geen scheppende God in het middelpunt; de vraag wordt terzijde gelegd. De stromingen verschillen.</dd><dt>De mens</dt><dd>Geen blijvend zelf; een stroom van veranderende toestanden.</dd><dt>Wat er misging</dt><dd>Lijden, dat voortkomt uit begeerte en gehechtheid.</dd><dt>Het herstel</dt><dd>Het edele achtvoudige pad, dat leidt tot ontwaken (nirwana).</dd><dt>Na de dood</dt><dd>Wedergeboorte, tot het nirwana.</dd><dt>Jezus</dt><dd>Door velen gerespecteerd als wijze leraar; geen rol in de leer.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>Het inzicht dat deze veranderlijke wereld ons niet kan vervullen, en het ernstige streven naar bevrijding.</p><p><b>Waar zij verschilt</b>Verlossing is een geschenk van een persoonlijke God, gegeven in Christus.</p></div></article><article class="wv"><h3>Sikhisme</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Eén God, vormloos en eeuwig.</dd><dt>De mens</dt><dd>In staat om met God verenigd te worden.</dd><dt>Wat er misging</dt><dd>Ikgerichtheid, die God voor ons verbergt.</dd><dt>Het herstel</dt><dd>Gods naam gedenken, eerlijk werk, delen en dienen, het volgen van de leer van de goeroes.</dd><dt>Na de dood</dt><dd>Wedergeboorte, tot de vereniging met God.</dd><dt>Jezus</dt><dd>Gerespecteerd; geen rol in de leer.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>Toewijding aan één God en ruimhartige dienst aan anderen.</p><p><b>Waar zij verschilt</b>God heeft definitief gesproken in zijn Zoon, Jezus Christus.</p></div></article><article class="wv"><h3>Atheïsme en seculier humanisme</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Geen God. De natuur is alles wat er is.</dd><dt>De mens</dt><dd>Een product van evolutie; waardigheid gegrond in rede en empathie.</dd><dt>Wat er misging</dt><dd>Onwetendheid, lijden en onrecht.</dd><dt>Het herstel</dt><dd>Wetenschap, rede en menselijke solidariteit.</dd><dt>Na de dood</dt><dd>De dood is het einde van de persoon.</dd><dt>Jezus</dt><dd>Een historische figuur; voor velen een morele leraar.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>De Kerk neemt het atheïsme serieus en erkent dat het kan voortkomen uit een verlangen naar menselijke vrijheid, of uit het tekortschieten van gelovigen.</p><p><b>Waar zij verschilt</b>Het verlangen naar God staat in het menselijk hart geschreven; zonder God verliest de menselijke waardigheid haar fundament.</p></div></article><article class="wv"><h3>Agnosticisme</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Of God bestaat is onbekend, misschien onkenbaar.</dd><dt>De mens</dt><dd>De opvattingen lopen uiteen.</dd><dt>Wat er misging</dt><dd>De opvattingen lopen uiteen.</dd><dt>Het herstel</dt><dd>Eerlijk het oordeel opschorten; goed leven zonder zekerheid.</dd><dt>Na de dood</dt><dd>Onbekend.</dd><dt>Jezus</dt><dd>De opvattingen lopen uiteen.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>De eerlijkheid van iemand die niet doet alsof hij het weet.</p><p><b>Waar zij verschilt</b>Ieder mens is geroepen de waarheid te blijven zoeken, en God kan gekend worden; de zoektocht hoeft niet te eindigen bij een schouderophalen.</p></div></article><article class="wv"><h3>Spiritueel maar niet religieus</h3><dl><dt>God of de uiteindelijke werkelijkheid</dt><dd>Uiteenlopend: een universele energie, het universum, of het goddelijke in jezelf.</dd><dt>De mens</dt><dd>Een spiritueel wezen op een persoonlijke reis.</dd><dt>Wat er misging</dt><dd>Losgeraakt zijn van je ware zelf of van het geheel.</dd><dt>Het herstel</dt><dd>Zelfontdekking, meditatie en oefeningen uit vele tradities.</dd><dt>Na de dood</dt><dd>Vaak reïncarnatie of een terugkeer naar de bron.</dd><dt>Jezus</dt><dd>Een verlichte leraar naast anderen.</dd></dl><div class="ch"><p><b>Wat de Kerk erkent</b>Een echte honger naar zin, stilte en transcendentie.</p><p><b>Waar zij verschilt</b>God is persoonlijk, heeft gesproken en komt naar ons toe; we worden eerder gevonden dan dat we vinden.</p></div></article></div>
+<div class="three"><div><h3>Wat de Kerk over hen allen zegt</h3><p>Zij verwerpt niets van wat waar en heilig is in andere godsdiensten, en zij verkondigt Christus als de volheid van de waarheid. Beide tegelijk.</p></div>
+<div><h3>Wie Christus nooit heeft gekend</h3><p>Wie buiten eigen schuld Christus of zijn Kerk niet kent, maar God oprecht zoekt en zijn geweten volgt, kan gered worden, altijd door Christus.</p></div>
+<div><h3>Vrijheid</h3><p>Ieder mens heeft recht op godsdienstvrijheid en de plicht de waarheid te zoeken. Geloof dat wordt afgedwongen, is geen geloof.</p></div></div>
+<p class="back"><a href="#history">De geschiedenis hierachter →</a>   <a href="#library">Naar de bibliotheek</a></p>
+</main><main class="wrap view" data-view="media" id="media">
+<p class="num">Kijken, luisteren, volgen</p><h2 class="big">Films, muziek, apps en stemmen</h2>
+<p class="lede">Alles voor je telefoon, je scherm en je koptelefoon, op één plek. Het meeste is Engelstalig.</p>
+<p class="roomnav"><a href="#apps">Apps</a><a href="#films">Films en series</a><a href="#music">Muziek</a><a href="#podcasts">Podcasts</a><a href="#follow">Mensen om te volgen</a></p>
+<section class="msec" id="apps"><h3 class="grp">Apps</h3><p class="note">Begin met één. Hallow voor gebed, of Ascension voor de Bijbel.</p><div class="list"><a class="r" href="https://hallow.app.link/Bh9px8hHl1b"><span class="k">Gebed</span><span class="n">Hallow</span><span class="d">Begeleid gebed, de rozenkrans, meditaties voor het slapengaan en een dagelijkse overweging bij het Evangelie.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://link.ascension-app.com/JLwnGim42Ab"><span class="k">Bijbel en Katechismus</span><span class="n">Ascension</span><span class="d">De Bijbel en de Katechismus naast elkaar, met de podcasts die ze uitleggen.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://app.formed.org/app/collections/116436"><span class="k">Films en cursussen</span><span class="n">Formed</span><span class="d">Katholieke films, lezingen en cursussen op aanvraag. Veel parochies geven gratis toegang.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://pray-as-you-go.org"><span class="k">Dagelijks gebed<i>Toegevoegd</i></span><span class="n">Pray As You Go</span><span class="d">Ongeveer twaalf minuten per dag muziek, Schrift en stilte, van de jezuïeten.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://universalis.com"><span class="k">Getijdengebed<i>Toegevoegd</i></span><span class="n">Universalis</span><span class="d">Het dagelijkse gebed van de Kerk en de lezingen van de Mis op je telefoon.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youcat.org"><span class="k">Katechismus<i>Toegevoegd</i></span><span class="n">YOUCAT</span><span class="d">Het geloof uitgelegd voor jongeren, met een dagelijkse app.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.magisterium.com"><span class="k">Vragen<i>Toegevoegd</i></span><span class="n">Magisterium AI</span><span class="d">Antwoorden uit kerkelijke documenten, met bronvermelding.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://get.theapp.co/b170"><span class="k">Bijbel<i>Breder christelijk</i></span><span class="n">Street Light</span><span class="d">De Bijbel via rap en muziek.</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="films"><h3 class="grp">Films en series</h3><p class="note">Staat er bij een film huren of streamen, zoek hem dan op je gebruikelijke dienst; deze site linkt alleen naar officiële bronnen.</p><div class="list"><div class="r"><span class="k">Film, 1943<i>Huren of streamen</i></span><span class="n">Het lied van Bernadette</span><span class="d">Het meisje van Lourdes dat Onze-Lieve-Vrouw zag en dat niet wilde verloochenen.</span></div><div class="r"><span class="k">Film, 2004<i>Huren of streamen</i></span><span class="n">The Passion of the Christ</span><span class="d">De laatste twaalf uur van het leven van Jezus. Zeer expliciet geweld.</span></div><div class="r"><span class="k">Film, 2020<i>Huren of streamen</i></span><span class="n">Fatima</span><span class="d">Drie herderskinderen en de verschijningen van 1917 in Portugal.</span></div><a class="r" href="https://watch.thechosen.tv/"><span class="k">Serie<i>Breder christelijk</i></span><span class="n">The Chosen</span><span class="d">Het leven van Jezus door de ogen van wie hij riep.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/qJXmdY4lVR0"><span class="k">Film, 2019</span><span class="n">A Hidden Life</span><span class="d">De zalige Franz Jägerstätter, de Oostenrijkse boer die weigerde trouw te zweren aan Hitler. Officiële trailer.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/LhIfV67Fnc8"><span class="k">Film, 1965</span><span class="n">The Sound of Music</span><span class="d">Roeping, gezin en moed, met een abdij in het hart van het verhaal. Op YouTube Movies.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/j2KDj7qxnds"><span class="k">Film, 2014<i>Breder christelijk</i></span><span class="n">God's Not Dead</span><span class="d">Een student verdedigt zijn geloof in God tegenover zijn filosofieklas. Officiële trailer.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/eQm6xJ9W-aM"><span class="k">Film, 2017<i>Breder christelijk</i></span><span class="n">The Case for Christ</span><span class="d">Een sceptische journalist wil de Verrijzenis weerleggen.</span><span aria-hidden="true" class="go">→</span></a><div class="r"><span class="k">Film, 2019<i>Huren of streamen</i></span><span class="n">By the Grace of God</span><span class="d">Een Frans drama over overlevenden van misbruik door geestelijken in Lyon die gerechtigheid zoeken. Zwaar, en ongebruikelijk op een lijst voor beginners.</span></div></div></section>
+<section class="msec" id="music"><h3 class="grp">Muziek</h3><p class="note">Twee afspeellijsten van Christ Embraced.</p><div class="list"><a class="r" href="https://open.spotify.com/playlist/6ArbX1KUm3ecS5PNJbC7Qj"><span class="k">Afspeellijst</span><span class="n">Katholieke muziek</span><span class="d">Een Spotify-afspeellijst met katholieke muziek voor gebed en lofprijzing.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/playlist/3CZtfPXQ3ZZLlKCVvfFG5Y"><span class="k">Afspeellijst<i>Breder christelijk</i></span><span class="n">Hedendaagse christelijke muziek</span><span class="d">Moderne aanbiddingsliederen uit de hele christelijke wereld.</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="podcasts"><h3 class="grp">Podcasts</h3><p class="note">Voor onderweg, in de keuken en voor het stille uur.</p><div class="list"><a class="r" href="https://open.spotify.com/show/4Pppt42NPK2XzKwNIoW7BR"><span class="k">Dagelijks</span><span class="n">The Bible in a Year</span><span class="d">De hele Bijbel in 365 korte afleveringen met pater Mike Schmitz.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://ascensionpress.com"><span class="k">Dagelijks<i>Toegevoegd</i></span><span class="n">The Catechism in a Year</span><span class="d">De hele Katechismus, voorgelezen en uitgelegd. Te vinden bij Ascension of in elke podcastapp.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/show/4audpwYFJYOGvS5fdXU0Kn"><span class="k">Boeken</span><span class="n">Catholic Classics</span><span class="d">De grote spirituele boeken voorgelezen, met toelichting.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU"><span class="k">Liefde en het lichaam</span><span class="n">Podcast Theologie van het Lichaam</span><span class="d">De leer langzaam ontvouwd, aflevering na aflevering.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.abidingtogetherpodcast.com"><span class="k">Heling<i>Toegevoegd</i></span><span class="n">Abiding Together</span><span class="d">Zuster Miriam James Heidland, Michelle Benzinger en Heather Khym over heling en vriendschap met God.</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="follow"><h3 class="grp">Mensen om te volgen</h3><p class="note">Leraars die online je aandacht waard zijn. Een vermelding hier betekent niet dat we het eens zijn met alles wat zij hebben gezegd, en geen scherm vervangt een parochie.</p><div class="list"><a class="r" href="https://www.youtube.com/@AscensionPresents"><span class="k">Priester · YouTube</span><span class="n">Pater Mike Schmitz</span><span class="d">Warm, vlot en helder. Op het kanaal Ascension Presents, en op Instagram.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BishopBarron"><span class="k">Bisschop · YouTube<i>Toegevoegd</i></span><span class="n">Bisschop Robert Barron</span><span class="d">Geloof, filosofie, film en cultuur van de oprichter van Word on Fire.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BreakingInTheHabit"><span class="k">Broeder · YouTube<i>Toegevoegd</i></span><span class="n">Pater Casey Cole, OFM</span><span class="d">Breaking In The Habit: een franciscaan legt het katholieke leven uit met humor.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BrianHoldsworth"><span class="k">Leek · YouTube<i>Toegevoegd</i></span><span class="n">Brian Holdsworth</span><span class="d">Doordachte video-essays van een bekeerling over waarom hij gelooft.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@ThomisticInstitute"><span class="k">Dominicanen · YouTube<i>Toegevoegd</i></span><span class="n">The Thomistic Institute</span><span class="d">Aquinas 101: korte geanimeerde cursussen over de H. Thomas, ook over de vijf wegen.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@pintswithaquinas"><span class="k">Leek · YouTube<i>Toegevoegd</i></span><span class="n">Matt Fradd</span><span class="d">Pints With Aquinas: lange gesprekken over theologie en het christelijk leven.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.instagram.com/father_david_michael"><span class="k">Priester · Instagram<i>Toegevoegd</i></span><span class="n">Pater David Michael Moses</span><span class="d">Een jonge pastoor uit Texas die het gewone priesterleven laat zien.</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.abidingtogetherpodcast.com"><span class="k">Zuster · Podcast<i>Toegevoegd</i></span><span class="n">Zuster Miriam James Heidland, SOLT</span><span class="d">Spreekt en schrijft over heling; medepresentator van Abiding Together.</span><span aria-hidden="true" class="go">→</span></a></div></section>
+</main><main class="wrap view" data-view="healed" id="healed">
+<p class="num">De geneesheer</p><h2 class="big">Heling in Christus</h2>
+<p class="lede">Mensen komen zelden tot geloof door argumenten alleen. Ze komen met iets wat ze dragen: verdriet, schaamte, een wond die een ander hun toebracht, iets wat ze deden en niet ongedaan kunnen maken. De Evangeliën laten zien dat Jezus veel van zijn tijd doorbracht met precies zulke mensen.</p>
+<div class="two"><figure class="fig"><img alt="De Transfiguratie, Rafaël" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>De Transfiguratie</b><span>Rafaël, 1516–20</span><span>Pinacoteca Vaticana, Vaticaanstad</span></figcaption><p class="aside">Kijk naar de onderste helft: een vader heeft zijn lijdende zoon gebracht, en niemand kan helpen. Heerlijkheid boven, nood beneden, en Christus daalt ernaar af.</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Christus geneest de hele mens</h3><p>Hij genas zieken en was bewogen door lijden. Zijn genezing gaat ook dieper dan het lichaam: vrijheid van zonde en een herstelde vriendschap met God.</p></div>
+<div><h3>Twee sacramenten van genezing</h3><p>De Kerk noemt er twee. In de biecht vergeeft en verzoent Christus. In de Ziekenzalving sterkt Hij wie ernstig ziek is.</p></div>
+<div><h3>Vergeving ontvangen en geven</h3><p>Vergeven worden, en langzaam leren vergeven, kan helen wat niets anders bereikt. Het is een weg, en zelden één moment.</p></div>
+</div></div>
+<div class="three">
+<div><h3>Bid om genezing</h3><p>De Kerk moedigt dat aan, voor jezelf en voor anderen, met vertrouwen en met de uitkomst in Gods handen.</p></div>
+<div><h3>Genezing is niet gegarandeerd</h3><p>Ook vurig gebed brengt niet altijd herstel. De Katechismus zegt dat ronduit, en de H. Paulus zelf werd niet genezen.</p></div>
+<div><h3>Ziek blijven is geen zwak geloof</h3><p>Niemand mag je ooit vertellen dat je nog lijdt omdat je niet genoeg geloofde. Dat leert de Kerk niet.</p></div>
+<div><h3>Geneeskunde en therapie blijven nodig</h3><p>Gebed vervangt geen behandeling. Ga naar je huisarts; ga naar een therapeut. Genade werkt samen met gewone zorg en nooit ertegen.</p></div>
+<div><h3>Lijden kan betekenis dragen</h3><p>Lijden is op zich niet goed. Verenigd met Christus aan het Kruis hoeft het niet verloren te zijn, en kan het liefde voor anderen worden.</p></div>
+<div><h3>Je hoeft dit niet alleen te doen</h3><p>Een priester, een geestelijk begeleider, een vertrouwde vriend, een parochie. Heling in Christus gebeurt bijna altijd via mensen.</p></div>
+</div>
+<p class="num" style="margin-top:44px">Waar te beginnen</p>
+<ol class="steps">
+<li><a href="https://youtu.be/euOy4JuzC3Y"><i>1</i><b>Heling in de blik van Jezus</b><span>Pater Mike Schmitz en zuster Miriam James Heidland over je door Christus laten aankijken zoals je bent.</span></a></li>
+<li><a href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><i>2</i><b>Ga biechten</b><span>Als je katholiek bent. Ben je dat nog niet, dan kun je een priester gewoon om een gesprek vragen.</span></a></li>
+<li><a href="https://www.abidingtogetherpodcast.com"><i>3</i><b>Abiding Together</b><span>Een podcast over heling en vriendschap met God, gepresenteerd door zuster Miriam, Michelle Benzinger en Heather Khym.</span></a></li>
+</ol>
+<p class="back"><a href="#wellbeing">Gezondheid, welzijn en de Kerk →</a>   <a href="#visiting">Een kerk bezoeken</a></p>
+</main><main class="wrap view" data-view="visiting" id="visiting">
+<p class="num">Je eerste bezoek</p><h2 class="big">Een kerk bezoeken</h2>
+<p class="lede">Je hoeft niet katholiek te zijn, niets te geloven en niet te weten wat je moet doen. Kerken staan open voor iedereen. Het enige wat van een bezoeker wordt gevraagd, is stil respect; al het andere op deze pagina is uitleg, zodat niets je overvalt.</p>
+<div class="two"><figure class="fig"><img alt="De overhandiging van de sleutels, Pietro Perugino" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>De overhandiging van de sleutels</b><span>Pietro Perugino, ca. 1481–82</span><span>Sixtijnse Kapel, Vaticaanstad</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Voordat je gaat</h3><p>Zoek een tijd voor de Mis, kom tien minuten eerder, zet je telefoon op stil. Kleed je zoals je dat zou doen voor iets wat je gastheer belangrijk vindt: netjes en ingetogen is genoeg.</p></div>
+<div><h3>Waar je gaat zitten</h3><p>Overal. Achterin is prima. Niemand vraagt wie je bent, en niemand vindt het vreemd.</p></div>
+<div><h3>Wat er van je verwacht wordt</h3><p>Stilte en een zachte stem. Je mag doen wat anderen doen, of de hele tijd blijven zitten. Maak nooit een gebaar van geloof dat je niet meent.</p></div>
+</div></div>
+<p class="num" style="margin-top:40px">Wat je zult zien, en wat het betekent</p>
+<ol class="time">
+<li><time>Het wijwatervat</time><div><small>Bij de deur</small><b>Wijwater en het kruisteken</b><p>Katholieken dopen hun vingers in het water en slaan een kruis, als herinnering aan hun doopsel. Een bezoeker mag dat doen, maar hoeft het niet.</p></div></li>
+<li><time>De lamp</time><div><small>Bij het altaar</small><b>Een kniebuiging naar het tabernakel</b><p>Naast een gouden kastje, het tabernakel, waarin de Eucharistie wordt bewaard, brandt een rode lamp. Katholieken gaan op één knie om Christus die daar aanwezig is te aanbidden. Jij mag buigen, of niets doen.</p></div></li>
+<li><time>Staan</time><div><small>Tijdens de Mis</small><b>Staan, zitten, knielen</b><p>Men staat bij de opening, het Evangelie en de geloofsbelijdenis, zit tijdens de lezingen en de preek, en knielt tijdens het centrale gebed. Doe mee als je wilt, of blijf zitten.</p></div></li>
+<li><time>Vrede</time><div><small>Voor de communie</small><b>De vredeswens</b><p>Mensen wenden zich met een knik of een hand tot wie naast hen staat en zeggen "Vrede zij met je". Een knikje terug is ruim genoeg.</p></div></li>
+<li><time>Communie</time><div><small>Het hart van de Mis</small><b>Ben je niet katholiek, blijf dan op je plaats</b><p>De communie ontvangen drukt de volle gemeenschap met de Katholieke Kerk uit, daarom ontvangen bezoekers haar niet. Blijf zitten, of kom, waar dat gebruikelijk is, naar voren met je armen gekruist voor een zegen. Niemand vindt dat vreemd.</p></div></li>
+<li><time>De collecte</time><div><small>De collectie</small><b>Geven is vrijblijvend</b><p>Geef het mandje gerust door zonder iets te geven.</p></div></li>
+</ol>
+<div class="three">
+<div><h3>Een bezoek buiten de Mis</h3><p>Kom binnen, ga zitten, kijk, steek een kaarsje op. Blijf aan de zijkant als er een dienst gaande is, en vraag het voordat je foto's maakt.</p></div>
+<div><h3>Regels die niet voor jou gelden</h3><p>De zondagsplicht en het uur vasten voor de communie gelden voor katholieken. Een bezoeker neemt geen van beide op zich.</p></div>
+<div><h3>Na afloop</h3><p>Wil je praten, zeg dan bij de deur tegen de priester dat het je eerste keer was. Hij zal blij zijn dat je kwam.</p></div>
+</div>
+<p class="back"><a href="https://masstimes.org/">Vind een Mis bij jou in de buurt →</a>   <a href="#become">Hoe iemand katholiek wordt</a>   <a href="#monastery">Verblijven in een klooster</a></p>
+</main><main class="wrap view" data-view="monastery" id="monastery">
+<p class="num">Een paar dagen apart</p><h2 class="big">Verblijven in een klooster</h2>
+<p class="lede">Al vijftien eeuwen houden kloosters kamers vrij voor vreemdelingen. De Regel van Benedictus vraagt de monniken elke gast te ontvangen zoals ze Christus zouden ontvangen. Veel abdijen doen dat nog steeds, en een paar dagen in een klooster kan je meer leren over bidden dan een plank vol boeken.</p>
+<div class="two"><figure class="fig"><img alt="De Annunciatie, Fra Angelico" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Fra Angelico, ca. 1440–45</span><span>Klooster van San Marco, Florence</span></figcaption><p class="aside">Fra Angelico schilderde dit boven aan de trap in zijn eigen klooster, waar de broeders het passeerden op weg naar hun cel.</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Wie er mag komen</h3><p>Veel kloosters verwelkomen gasten van elk geloof of zonder geloof, maar elk huis bepaalt zijn eigen beleid. Schrijf en vraag het.</p></div>
+<div><h3>Hoe je het regelt</h3><p>Zoek een abdij met een gastenverblijf, schrijf naar de gastenpater of gastenzuster en boek ruim van tevoren. Twee of drie nachten is een goed eerste verblijf.</p></div>
+<div><h3>Wat het kost</h3><p>Meestal een bescheiden voorgestelde bijdrage voor kamer en maaltijden. Vraag ernaar bij het boeken.</p></div>
+</div></div>
+<p class="num" style="margin-top:40px">De vorm van een kloosterdag</p>
+<ol class="time"><li><time>Vigilie</time><div><small>'s Nachts of voor dageraad</small><p>Psalmen en lezingen terwijl de wereld slaapt. Ook wel de metten genoemd.</p></div></li><li><time>Lauden</time><div><small>Bij het ochtendgloren</small><p>Ochtendlof.</p></div></li><li><time>Terts</time><div><small>Halverwege de ochtend</small><p>Een korte pauze in het werk.</p></div></li><li><time>Sext</time><div><small>Middag</small><p>Gebed op het zesde uur.</p></div></li><li><time>Noon</time><div><small>Halverwege de middag</small><p>Gebed op het negende uur.</p></div></li><li><time>Vespers</time><div><small>Avond</small><p>Avondgebed, vaak het mooiste om bij te wonen.</p></div></li><li><time>Completen</time><div><small>Voor het slapengaan</small><p>Nachtgebed, waarna het grote stilzwijgen begint.</p></div></li></ol>
+<p class="aside">De namen blijven gelijk; de tijden verschillen per huis. Gasten zijn meestal vrij om zo veel of zo weinig gebedstijden bij te wonen als ze willen.</p>
+<div class="three">
+<div><h3>Stilte</h3><p>Het geschenk dat de meeste gasten bijblijft. Maaltijden kunnen in stilte zijn, en na de Completen is het huis stil tot de ochtend. Laat je telefoon in je tas.</p></div>
+<div><h3>Ora et labora</h3><p>Bid en werk: de benedictijnse dag geeft aan allebei geordende tijd. Sommige huizen nodigen gasten uit te helpen in de tuin of de keuken.</p></div>
+<div><h3>Lectio divina</h3><p>Langzaam, biddend lezen in de Schrift: lees een paar regels, blijf bij een woord, laat het gebed worden.</p></div>
+<div><h3>Wat je meeneemt</h3><p>Een Bijbel, een schrift, warme kleren voor een vroege kapel, en verder heel weinig.</p></div>
+<div><h3>Wat je van jezelf kunt verwachten</h3><p>Onrust op de eerste dag is normaal. Op de tweede dag begint het ritme je te dragen.</p></div>
+<div><h3>Iemand om mee te praten</h3><p>De meeste gastenverblijven kunnen een gesprek met een monnik of zuster regelen als je erom vraagt.</p></div>
+</div>
+<p class="back"><a href="https://universalis.com">Bid het getijdengebed thuis met Universalis →</a>   <a href="#visiting">Een kerk bezoeken</a>   <a href="#pray">De gebedszaal</a></p>
+</main><main class="wrap view" data-view="fiveways" id="fiveways">
+<p class="num">Voor het verstand</p><h2 class="big">De vijf wegen van de H. Thomas van Aquino</h2>
+<p class="lede">Rond 1265 legde een dominicaan op één bladzijde van zijn Summa Theologiae vijf wegen vast waarlangs het verstand kan reizen van de wereld die we zien naar de God die we niet zien. Elke weg begint bij iets wat iedereen kan waarnemen.</p>
+<div class="two"><figure class="fig"><img alt="De triomf van de H. Thomas van Aquino, Benozzo Gozzoli" height="1056" loading="lazy" src="../art/aquinas.jpg" width="960"/><figcaption><b>De triomf van de H. Thomas van Aquino</b><span>Benozzo Gozzoli, ca. 1470–75</span><span>Musée du Louvre, Parijs</span></figcaption></figure>
+<div><div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Wat ze beweren</h3><p>Dat God bestaat: een eerste beweger, eerste oorzaak, noodzakelijk wezen, bron van alle volmaaktheid en leidende intelligentie. Ze tonen nog niet aan dat God Drie-eenheid is of dat Jezus zijn Zoon is. Dat kennen we uit de openbaring.</p></div>
+<div><h3>Waar ze op rusten</h3><p>Thomas geeft ze in grote lijnen. Hun kracht hangt af van zijn opvatting over verandering, oorzaak en doel, en filosofen debatteren er nog steeds over. Toets ze; ze zijn geschreven om getoetst te worden.</p></div>
+<div><h3>Wat de Kerk leert</h3><p>Dat God met zekerheid gekend kan worden uit wat Hij gemaakt heeft, door het natuurlijk licht van de rede, en dat Hij daarnaast vrij heeft geopenbaard wat de rede alleen nooit zou bereiken (Eerste Vaticaans Concilie, Dei Filius).</p></div>
+</div></div></div>
+<ol class="ways"><li><span class="rn">I</span><small>Prima via</small><b>De weg van de verandering</b><p><span>We zien</span>Dingen veranderen: wat slechts mogelijk zo is, wordt werkelijk zo.</p><p><span>De stap</span>Niets kan zichzelf in hetzelfde opzicht van mogelijkheid tot werkelijkheid brengen, dus elke verandering hangt, hier en nu, af van iets wat al werkelijk is. Die afhankelijkheid kan niet eindeloos doorgaan zonder een eerste.</p><p><span>Dus</span>Een eerste beweger, zelf onbewogen. <i>En dit noemt iedereen God.</i></p></li><li><span class="rn">II</span><small>Secunda via</small><b>De weg van de oorzaken</b><p><span>We zien</span>Oorzaken brengen gevolgen voort, in geordende ketens.</p><p><span>De stap</span>Niets kan oorzaak van zichzelf zijn, want dan zou het vóór zichzelf moeten bestaan. Neem de eerste oorzaak in zo'n keten weg, en de tussenliggende oorzaken en hun gevolgen verdwijnen ook.</p><p><span>Dus</span>Een eerste oorzaak van alles wat veroorzaakt is. <i>En dit noemt iedereen God.</i></p></li><li><span class="rn">III</span><small>Tertia via</small><b>De weg van het mogelijke en het noodzakelijke</b><p><span>We zien</span>Dingen ontstaan en vergaan; ze hoeven niet te bestaan.</p><p><span>De stap</span>Als alles zo was, zou niets verklaren waarom er nu iets is. Er moet iets zijn dat noodzakelijk bestaat en die noodzakelijkheid niet aan iets anders ontleent.</p><p><span>Dus</span>Een wezen dat uit zichzelf noodzakelijk is. <i>En dit noemt iedereen God.</i></p></li><li><span class="rn">IV</span><small>Quarta via</small><b>De weg van de graden</b><p><span>We zien</span>Dingen zijn meer of minder goed, waar en edel.</p><p><span>De stap</span>Meer en minder worden gezegd met het oog op een hoogste. Wat het hoogste is in zijn en goedheid, is de bron van zijn en goedheid in al het andere.</p><p><span>Dus</span>De bron van elke volmaaktheid. <i>En dit noemt iedereen God.</i></p></li><li><span class="rn">V</span><small>Quinta via</small><b>De weg van de ordening</b><p><span>We zien</span>Dingen zonder verstand werken regelmatig naar een doel.</p><p><span>De stap</span>Wat geen verstand heeft, kan zichzelf niet richten, zoals een pijl dat ook niet kan zonder boogschutter.</p><p><span>Dus</span>Een intelligentie die alle natuurlijke dingen naar hun doel richt. <i>En dit noemt iedereen God.</i></p></li></ol>
+<div class="three">
+<div><h3>Geen eerste moment in de tijd</h3><p>De eerste weg gaat over afhankelijkheid nu, zoals een stok alleen beweegt zolang een hand hem beweegt. Het is geen argument over hoe het heelal begon.</p></div>
+<div><h3>Niet "alles heeft een oorzaak"</h3><p>De tweede weg zegt dat niets zichzelf veroorzaakt, en dat een geordende keten van afhankelijke oorzaken een eerste nodig heeft. God is niet nog een schakel.</p></div>
+<div><h3>Niet "intelligent design"</h3><p>De vijfde weg vertrekt vanuit de gewone regelmaat van de natuur, niet vanuit gaten in wat de wetenschap kan verklaren.</p></div>
+</div>
+<p class="back"><a href="https://www.newadvent.org/summa/1002.htm">Lees de tekst van Thomas zelf (Engels): Summa Theologiae I, q. 2, a. 3 →</a></p>
+<section class="heart" id="heart">
+<p class="num">Voor het hart</p><h2>En dan wordt het hart veroverd</h2>
+<p class="lede">Argumenten kunnen het verstand tot aan de deur brengen. Niemand is ooit over de drempel geredeneerd. De Schrift en de heiligen spreken van iets anders: van aangetrokken, gezocht en gewonnen worden.</p>
+<div class="two"><figure class="fig"><img alt="De Onbevlekte Ontvangenis van Los Venerables, Bartolomé Esteban Murillo" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>De Onbevlekte Ontvangenis van Los Venerables</b><span>Bartolomé Esteban Murillo, ca. 1678</span><span>Museo del Prado, Madrid</span></figcaption></figure>
+<ul class="voices">
+<li><q>Onrustig is ons hart totdat het rust vindt in U.</q><small>H. Augustinus, Belijdenissen I, 1</small><p>De onrust is geen gebrek dat genezen moet worden. Het is het hart dat zich herinnert waarvoor het gemaakt is.</p></li>
+<li><q>Met banden van liefde.</q><small>Hosea 11:4</small><p>God beschrijft hoe Hij een ontrouw volk terugtrekt: niet met geweld, maar met goedheid.</p></li>
+<li><q>Leg mij als een zegel op uw hart.</q><small>Hooglied 8:6</small><p>Het liefdesgedicht van de Bijbel, eeuwenlang gelezen als de band tussen God en de ziel.</p></li>
+<li><q>Gij hebt mij verleid, en ik liet mij verleiden.</q><small>Naar Jeremia 20:7</small><p>De verbaasde bekentenis van de profeet dat God hem had gewonnen.</p></li>
+<li><q>Zie dit Hart.</q><small>Woorden overgeleverd door de H. Margaretha Maria Alacoque, 1675</small><p>De verering van het Heilig Hart is verering van Gods liefde, zichtbaar geworden in het doorboorde Hart van Jezus (Pius XII, Haurietis Aquas).</p></li>
+</ul></div>
+<p class="back"><a href="https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html">Lees Haurietis Aquas (Engels) →</a>   <a href="#start">Zet een eerste stap</a>   <a href="#library">Naar de bibliotheek</a></p>
+</section>
+</main><main class="wrap view" data-view="doctors" id="doctors">
+<p class="num">De leraren</p><h2 class="big">De Kerkleraren</h2>
+<p class="lede">Uit tweeduizend jaar heiligen heeft de Kerk er achtendertig de titel Kerkleraar gegeven, wat eenvoudig leraar betekent. Er wordt om drie dingen gevraagd: uitzonderlijke heiligheid, een leer van blijvende diepgang en een officiële verklaring door de Kerk. Vierendertig zijn mannen en vier zijn vrouwen; onder hen zijn bisschoppen en kluizenaars, een lekenvrouw, een componiste en een jonge kloosterzuster die stierf op haar vierentwintigste.</p>
+<div class="two"><figure class="fig"><img alt="De Disputa van het Heilig Sacrament, Rafaël" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>De Disputa van het Heilig Sacrament</b><span>Rafaël, 1509–10</span><span>Stanza della Segnatura, Vaticaanstad</span></figcaption></figure>
+<div><p class="num">Waar te beginnen</p><ul class="voices">
+<li><q>Belijdenissen</q><small>H. Augustinus</small><p>De eerste autobiografie, en nog altijd het mooiste verslag van een hart dat de weg naar huis vindt.</p></li>
+<li><q>Het verhaal van een ziel</q><small>H. Theresia van Lisieux</small><p>Kort, eenvoudig en ontwapenend. De gemakkelijkst leesbare Kerkleraar.</p></li>
+<li><q>Inleiding tot het devote leven</q><small>H. Franciscus van Sales</small><p>Praktische heiligheid voor drukke mensen.</p></li>
+<li><q>De innerlijke burcht</q><small>H. Teresa van Ávila</small><p>Voor als je gebed van binnenuit wilt begrijpen.</p></li>
+<li><q>Apologia Pro Vita Sua</q><small>H. John Henry Newman</small><p>Hoe een van de scherpste geesten van zijn eeuw zich de Kerk in dacht.</p></li>
+</ul></div></div>
+<h3 class="grp">De kerkvaders, Oost en West</h3><ul class="docs"><li><b>H. Irenaeus van Lyon</b><small>ca. 130–ca. 202 · Kerkleraar sinds 2022 · Leraar van de eenheid</small><p>Antwoordde de gnostici met het geloof dat van de apostelen was overgeleverd, en met de overtuiging dat de materie en het lichaam goed zijn.</p></li><li><b>H. Athanasius</b><small>ca. 296–373 · Kerkleraar sinds 1568</small><p>Stond bijna alleen, door vijf ballingschappen heen, voor de waarheid dat de Zoon volledig God is.</p></li><li><b>H. Efrem de Syriër</b><small>ca. 306–373 · Kerkleraar sinds 1920 · Harp van de Heilige Geest</small><p>Onderwees theologie in hymnen en poëzie, zodat de leer gezongen kon worden.</p></li><li><b>H. Hilarius van Poitiers</b><small>ca. 310–367 · Kerkleraar sinds 1851</small><p>Verdedigde de godheid van Christus in het Westen toen keizers op een compromis aandrongen.</p></li><li><b>H. Cyrillus van Jeruzalem</b><small>ca. 313–386 · Kerkleraar sinds 1883</small><p>Zijn lessen voor bekeerlingen leggen de geloofsbelijdenis en de sacramenten uit aan wie net aankomt.</p></li><li><b>H. Basilius de Grote</b><small>ca. 330–379 · Kerkleraar sinds 1568</small><p>Schreef over de Heilige Geest, gaf het kloosterleven in het Oosten vorm en bouwde een stad voor zieken en armen.</p></li><li><b>H. Gregorius van Nazianze</b><small>ca. 329–390 · Kerkleraar sinds 1568 · de Theoloog</small><p>Gaf de Kerk haar meest precieze en mooiste taal voor de Drie-eenheid.</p></li><li><b>H. Ambrosius</b><small>ca. 339–397 · Kerkleraar sinds 1298</small><p>Bisschop van Milaan, leraar van Augustinus, die een keizer voorhield dat ook hij binnen de Kerk stond en niet erboven.</p></li><li><b>H. Johannes Chrysostomus</b><small>ca. 347–407 · Kerkleraar sinds 1568 · Gulden Mond</small><p>Preekte de Schrift vers voor vers en liet de rijken nooit de armen aan hun deur vergeten.</p></li><li><b>H. Hiëronymus</b><small>ca. 347–420 · Kerkleraar sinds 1298</small><p>Vertaalde de Bijbel in het Latijn. Wie de Schrift niet kent, zei hij, kent Christus niet.</p></li><li><b>H. Augustinus</b><small>354–430 · Kerkleraar sinds 1298 · Leraar van de genade</small><p>Het onrustige hart, de voorrang van de genade, de twee steden: niemand heeft het westerse christendom meer gevormd.</p></li><li><b>H. Cyrillus van Alexandrië</b><small>ca. 376–444 · Kerkleraar sinds 1883</small><p>Verdedigde de eenheid van de persoon van Christus en Maria's titel Moeder van God.</p></li><li><b>H. Petrus Chrysologus</b><small>ca. 400–ca. 450 · Kerkleraar sinds 1729</small><p>Korte, heldere preken: de kunst om veel te zeggen in weinig woorden.</p></li><li><b>H. Leo de Grote</b><small>ca. 400–461 · Kerkleraar sinds 1754</small><p>Zijn leer over de twee naturen van Christus werd op het Concilie van Chalcedon toegejuicht.</p></li><li><b>H. Gregorius de Grote</b><small>ca. 540–604 · Kerkleraar sinds 1298</small><p>Monnik en paus; zijn Pastorale Regel leerde generaties hoe ze voor zielen moesten zorgen.</p></li><li><b>H. Isidorus van Sevilla</b><small>ca. 560–636 · Kerkleraar sinds 1722</small><p>Verzamelde de kennis van de oudheid in één werk, zodat die niet verloren zou gaan.</p></li><li><b>H. Beda de Eerbiedwaardige</b><small>ca. 673–735 · Kerkleraar sinds 1899</small><p>Monnik, geschiedschrijver en Schriftverklaarder in het vroege Engeland.</p></li><li><b>H. Johannes Damascenus</b><small>ca. 675–749 · Kerkleraar sinds 1890</small><p>Verdedigde heilige beelden: omdat God vlees aannam, kan Hij worden afgebeeld.</p></li></ul><h3 class="grp">De middeleeuwse meesters</h3><ul class="docs"><li><b>H. Gregorius van Narek</b><small>ca. 951–ca. 1003 · Kerkleraar sinds 2015</small><p>Armeense monnik en dichter wiens Boek der Klaagliederen één lang gebed uit de diepte is.</p></li><li><b>H. Petrus Damiani</b><small>1007–1072 · Kerkleraar sinds 1828</small><p>Kluizenaar en hervormer die een lauwe clerus terugriep naar heiligheid.</p></li><li><b>H. Anselmus</b><small>ca. 1033–1109 · Kerkleraar sinds 1720</small><p>Geloof dat inzicht zoekt: hij dacht na over Gods bestaan en over waarom God mens werd.</p></li><li><b>H. Bernardus van Clairvaux</b><small>1090–1153 · Kerkleraar sinds 1830 · Honingvloeiende Leraar</small><p>Maakte de liefde van Christus, en de liefde waarmee de ziel antwoordt, tot het hart van de theologie.</p></li><li><b>H. Hildegard van Bingen</b><small>1098–1179 · Kerkleraar sinds 2012</small><p>Abdis, componiste, natuurkenner en zieneres, die de hele schepping zag als levend van Gods groenkracht.</p></li><li><b>H. Antonius van Padua</b><small>1195–1231 · Kerkleraar sinds 1946 · Evangelische Leraar</small><p>Een franciscaanse prediker met een buitengewone kennis van de Schrift.</p></li><li><b>H. Albertus de Grote</b><small>ca. 1200–1280 · Kerkleraar sinds 1931 · Universele Leraar</small><p>Wetenschapper en theoloog, leraar van Thomas, patroon van de natuurwetenschappen.</p></li><li><b>H. Bonaventura</b><small>ca. 1221–1274 · Kerkleraar sinds 1588 · Serafijnse Leraar</small><p>Beschreef de reis van de geest naar God, met de hele schepping als ladder.</p></li><li><b>H. Thomas van Aquino</b><small>ca. 1225–1274 · Kerkleraar sinds 1567 · Engelachtige Leraar</small><p>Liet zien dat geloof en rede elkaar uiteindelijk niet kunnen tegenspreken, omdat beide uit de ene God komen.</p></li><li><b>H. Catharina van Siena</b><small>1347–1380 · Kerkleraar sinds 1970</small><p>Een lekenvrouw die haar Dialoog dicteerde en pausen de waarheid recht in het gezicht zei.</p></li></ul><h3 class="grp">Hervorming en vernieuwing</h3><ul class="docs"><li><b>H. Johannes van Ávila</b><small>ca. 1499–1569 · Kerkleraar sinds 2012</small><p>Prediker en geestelijk begeleider in de Gouden Eeuw van Spanje, en vriend van haar heiligen.</p></li><li><b>H. Teresa van Ávila</b><small>1515–1582 · Kerkleraar sinds 1970</small><p>Bracht het gebedsleven kamer voor kamer in kaart in De innerlijke burcht. De eerste vrouw die Kerkleraar werd.</p></li><li><b>H. Petrus Canisius</b><small>1521–1597 · Kerkleraar sinds 1925</small><p>Antwoordde de Reformatie met catechismussen, scholen en hoffelijkheid. Geboren in Nijmegen.</p></li><li><b>H. Johannes van het Kruis</b><small>1542–1591 · Kerkleraar sinds 1926 · Mystieke Leraar</small><p>Dichter van de donkere nacht, waarin God de liefde zuivert door afwezig te lijken.</p></li><li><b>H. Robertus Bellarminus</b><small>1542–1621 · Kerkleraar sinds 1931</small><p>Zette de katholieke leer helder uiteen, en was eerlijk tegenover zijn tegenstanders.</p></li><li><b>H. Laurentius van Brindisi</b><small>1559–1619 · Kerkleraar sinds 1959 · Apostolische Leraar</small><p>Kapucijner prediker en taalkundige die de Bijbel in de oorspronkelijke talen las.</p></li><li><b>H. Franciscus van Sales</b><small>1567–1622 · Kerkleraar sinds 1877</small><p>Leerde dat heiligheid voor iedereen is, in de keuken en de werkplaats net zo goed als in het klooster.</p></li><li><b>H. Alfonsus de Liguori</b><small>1696–1787 · Kerkleraar sinds 1871</small><p>Bracht barmhartigheid en gezond verstand in de moraaltheologie; patroon van biechtvaders.</p></li></ul><h3 class="grp">Moderne stemmen</h3><ul class="docs"><li><b>H. John Henry Newman</b><small>1801–1890 · Kerkleraar sinds 2025</small><p>Bekeerling uit de anglicaanse kerk die schreef over het geweten, over hoe de leer zich ontwikkelt en over waartoe een universiteit dient.</p></li><li><b>H. Theresia van Lisieux</b><small>1873–1897 · Kerkleraar sinds 1997</small><p>Haar kleine weg: kleine dingen doen met grote liefde, en vertrouwen als een kind.</p></li></ul>
+<p class="back"><a href="https://www.newadvent.org/fathers/">Lees de kerkvaders gratis bij New Advent (Engels) →</a>   <a href="#fiveways">De vijf wegen van Thomas</a>   <a href="#library">Naar de bibliotheek</a></p>
+</main><main class="wrap view" data-view="thebody" id="thebody">
+<p class="num">Theologie van het Lichaam</p><h2 class="big">Waartoe het lichaam dient</h2>
+<p class="lede">Tussen september 1979 en november 1984 gaf de H. Johannes Paulus II 129 korte catecheses tijdens zijn woensdagaudiënties. Samen vormen ze het meest uitgewerkte antwoord van de Kerk op een moderne vraag: wat betekent het dat we lichaam zijn, man en vrouw, en dat we verlangen lief te hebben en bemind te worden?</p>
+<div class="two"><figure class="fig"><img alt="De schepping van Adam, Michelangelo" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>De schepping van Adam</b><span>Michelangelo, ca. 1512</span><span>Sixtijnse Kapel, Vaticaanstad</span></figcaption></figure>
+<ul class="voices"><li><q>“…in staat om zichtbaar te maken wat onzichtbaar is: het geestelijke en het goddelijke.”</q><small>De H. Johannes Paulus II over het lichaam, 20 februari 1980</small><p>Dit is de kern. Het lichaam is geen omhulsel rond de echte persoon, en geen ding om te gebruiken. Het is de persoon die zichtbaar wordt, en een teken van de God die liefde is.</p></li>
+<li><q>Geen afgod en geen vijand</q><small>Twee dwalingen die het vermijdt</small><p>Het ene tijdperk veracht het lichaam; het andere aanbidt het. De Kerk zegt dat het goed is, gewond, en bestemd voor heerlijkheid.</p></li></ul></div>
+<ol class="ways"><li><span class="rn">I</span><b>Oorspronkelijke eenzaamheid</b><p>Vóór alles staat de mens voor God als iemand, niet als iets: anders dan elk dier, en gemaakt voor relatie.</p></li><li><span class="rn">II</span><b>Oorspronkelijke eenheid</b><p>Man en vrouw delen één menselijkheid en zijn gemaakt voor een gemeenschap van personen. 'Eén vlees' is een eenheid van lichamen die een eenheid van levens uitdrukt.</p></li><li><span class="rn">III</span><b>Oorspronkelijke naaktheid</b><p>Vóór de zonde zien ze elkaar zonder schaamte, omdat geen van beiden de ander bekijkt als een voorwerp om te gebruiken.</p></li><li><span class="rn">IV</span><b>De bruidsbetekenis van het lichaam</b><p>Het lichaam is meer dan biologie. Als man en vrouw draagt het een roeping tot liefde: het vermogen uit te drukken dat een persoon een geschenk kan worden.</p></li><li><span class="rn">V</span><b>De gave van zichzelf</b><p>We vinden onszelf niet door te grijpen of anderen te gebruiken. We vinden onszelf door onszelf te geven, vrij en oprecht.</p></li><li><span class="rn">VI</span><b>De wond, en de verlossing van het lichaam</b><p>De zonde beschadigt ons vermogen de ander als geschenk te zien, en trekt ons naar gebruiken en bezitten. Christus gooit het lichaam niet weg; Hij heelt het verlangen van binnenuit.</p></li><li><span class="rn">VII</span><b>De verrijzenis</b><p>Het lichaam is niet bestemd om weggegooid of ontvlucht te worden. Het is bestemd om op te staan en verheerlijkt te worden.</p></li><li><span class="rn">VIII</span><b>Celibaat omwille van het Rijk</b><p>Afzien van het huwelijk omwille van God ontkent de betekenis van het lichaam niet. Het wijst naar de vereniging met God waarvoor ieder mens uiteindelijk gemaakt is.</p></li><li><span class="rn">IX</span><b>Het huwelijk en de taal van het lichaam</b><p>In het huwelijk spreekt het lichaam. Zijn daden zeggen 'ik geef mij helemaal aan jou', en de vraag is of wat het lichaam zegt waar is.</p></li><li><span class="rn">X</span><b>Liefde en leven samen</b><p>Johannes Paulus II leest Humanae Vitae in dit licht: de verenigende en de levengevende betekenis van de huwelijksdaad horen samen en mogen niet bewust van elkaar worden gescheiden.</p></li></ol>
+<div class="three">
+<div><h3>Het moeilijkste deel</h3><p>Het laatste punt, over anticonceptie, is de leer waar mensen het vaakst mee worstelen of die ze afwijzen. Het verdient om in zijn eigen redenering gelezen te worden voordat erover wordt geoordeeld.</p></div>
+<div><h3>Voor iedereen</h3><p>Het is niet alleen voor gehuwden. Alleenstaanden, weduwen en weduwnaars, priesters en religieuzen leven allen dezelfde roeping om zichzelf te geven.</p></div>
+<div><h3>Ga verder</h3><p><a href="https://youtu.be/cqrD-d_jiw8">de spoedcursus van pater Mike Schmitz</a>, <a href="https://youtu.be/8BH5kaPFCTw">wat katholieken wel en niet geloven over het lichaam</a>, en <a href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU">de podcast</a>.</p></div>
+</div>
+<p class="back"><a href="#wellbeing">Gezondheid, welzijn en de Kerk →</a>   <a href="#body">De zaal in de bibliotheek</a></p>
+</main><main class="wrap view" data-view="wellbeing" id="wellbeing">
+<p class="num">Lichaam en ziel</p><h2 class="big">Gezondheid, welzijn en de Kerk</h2>
+<p class="lede">Het christendom is een geloof van het lichaam: God nam vlees aan, genas zieken en verrees lichamelijk. Daarom heeft de Kerk zich altijd om gezondheid bekommerd, en is het ziekenhuis als instelling voortgekomen uit christelijke zorg voor zieken. Hier lees je wat zij leert, en wat zorgvuldig onderzoek wel en niet laat zien.</p>
+<div class="two"><figure class="fig"><img alt="Madonna in het groen, Rafaël" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>Madonna in het groen</b><span>Rafaël, 1505–06</span><span>Kunsthistorisches Museum, Wenen</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Eén persoon, lichaam en ziel</h3><p>Je bent geen ziel gevangen in een lichaam. Je bent beide, samen, en het lichaam deelt in de waardigheid van Gods beeld.</p></div>
+<div><h3>Gezondheid is een gave om te verzorgen</h3><p>Leven en lichamelijke gezondheid zijn kostbare gaven. Er wordt ons gevraagd er redelijk voor te zorgen, met oog voor wat anderen nodig hebben.</p></div>
+<div><h3>Maar geen afgod</h3><p>De Katechismus waarschuwt tegen een cultus van het lichaam, waarin fitheid, uiterlijk of prestaties de maat van een leven worden.</p></div>
+</div></div>
+<div class="three">
+<div><h3>Geneeskunde is goed</h3><p>Een behandeling zoeken is geen tekort aan geloof. De Kerk zorgt voor zieken met gebed en met praktische zorg, allebei tegelijk.</p></div>
+<div><h3>Psychologische hulp ook</h3><p>Een psychische ziekte is een ziekte, en de behandeling ervan hoort bij de medische wetenschap. Therapie en gebed zijn geen concurrenten.</p></div>
+<div><h3>Matigheid</h3><p>De deugd die genot in verhouding houdt: eten, alcohol, tabak, medicijnen, schermen.</p></div>
+<div><h3>Rust</h3><p>De zondag is geboden rust: tijd voor eredienst, gezin, vriendschap en vreugde. Je bent geen machine.</p></div>
+<div><h3>Vasten</h3><p>Een oefening in vrijheid, nooit minachting voor het lichaam, en nooit zo te beoefenen dat het je gezondheid schaadt.</p></div>
+<div><h3>Als je ziek bent</h3><p>De Ziekenzalving is voor wie in gevaar is door ernstige ziekte of ouderdom, niet alleen voor stervenden. Lijden is op zich niet goed; samen met Christus gedragen hoeft het niet zinloos te zijn.</p></div>
+</div>
+<p class="num" style="margin-top:50px">Wat het onderzoek laat zien</p>
+<ol class="time">
+<li><time>2016</time><div><small>Cohortonderzoek · 74.534 vrouwen</small><b>Kerkbezoek en langer leven</b><p>In de Nurses' Health Study hadden vrouwen die vaker dan eens per week een eredienst bijwoonden over zestien jaar een 33% lager sterfterisico dan vrouwen die nooit gingen, na correctie voor leefstijl en gezondheid. <a href="https://doi.org/10.1001/jamainternmed.2016.1615">JAMA Internal Medicine, via PubMed</a></p></div></li>
+<li><time>2017</time><div><small>Cohortonderzoek · 36.613 vrouwen</small><b>Gemeenschap, meer dan persoonlijke praktijk</b><p>In de Black Women's Health Study hing kerkbezoek samen met een lagere sterfte, maar veel persoonlijk gebed op zichzelf niet. Ergens bij horen lijkt ertoe te doen. <a href="https://doi.org/10.1093/aje/kww179">American Journal of Epidemiology, via PubMed</a></p></div></li>
+<li><time>2022</time><div><small>Systematische review · 586 studies</small><b>Een erkende factor voor gezondheid</b><p>Een review in JAMA concludeerde dat een spirituele gemeenschap samenhangt met betere gezondheidsuitkomsten, en dat geestelijke zorg thuishoort in de zorg voor ernstig zieken. <a href="https://doi.org/10.1001/jama.2022.11086">JAMA, via PubMed</a></p></div></li>
+<li class="tT"><time>2006</time><div><small>Gerandomiseerde studie · 1.802 patiënten</small><b>Gebed is geen behandeling</b><p>Het grootste onderzoek naar voorbede, bij patiënten na een hartoperatie, vond dat gebed door onbekenden geen verschil maakte voor het herstel. <a href="https://doi.org/10.1016/j.ahj.2005.05.028">American Heart Journal, via PubMed</a></p></div></li>
+</ol>
+<div class="three">
+<div><h3>Lees dit zorgvuldig</h3><p>De eerste drie bevindingen zijn verbanden, vooral uit de Verenigde Staten. Ze kunnen niet bewijzen dat geloof gezondheid veroorzaakt; gezondere of beter verbonden mensen gaan misschien gewoon vaker.</p></div>
+<div><h3>Geloof is geen wellnessplan</h3><p>Niemand zou in God moeten geloven voor zijn bloeddruk. De Kerk stelt het geloof voor omdat zij het voor waar houdt, en heiligen zijn ziek, depressief en kortlevend geweest.</p></div>
+<div><h3>Als je het moeilijk hebt</h3><p>Ga naar je huisarts of een ggz-professional, en vertel het iemand die je vertrouwt. Praat als je wilt ook met een priester. Het een vervangt het ander niet.</p></div>
+</div>
+<p class="back"><a href="#thebody">Theologie van het Lichaam →</a>   <a href="#healing">De zaal over heling in de bibliotheek</a></p>
+</main>
+<main class="wrap view" data-view="about" id="about">
+<p class="num">De kleine lettertjes</p><h2 class="big">Over en privacy</h2>
+<p class="lede">Christ Embraced is een persoonlijk initiatief, gratis aangeboden. Het is geen officiële website van de Katholieke Kerk of van een bisdom, en geen geregistreerd goed doel.</p>
+<div class="three">
+<div><h3>Je privacy</h3><p>Deze site plaatst geen cookies, gebruikt geen statistieken, heeft geen formulieren en vraagt om geen account. Wat je in het zoekvak typt, verlaat je apparaat nooit.</p></div>
+<div><h3>Hosting</h3><p>De pagina's worden geleverd door GitHub Pages. Zoals elke webhost kan GitHub technische gegevens zoals je IP-adres vastleggen; zie de privacyverklaring van GitHub zelf.</p></div>
+<div><h3>Links naar andere sites</h3><p>Films, apps, podcasts en artikelen openen op websites van andere organisaties, met hun eigen voorwaarden en privacybeleid. Sommige zijn gratis, voor andere heb je een abonnement nodig.</p></div>
+<div><h3>Hoe de inhoud is gecontroleerd</h3><p>Uitspraken over de katholieke leer zijn in december 2026 met Magisterium AI gecontroleerd aan de hand van kerkelijke documenten. Gezondheidsonderzoek wordt aangehaald via PubMed, met een link naar elke studie.</p></div>
+<div><h3>Wat deze site niet is</h3><p>Het is geen medisch, psychologisch of juridisch advies, en het vervangt geen arts, therapeut, priester of parochie.</p></div>
+<div><h3>Afbeeldingen</h3><p>De schilderijen zijn werken in het publieke domein, in reproducties van Wikimedia Commons. De lettertypen zijn Cormorant Garamond, Cormorant SC en EB Garamond, onder de SIL Open Font License.</p></div>
+</div>
+<p class="back"><a href="https://linkbio.co/Godislove">Contact: de linkpagina van Christ Embraced →</a>   <a href="#contents">Terug naar de inhoud</a></p>
+</main>
+<style>
+.num,.k,.bar nav a,.roomnav a,.time small,.wv dt,.ch b,.back,.ask h3,.hero cite,.key i,.k i{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.num,.k,.wv dt,.time small{color:var(--rubric)}
+.time .tW small{background:var(--lapis);color:var(--ink)}.time .tT small{color:var(--ink)}
+.key i,.k i{background:var(--lapis);color:var(--ink);font-size:11px}
+.d,.steps span,.stages span,.three p,.time p,.ch p,.key,.next span{font-size:17px;line-height:1.5}
+figcaption{font-size:15px;border-left:1px solid var(--gold)}figcaption b{font:italic 500 20px/1.25 var(--display)}
+footer p{font-size:15.5px}
+.n,.steps b,.stages b,.three h3,.time b,summary{font-family:var(--display);font-weight:500}
+.n{font-size:25px}.steps b{font-size:clamp(24px,3.2vw,31px)}.stages b{font-size:22px}.three h3{font-size:25px}.time b{font-size:25px}summary{font-size:23px}
+.wv dd{font-size:17.5px}.wv h3{color:var(--ink);font-weight:500;font-size:31px}
+.note,.aside,.door h3,details p{font-family:var(--serif)}.note{font-size:19px}
+.lede{font-size:20px}
+.big::first-letter,.path h2::first-letter,.become h2::first-letter,.room h2::first-letter,.ask h2::first-letter,.coll h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.r,.steps,.doors,.stages,.time,.wvs,.roomnav,.hang,.ways,.three,.prayers,.heart,.two,.docs,.msec,.tocg{clear:both}
+.list .r:first-of-type{margin-top:8px}
+.room figure img,.ask figure img,.hang img,.hero figure img,.fig img{box-shadow:none;border:1px solid var(--gold);padding:6px;background:#fff;outline:1px solid var(--gold);outline-offset:3px}
+.room figure,.ask figure,.hang figure,.hero figure,.fig{padding:4px}
+.doors button{font:500 18px var(--serif)}
+.doors button[aria-selected=true]{background:var(--lapis);border-color:var(--gold);color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
+.steps i,.time time,.stages li::before{color:var(--gold);font-weight:500}
+.bar{border-bottom:1px solid var(--gold)}#q{font:400 17px var(--serif)}
+footer .bless{color:var(--ink)}
+.grp{font:500 30px/1.2 var(--display);margin:46px 0 10px;clear:both}
+.msec{scroll-margin-top:60px}.msec .note{margin-bottom:10px}
+.toc{padding:60px 0 10px;scroll-margin-top:50px}.toc h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 24px}
+.toc h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.tocg{clear:both;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 40px}
+.tocg h3{font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--rubric);padding-bottom:8px;border-bottom:1px solid var(--gold);margin:14px 0 0}
+.tocg a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;font:500 23px/1.2 var(--display);padding:11px 0;border-bottom:1px solid var(--rule)}
+.tocg a::after{content:'\2192';color:var(--gold)}.tocg a:hover{font-style:italic}
+.fig .aside,figure .aside{font-size:16px;margin-top:10px}
+.docs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 34px;border-top:1px solid var(--gold)}
+.docs li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.docs b{display:block;font:500 24px/1.2 var(--display)}
+.docs small{display:block;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric);margin:3px 0 5px}
+.docs p{margin:0;font-size:17px;line-height:1.45;color:var(--soft)}
+.time a,.three a{text-underline-offset:3px}
+.ways{list-style:none;margin:0 0 40px;padding:0;border-top:1px solid var(--gold)}
+.ways li{display:grid;grid-template-columns:clamp(64px,11vw,130px) 1fr;gap:4px 22px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.ways li>*{grid-column:2}.ways .rn{grid-column:1;grid-row:1/span 5;font:500 clamp(46px,7vw,84px)/.9 var(--display);color:var(--gold)}
+.ways small{font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.ways b{font:500 clamp(26px,3.4vw,34px)/1.15 var(--display)}
+.ways p{margin:4px 0 0;max-width:38em}.ways p span{font:600 12px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-right:8px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,80px);align-items:start;margin:30px 0 20px}
+.heart{margin-top:70px;padding-top:50px;border-top:1px solid var(--gold)}
+.heart h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+.heart h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.voices{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.voices li{padding:18px 0;border-bottom:1px solid var(--rule)}
+.voices q{display:block;font:italic 500 clamp(22px,2.8vw,28px)/1.3 var(--display);quotes:none}
+.voices small{display:block;margin-top:4px;font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.voices p{margin:6px 0 0;color:var(--soft);font-size:17px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.fig{max-width:440px}}
+</style>
+<style>
+footer{background:var(--tint);border-top:1px solid var(--gold);padding:60px 0 80px;text-align:center}
+footer .bless{font:400 clamp(34px,6vw,64px)/1.05 var(--display);margin:0 0 18px}
+footer p{margin:0 auto;max-width:36em;font-size:13px;color:var(--soft)}
+</style>
+<footer><div class="wrap">
+<div class="orn"><i></i></div>
+<p class="bless">Kom zoals je bent.<br/>Je wordt verwacht.</p>
+<p>Een bibliotheek samengesteld door Christ Embraced. Links leiden naar sites en apps van andere organisaties; sommige zijn gratis, voor andere is een abonnement of parochiecode nodig. De meeste bronnen zijn Engelstalig. De schilderijen zijn werken in het publieke domein; reproducties van Wikimedia Commons.</p>
+<p style="margin-top:10px">Uitspraken over de katholieke leer, de stappen van de initiatie en de data uit de kerkgeschiedenis zijn in december 2026 met Magisterium AI gecontroleerd aan de hand van kerkelijke documenten. Samenvattingen van wat andere tradities zelf geloven zijn algemene beschrijvingen; vraag het ook hun eigen leraren.</p>
+<p style="margin-top:10px">Gezondheidsonderzoek wordt aangehaald via PubMed, met links naar elke studie. Niets op deze site is medisch advies.</p>
+<p class="back" style="margin-bottom:0"><a href="#about">Over en privacy</a>   <a href="#contents">Inhoud</a></p>
+</div></footer>
+<script>
+(function(){
+  var q=document.getElementById('q'),none=document.getElementById('none');
+  var rooms=[].slice.call(document.querySelectorAll('.room'));
+  var extras=[].slice.call(document.querySelectorAll('.libhead,.ask,.prayers,.coll,.key'));
+  function run(){
+    var t=q.value.trim().toLowerCase(),any=false;
+    rooms.forEach(function(s){
+      var shown=0;
+      s.querySelectorAll('.r').forEach(function(el){var ok=!t||el.textContent.toLowerCase().indexOf(t)>-1;el.hidden=!ok;if(ok)shown++;});
+      s.hidden=!shown;if(shown)any=true;
+    });
+    extras.forEach(function(e){e.hidden=!!t});
+    none.hidden=any;
+  }
+  q.addEventListener('input',function(){if(cur!=='library'){history.replaceState(null,'','#library');route()}run()});run();
+  document.querySelectorAll('a.lang').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href').split('#')[0]+location.hash})});
+  var tabs=[].slice.call(document.querySelectorAll('.doors button'));
+  function pick(b){tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.d).hidden=!on})}
+  tabs.forEach(function(b){b.addEventListener('click',function(){pick(b)})});pick(tabs[0]);
+  var cur='home';
+  function route(){
+    var h=location.hash.slice(1),el=h&&document.getElementById(h),root=el&&el.closest('[data-view]');
+    cur=root?root.dataset.view:'home';
+    document.querySelectorAll('[data-view]').forEach(function(e){e.hidden=e.dataset.view!==cur});
+    if(el&&el!==root&&!el.hidden){el.scrollIntoView({behavior:'instant'})}else{scrollTo({top:0,behavior:'instant'})}
+    document.querySelectorAll('.bar nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+(cur==='home'?(h==='contents'?'contents':'start'):cur))});
+  }
+  addEventListener('hashchange',route);route();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
