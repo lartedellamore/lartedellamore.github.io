@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Christ Embraced Catholic library</title>
+<link rel="alternate" hreflang="en" href="https://lartedellamore.github.io/christ-embraced/">
+<link rel="alternate" hreflang="nl" href="https://lartedellamore.github.io/christ-embraced/nl/">
 <meta name="description" content="A free Catholic library for anyone exploring the faith: where to start, Aquinas's five ways, the Doctors of the Church, visiting a church, becoming Catholic, films, music, apps and more.">
 <meta property="og:title" content="Christ Embraced">
 <meta property="og:description" content="A Catholic library for the mind and for the heart.">
@@ -66,11 +68,11 @@ figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink
 #enter{margin-top:22px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation-delay:7.5s}
 #enter:hover{background:var(--lapis)}
 #skip{position:absolute;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
-.lbl5{position:absolute;left:50%;top:calc(50% - 6vmax + 34px);transform:translateX(-50%);list-style:none;margin:0;padding:0;text-align:left;white-space:nowrap;animation:out .8s ease 4.9s forwards}
-.lbl5 li{font:500 clamp(20px,5vw,26px)/1.2 var(--display);padding:6px 0;animation:rise .9s ease backwards}
+.lbl5{position:absolute;left:50%;top:calc(50% - 6vmax + 34px);transform:translateX(-50%);width:max-content;max-width:88vw;list-style:none;margin:0;padding:0;text-align:left;animation:out .8s ease 4.9s forwards}
+.lbl5 li{display:grid;grid-template-columns:2.2em 1fr;font:500 clamp(20px,5vw,26px)/1.2 var(--display);padding:6px 0;animation:rise .9s ease backwards}
 .lbl5 i{display:inline-block;width:2.2em;font:600 .8em var(--label);font-style:normal;color:var(--gold);letter-spacing:.1em}
 .lbl5 li:nth-child(1){animation-delay:.9s}.lbl5 li:nth-child(2){animation-delay:1.6s}.lbl5 li:nth-child(3){animation-delay:2.3s}.lbl5 li:nth-child(4){animation-delay:3s}.lbl5 li:nth-child(5){animation-delay:3.7s}
-.hint{position:absolute;left:24px;top:28px;margin:0;font:600 12px var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);animation:rise 1s ease .2s backwards}
+.hint{position:absolute;left:24px;right:120px;top:28px;margin:0;text-align:left;font:600 12px var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);animation:rise 1s ease .2s backwards}
 #intro.go .glow{transform:scale(9);animation:none}
 #intro.go .gate,#intro.go .ways5,#intro.go .rays,#intro.go #skip,#intro.go .hint,#intro.go .lbl5{opacity:0}
 body.locked{overflow:hidden}
@@ -143,6 +145,8 @@ body.locked{overflow:hidden}
 .bar .wrap{display:flex;gap:20px;align-items:center}
 .bar nav{display:flex;gap:22px;overflow-x:auto;min-width:0;flex:1;scrollbar-width:none;padding:14px 0}
 .bar nav a{white-space:nowrap;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.lang{flex:none;font:600 13px var(--label);letter-spacing:.16em;text-decoration:none;color:var(--ink);border:1px solid var(--gold);padding:5px 9px}.lang:hover{background:var(--lapis)}
+@media(max-width:620px){.bar .wrap{position:relative}.lang{position:absolute;right:16px;top:10px}#q{margin-right:56px}}
 .bar nav a.on{border-bottom:1px solid var(--gold);padding-bottom:4px}
 .bar nav a:hover{text-decoration:underline;text-underline-offset:5px}
 #q{flex:0 0 170px;min-width:0;font:400 15px var(--sans);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--gold);border-radius:0;padding:6px 0}
@@ -151,6 +155,7 @@ body.locked{overflow:hidden}
 </style>
 <div class="bar"><div class="wrap">
   <nav aria-label="Pages"><a href="#contents">Contents</a><a href="#start">Start</a><a href="#media">Films · Music · Apps</a><a href="#library">Library</a></nav>
+  <a class="lang" href="nl/" hreflang="nl" lang="nl" title="Nederlands">NL</a>
   <input id="q" type="search" placeholder="Search the library" aria-label="Search the library">
 </div></div>
 
@@ -754,6 +759,7 @@ footer p{margin:0 auto;max-width:36em;font-size:13px;color:var(--soft)}
     none.hidden=any;
   }
   q.addEventListener('input',function(){if(cur!=='library'){history.replaceState(null,'','#library');route()}run()});run();
+  document.querySelectorAll('a.lang').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href').split('#')[0]+location.hash})});
   var tabs=[].slice.call(document.querySelectorAll('.doors button'));
   function pick(b){tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.d).hidden=!on})}
   tabs.forEach(function(b){b.addEventListener('click',function(){pick(b)})});pick(tabs[0]);
