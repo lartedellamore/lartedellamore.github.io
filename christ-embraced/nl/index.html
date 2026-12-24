@@ -12,7 +12,7 @@
 <meta content="Een katholieke bibliotheek voor het verstand en voor het hart." property="og:description"/>
 <meta content="https://lartedellamore.github.io/christ-embraced/art/wilton.jpg" property="og:image"/>
 <meta content="website" property="og:type"/>
-<meta content="Een katholieke bibliotheek in de stijl van een modern verlucht handschrift, voor iedereen die het geloof verkent, in het Nederlands. Met de vijf wegen van Thomas van Aquino en het hart dat tot God wordt getrokken. Kies je beginpunt voor een pad van drie stappen, zie hoe iemand katholiek wordt, blader door elf zalen met links die elk een beroemd religieus schilderij dragen, lees een tijdlijn van de kerkgeschiedenis naast de wereldgodsdiensten en vergelijk wereldbeelden. Opent als een boek. Wit perkament, vergulde initialen op lichtblauw, stralende renaissanceschilderijen." name="claude:search"/>
+<meta content="Een katholieke bibliotheek in de stijl van een modern verlucht handschrift, voor iedereen die het geloof verkent, in het Nederlands. Opent met een gebed tot de Heilige Drie-eenheid, en bevat de vijf wegen van Thomas van Aquino, de Harten van de Heilige Familie en de Katechismus over deugd, ondeugd en de zalige aanschouwing. Kies je beginpunt voor een pad van drie stappen, zie hoe iemand katholiek wordt, blader door elf zalen met links die elk een beroemd religieus schilderij dragen, lees een tijdlijn van de kerkgeschiedenis en vergelijk wereldbeelden. Wit perkament, vergulde initialen op lichtblauw, stralende renaissanceschilderijen." name="claude:search"/>
 <style>
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
@@ -43,58 +43,52 @@ figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink
 </head>
 <body>
 <style>
-#intro{position:fixed;inset:0;z-index:50;overflow:hidden;background:#fff;text-align:center;transition:opacity 1s ease .75s}
+#intro{position:fixed;inset:0;z-index:50;background:#fff;overflow:hidden auto;transition:opacity 1s ease .75s}
 #intro.go{opacity:0;pointer-events:none}
-.ways5{position:absolute;inset:0;width:100%;height:100%;transition:opacity .6s}
-.ways5 path{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:1;animation:draw 1.5s cubic-bezier(.5,0,.2,1) backwards,dim 1.2s ease 5.4s forwards}
-.ways5 .w1{animation-delay:.6s,5.4s}.ways5 .w2{animation-delay:1.3s,5.4s}.ways5 .w3{animation-delay:2s,5.4s}.ways5 .w4{animation-delay:2.7s,5.4s}.ways5 .w5{animation-delay:3.4s,5.4s}
+.gate{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:70px 22px 40px;text-align:center;transition:opacity .5s}
+.burst{position:relative;width:84px;height:84px;margin-bottom:14px}
+.burst svg{position:absolute;left:50%;top:50%;width:2400px;height:2400px;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
+.burst path{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-dasharray:1;animation:draw 1.6s cubic-bezier(.5,0,.2,1) backwards,dim 1.4s ease 2.8s forwards}
+.burst path:nth-child(2){animation-delay:.35s,2.8s}.burst path:nth-child(3){animation-delay:.7s,2.8s}
+.burst .glow{position:absolute;left:50%;top:50%;width:62vmin;height:62vmin;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(244,226,160,.8) 13%,rgba(223,233,246,.5) 38%,rgba(255,255,255,0) 68%);animation:bloom 1.6s cubic-bezier(.2,.7,.2,1) 1.9s backwards,beat 1.5s ease-in-out 3.6s infinite;transition:transform 1.5s cubic-bezier(.6,0,.3,1)}
+.burst .cap{position:relative;display:grid;place-items:center;width:84px;height:84px;font:600 66px/1 var(--display);color:var(--gold);border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis);animation:rise 1s ease 2.3s backwards}
 @keyframes draw{from{stroke-dashoffset:1}}
-@keyframes dim{to{opacity:.3}}
-@keyframes out{to{opacity:0}}
+@keyframes dim{to{opacity:.28}}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
-.glow,.rays{position:absolute;left:50%;top:calc(50% - 6vmax);width:74vmin;height:74vmin;margin:-37vmin 0 0 -37vmin;border-radius:50%;pointer-events:none}
-.glow{background:radial-gradient(circle,rgba(255,255,255,1) 0,rgba(244,226,160,.85) 12%,rgba(223,233,246,.55) 38%,rgba(255,255,255,0) 68%);animation:bloom 1.6s cubic-bezier(.2,.7,.2,1) 4.7s backwards,beat 1.5s ease-in-out 6.3s infinite;transition:transform 1.5s cubic-bezier(.6,0,.3,1),opacity .8s ease .9s}
-.rays{background:repeating-conic-gradient(rgba(168,132,44,.22) 0 1.2deg,transparent 1.2deg 9deg);-webkit-mask:radial-gradient(circle,transparent 0 17%,#000 22%,transparent 66%);mask:radial-gradient(circle,transparent 0 17%,#000 22%,transparent 66%);animation:bloom 2s ease 5s backwards,turn 90s linear infinite;transition:opacity .5s}
-@keyframes bloom{from{transform:scale(0);opacity:0}}
-@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.07)}24%{transform:scale(1)}36%{transform:scale(1.045)}50%{transform:scale(1)}}
-@keyframes turn{to{transform:rotate(360deg)}}
-.gate{position:absolute;left:50%;top:calc(50% - 6vmax - 48px);width:min(90vw,560px);transform:translateX(-50%);transition:opacity .5s}
-.gate>*{animation:rise 1.1s ease backwards}
-.cap{display:inline-grid;place-items:center;width:96px;height:96px;font:600 78px/1 var(--display);color:var(--gold);border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis);animation-delay:5.3s!important}
-.gate h2{font-size:clamp(42px,10.5vw,70px);line-height:1;margin:18px 0 12px;animation-delay:5.9s}
-.gate .then{margin:0;font:italic 400 clamp(18px,4.6vw,21px)/1.45 var(--serif);color:var(--ink);animation-delay:6.5s}
-.gate .then small{display:block;margin-top:4px;font:600 12px var(--label);letter-spacing:.16em;font-style:normal;text-transform:uppercase;color:var(--rubric)}
-.gate .sub{margin:16px 0 0;font:400 17px var(--serif);color:var(--soft);animation-delay:7s}
-#enter{margin-top:22px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation-delay:7.5s}
+@keyframes bloom{from{transform:translate(-50%,-50%) scale(0);opacity:0}}
+@keyframes beat{0%,100%{transform:translate(-50%,-50%) scale(1)}12%{transform:translate(-50%,-50%) scale(1.07)}24%{transform:translate(-50%,-50%) scale(1)}36%{transform:translate(-50%,-50%) scale(1.045)}50%{transform:translate(-50%,-50%) scale(1)}}
+.gate .num{position:relative;animation:rise 1s ease 2.7s backwards}
+.prayer{position:relative;list-style:none;margin:16px 0 0;padding:0;max-width:30em}
+.prayer li{font:italic 400 clamp(18px,4.4vw,22px)/1.45 var(--serif);color:var(--ink);margin:0 0 9px;animation:rise 1.1s ease backwards}
+.prayer li:first-child{font:500 clamp(22px,5.6vw,30px)/1.2 var(--display);font-style:normal;margin-bottom:12px}
+.prayer li:last-child{font-style:normal;color:var(--rubric);font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+.prayer li:nth-child(1){animation-delay:3.2s}.prayer li:nth-child(2){animation-delay:4.4s}.prayer li:nth-child(3){animation-delay:5.6s}.prayer li:nth-child(4){animation-delay:6.8s}.prayer li:nth-child(5){animation-delay:8s}.prayer li:nth-child(6){animation-delay:9.2s}.prayer li:nth-child(7){animation-delay:10.2s}
+.gate h2{position:relative;font-size:clamp(34px,8.5vw,52px);line-height:1;margin:22px 0 0;animation:rise 1s ease 10.6s backwards}
+#enter{position:relative;margin-top:20px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation:rise 1s ease 11s backwards}
 #enter:hover{background:var(--lapis)}
-#skip{position:absolute;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
-.lbl5{position:absolute;left:50%;top:calc(50% - 6vmax + 34px);transform:translateX(-50%);width:max-content;max-width:88vw;list-style:none;margin:0;padding:0;text-align:left;animation:out .8s ease 4.9s forwards}
-.lbl5 li{display:grid;grid-template-columns:2.2em 1fr;font:500 clamp(20px,5vw,26px)/1.2 var(--display);padding:6px 0;animation:rise .9s ease backwards}
-.lbl5 i{display:inline-block;width:2.2em;font:600 .8em var(--label);font-style:normal;color:var(--gold);letter-spacing:.1em}
-.lbl5 li:nth-child(1){animation-delay:.9s}.lbl5 li:nth-child(2){animation-delay:1.6s}.lbl5 li:nth-child(3){animation-delay:2.3s}.lbl5 li:nth-child(4){animation-delay:3s}.lbl5 li:nth-child(5){animation-delay:3.7s}
-.hint{position:absolute;left:24px;right:120px;top:28px;margin:0;text-align:left;font:600 12px var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);animation:rise 1s ease .2s backwards}
-#intro.go .glow{transform:scale(9);animation:none}
-#intro.go .gate,#intro.go .ways5,#intro.go .rays,#intro.go #skip,#intro.go .hint,#intro.go .lbl5{opacity:0}
+#skip{position:fixed;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
+#intro.go .gate,#intro.go #skip{opacity:0}
 body.locked{overflow:hidden}
-@media (prefers-reduced-motion:reduce){.lbl5{display:none}.ways5 path{opacity:.3}}
 </style>
 <div aria-label="Welkom" id="intro" role="dialog">
-<svg aria-hidden="true" class="ways5" preserveaspectratio="xMidYMid slice" viewbox="0 0 1000 1000">
-<path class="w1" d="M-60 380C160 380 360 425 500 440" pathlength="1"></path>
-<path class="w2" d="M80 -60C200 150 380 330 500 440" pathlength="1"></path>
-<path class="w3" d="M500 -60L500 440" pathlength="1"></path>
-<path class="w4" d="M920 -60C800 150 620 330 500 440" pathlength="1"></path>
-<path class="w5" d="M1060 380C840 380 640 425 500 440" pathlength="1"></path>
-</svg>
-<p class="hint">Vijf wegen · H. Thomas van Aquino</p>
-<ol class="lbl5"><li><i>I</i>Dingen veranderen</li><li><i>II</i>Dingen worden veroorzaakt</li><li><i>III</i>Dingen zijn er, maar hoeven er niet te zijn</li><li><i>IV</i>Dingen zijn goed, sommige beter</li><li><i>V</i>Dingen streven naar een doel</li></ol>
-<div class="rays"></div><div class="glow"></div>
 <button id="skip" type="button">Overslaan</button>
 <div class="gate">
-<span aria-hidden="true" class="cap">C</span>
+<div aria-hidden="true" class="burst">
+<svg viewbox="-1200 -1200 2400 2400"><path d="M-1200 -1150L0 0" pathlength="1"></path><path d="M0 -1200L0 0" pathlength="1"></path><path d="M1200 -1150L0 0" pathlength="1"></path></svg>
+<div class="glow"></div>
+<span class="cap">C</span>
+</div>
+<p class="num">Een gebed tot de Allerheiligste Drie-eenheid</p>
+<ol class="prayer">
+<li>Allerheiligste Drie-eenheid, Vader, Zoon en Heilige Geest,</li>
+<li>laat uw licht schijnen over het verborgen leven van Nazaret.</li>
+<li>Ontsteek door het Heilig Hart van Jezus ons hart met uw liefde.</li>
+<li>Leer ons op de voorspraak van Maria, wier Onbevlekt Hart dit alles bewaarde, ja te zeggen op uw wil.</li>
+<li>Bewaar op de voorspraak van Jozef, wiens hart allerzuiverst was, ons hart trouw en zuiver.</li>
+<li>Open onze ogen voor het mysterie van uw liefde, en trek ons naar U toe, naar huis.</li>
+<li>Amen</li>
+</ol>
 <h2>Christ Embraced</h2>
-<p class="then">“…en dit noemt iedereen God.”<small>Summa Theologiae I, 2, 3</small></p>
-<p class="sub">Het verstand komt aan. Het hart wordt veroverd.</p>
 <button id="enter" type="button">Open het boek</button>
 </div>
 </div>
@@ -187,8 +181,8 @@ body.locked{overflow:hidden}
 <p class="num">Het hele boek</p><h2>Inhoud</h2>
 <div class="tocg">
 <div><h3>Beginnen</h3><a href="#start">Waar begin jij?</a><a href="#visiting">Een kerk bezoeken</a><a href="#become">Katholiek worden</a></div>
-<div><h3>Begrijpen</h3><a href="#fiveways">De vijf wegen, en het hart</a><a href="#doctors">De Kerkleraren</a><a href="#history">Geschiedenis</a><a href="#worldviews">Wereldbeelden vergeleken</a></div>
-<div><h3>Leven</h3><a href="#healed">Heling in Christus</a><a href="#thebody">Waartoe het lichaam dient</a><a href="#wellbeing">Gezondheid en welzijn</a><a href="#monastery">Verblijven in een klooster</a></div>
+<div><h3>Begrijpen</h3><a href="#fiveways">De vijf wegen, en het hart</a><a href="#doctors">De Kerkleraren</a><a href="#moral">De Katechismus over het goede leven</a><a href="#history">Geschiedenis</a><a href="#worldviews">Wereldbeelden vergeleken</a></div>
+<div><h3>Leven</h3><a href="#hearts">De Heilige Familie en de drie Harten</a><a href="#healed">Heling in Christus</a><a href="#thebody">Waartoe het lichaam dient</a><a href="#wellbeing">Gezondheid en welzijn</a><a href="#monastery">Verblijven in een klooster</a></div>
 <div><h3>Kijken en luisteren</h3><a href="#films">Films en series</a><a href="#music">Muziek</a><a href="#apps">Apps</a><a href="#podcasts">Podcasts</a><a href="#follow">Mensen om te volgen</a></div>
 <div><h3>De bibliotheek</h3><a href="#library">Alle elf zalen</a><a href="#pray">Gebed</a><a href="#scripture">De Schrift</a><a href="#collection">De schilderijen</a></div>
 </div>
@@ -559,20 +553,115 @@ details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
 <div><h3>Iemand om mee te praten</h3><p>De meeste gastenverblijven kunnen een gesprek met een monnik of zuster regelen als je erom vraagt.</p></div>
 </div>
 <p class="back"><a href="https://universalis.com">Bid het getijdengebed thuis met Universalis →</a>   <a href="#visiting">Een kerk bezoeken</a>   <a href="#pray">De gebedszaal</a></p>
+</main><main class="wrap view" data-view="hearts" id="hearts">
+<p class="num">Het hart van Nazaret</p><h2 class="big">De Heilige Familie en de drie Harten</h2>
+<p class="lede">In de Bijbel is het hart het middelpunt van de persoon: waar we denken, kiezen en liefhebben. Als katholieken dus spreken over het Hart van Jezus, het Hart van Maria en het hart van Jozef, bedoelen ze het innerlijk leven van het gezin waarin God geboren wilde worden.</p>
+<div class="two"><figure class="fig"><img alt="Madonna in het groen, Rafaël" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>Madonna in het groen</b><span>Rafaël, 1505–06</span><span>Kunsthistorisches Museum, Wenen</span></figcaption><p class="aside">Maria met het kind Jezus en de jonge Johannes de Doper in een open, zonnig landschap.</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Een verborgen leven</h3><p>Ongeveer dertig jaar leefde de mensgeworden God een gewoon gezinsleven in Nazaret: werk, gebed, gehoorzaamheid aan Maria en Jozef. De Kerk ziet in dat verborgen leven een school voor elk gezin.</p></div>
+<div><h3>Een huiskerk</h3><p>De Katechismus noemt het christelijk gezin een huiskerk, de eerste plaats waar geloof, gebed en liefde worden geleerd en gedeeld (KKK 1655–1658).</p></div>
+<div><h3>Het feest</h3><p>De Heilige Familie wordt gevierd op de zondag na Kerstmis, of op 30 december als Kerstmis op een zondag valt.</p></div>
+</div></div>
+<section class="heartsec"><p class="num">I · Aanbeden</p><h3 class="grp">Het Heilig Hart van Jezus</h3>
+<div class="two"><figure class="fig"><img alt="Het Laatste Avondmaal, Leonardo da Vinci" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>Het Laatste Avondmaal</b><span>Leonardo da Vinci, ca. 1495–98</span><span>Santa Maria delle Grazie, Milaan</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Wat het betekent</h3><p>Het Heilig Hart is Jezus zelf, die ons bemint met een menselijk hart en een goddelijke liefde. Zijn doorboorde Hart is het teken van die liefde (KKK 478). Omdat het het Hart van de Zoon van God is, wordt het aanbeden.</p></div>
+<div><h3>Paray-le-Monial</h3><p>Tussen 1673 en 1675 berichtte de H. Margaretha Maria Alacoque, een kloosterzuster in Frankrijk, over verschijningen waarin Christus haar zijn Hart toonde. Ze voegden geen nieuwe leer toe; ze nodigden uit tot een antwoord van liefde.</p></div>
+<div><h3>Hoe het wordt beleefd</h3><p>Vertrouwen, dankbaarheid, eerherstel, en het gebruik om op de eerste vrijdag van de maand de communie te ontvangen. Het is een manier van liefhebben, nooit een garantie die je mechanisch verdient.</p></div>
+<div><h3>Wanneer</h3><p>Het hoogfeest van het Heilig Hart valt op de vrijdag na de tweede zondag na Pinksteren.</p></div>
+</div></div>
+<p class="back"><a href="https://www.vatican.va/content/francesco/en/encyclicals/documents/20241024-enciclica-dilexit-nos.html">Lees Dilexit Nos, paus Franciscus, 2024 (Engels) →</a>   <a href="https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html">Haurietis Aquas, Pius XII, 1956</a></p>
+</section>
+<section class="heartsec"><p class="num">II · Vereerd</p><h3 class="grp">Het Onbevlekt Hart van Maria</h3>
+<div class="two"><figure class="fig"><img alt="De Onbevlekte Ontvangenis van Los Venerables, Bartolomé Esteban Murillo" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>De Onbevlekte Ontvangenis van Los Venerables</b><span>Bartolomé Esteban Murillo, ca. 1678</span><span>Museo del Prado, Madrid</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Geworteld in het Evangelie</h3><p>De H. Lucas laat driemaal zien hoe Maria dingen in haar hart bewaart: bij de geboorte van Jezus (Lucas 2:19), wanneer Simeon voorzegt dat een zwaard haar ziel zal doorboren (2:35), en na het terugvinden van Jezus in de tempel (2:51).</p></div>
+<div><h3>Wat het betekent</h3><p>Haar hart is het teken van haar geloof, haar liefde voor God en haar Zoon, en haar aandeel als Moeder in zijn zending. Zij is de eerste leerling, nooit een tweede verlosser.</p></div>
+<div><h3>Fatima</h3><p>De devotie verspreidde zich wijd na de verschijningen in Fatima in 1917. In 1942 wijdde Pius XII de Kerk en de mensheid toe aan haar Onbevlekt Hart.</p></div>
+<div><h3>Wanneer</h3><p>De gedachtenis van het Onbevlekt Hart van Maria valt op de dag na het Heilig Hart: de twee feesten staan naast elkaar.</p></div>
+</div></div>
+</section>
+<section class="heartsec"><p class="num">III · Vereerd</p><h3 class="grp">Het allerzuiverste hart van Jozef</h3>
+<div class="two"><figure class="fig"><img alt="De Annunciatie, Fra Angelico" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Fra Angelico, ca. 1426</span><span>Museo del Prado, Madrid</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>Een eerlijke kanttekening</h3><p>De verering van het hart van de H. Jozef is een private devotie, door velen bemind maar zonder eigen feest op de kalender van de Kerk. Jozef zelf wordt gevierd op 19 maart en, als de Arbeider, op 1 mei.</p></div>
+<div><h3>Het hart van een vader</h3><p>De H. Johannes Paulus II noemde hem de Behoeder van de Verlosser: zijn vaderschap was echt, geleefd in bescherming, werk en gehoorzaamheid aan God (Redemptoris Custos, 1989).</p></div>
+<div><h3>Kuis en vindingrijk</h3><p>Paus Franciscus beschrijft Jozefs kuisheid als liefde die niet bezit, en zijn creatieve moed als de praktische vindingrijkheid waarmee hij Jezus en Maria beschermde (Patris Corde, 2020).</p></div>
+<div><h3>Patroon van de Kerk</h3><p>De zalige Pius IX riep hem op 8 december 1870 uit tot patroon van de universele Kerk.</p></div>
+</div></div>
+<p class="back"><a href="https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html">Lees Patris Corde (Engels) →</a>   <a href="https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_15081989_redemptoris-custos.html">Redemptoris Custos</a></p>
+</section>
+<div class="three">
+<div><h3>Aanbidding en verering</h3><p>Alleen God wordt aanbeden. Het Heilig Hart wordt aanbeden omdat het het Hart van de goddelijke Zoon is; Maria en Jozef worden vereerd als heiligen. Over twee of drie Harten samen spreken is een liefdevol devotioneel gebruik, nooit de bewering dat zij op hetzelfde niveau staan.</p></div>
+<div><h3>Waarom het mensen aantrekt</h3><p>Een hart begrijpt iedereen. Lang voordat iemand een argument kan volgen, herkent hij liefde, trouw en een thuis.</p></div>
+<div><h3>Een eerste stap</h3><p>Bid het openingsgebed van deze site langzaam, een week lang één keer per dag, en merk welke regel je bijblijft.</p></div>
+</div>
+<p class="back"><a href="#moral">De Katechismus over het goede leven →</a>   <a href="#pray">De gebedszaal</a></p>
+</main><main class="wrap view" data-view="moral" id="moral">
+<p class="num">Het leven in Christus</p><h2 class="big">De Katechismus over het goede leven</h2>
+<p class="lede">Het derde deel van de Katechismus beantwoordt de oudste vraag die er is: hoe moet ik leven, en waarvoor leef ik? Het antwoord is niet in de eerste plaats een lijst regels. Het begint met een belofte van geluk en eindigt in het aanschouwen van God.</p>
+<div class="two"><figure class="fig"><img alt="Het Lam Gods, Hubert en Jan van Eyck" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>Het Lam Gods</b><span>Hubert en Jan van Eyck, 1432</span><span>Sint-Baafskathedraal, Gent</span></figcaption><p class="aside">Heiligen van allerlei slag stromen toe naar het Lam: een beeld van waar het morele leven naartoe gaat.</p></figure>
+<div><p class="num">Het doel</p><h3 class="grp" style="margin-top:6px">Gemaakt voor de zaligheid</h3>
+<p class="lede" style="font-size:19px">De Zaligsprekingen vormen het hart van Jezus' prediking en beschrijven het geluk dat God in elk mensenhart heeft geschreven (KKK 1716–1729).</p>
+<ol class="beat"><li>Zalig de armen van geest, want hun behoort het Rijk der hemelen.</li><li>Zalig de zachtmoedigen, want zij zullen het land bezitten.</li><li>Zalig de treurenden, want zij zullen getroost worden.</li><li>Zalig die hongeren en dorsten naar de gerechtigheid, want zij zullen verzadigd worden.</li><li>Zalig de barmhartigen, want zij zullen barmhartigheid ondervinden.</li><li>Zalig de zuiveren van hart, want zij zullen God zien.</li><li>Zalig die vrede brengen, want zij zullen kinderen van God genoemd worden.</li><li>Zalig die vervolgd worden om de gerechtigheid, want hun behoort het Rijk der hemelen.</li></ol>
+<p class="ref">Matteüs 5:3–10</p></div></div>
+<section class="heartsec"><p class="num">Hoe we veranderen</p><h3 class="grp">Gewoonte: de verborgen motor</h3>
+<div class="three">
+<div><h3>Wat een deugd is</h3><p>"Een blijvende en vaste gesteldheid om het goede te doen." Zij laat een mens niet alleen goede daden stellen, maar het beste van zichzelf geven (KKK 1803).</p></div>
+<div><h3>Hoe gewoonten ontstaan</h3><p>De H. Thomas van Aquino noemt een gewoonte (habitus) een soort tweede natuur, opgebouwd door herhaalde daden. Elke keuze maakt de volgende een beetje gemakkelijker, ten goede of ten kwade.</p></div>
+<div><h3>Inspanning en genade</h3><p>Menselijke deugden worden verworven door opvoeding, bewuste daden en volharding, en worden gezuiverd en verheven door Gods genade (KKK 1810–1811).</p></div>
+</div></section>
+<section class="heartsec"><p class="num">De scharnieren</p><h3 class="grp">De vier kardinale deugden</h3>
+<div class="three"><div><h3>Verstandigheid</h3><p>De juiste rede in het handelen: het ware goede in een situatie zien en de juiste middelen ertoe kiezen. De wagenmenner van de deugden.</p><p class="ref">KKK 1806</p></div><div><h3>Rechtvaardigheid</h3><p>De standvastige en vaste wil om God en de naaste te geven wat hun toekomt.</p><p class="ref">KKK 1807</p></div><div><h3>Sterkte</h3><p>Standvastigheid in moeilijkheden en volharding in het nastreven van het goede, ook bij angst.</p><p class="ref">KKK 1808</p></div><div><h3>Matigheid</h3><p>Matigt de aantrekkingskracht van genot en houdt het verlangen binnen wat eerbaar is.</p><p class="ref">KKK 1809</p></div></div></section>
+<section class="heartsec"><p class="num">Gaven van God</p><h3 class="grp">De drie goddelijke deugden</h3>
+<div class="three"><div><h3>Geloof</h3><p>Door het geloof geloven we in God en in alles wat Hij heeft geopenbaard.</p><p class="ref">KKK 1814</p></div><div><h3>Hoop</h3><p>Door de hoop verlangen we naar de hemel als ons geluk, in vertrouwen op de beloften van Christus en de hulp van de Geest.</p><p class="ref">KKK 1817</p></div><div><h3>Liefde</h3><p>Door de liefde beminnen we God boven alles en onze naaste als onszelf, uit liefde tot God. De grootste van de drie (1 Kor 13:13), en de vorm van alle deugden.</p><p class="ref">KKK 1822, 1827</p></div></div>
+<div class="two" style="margin-top:10px"><div><p class="num">De zeven gaven van de Heilige Geest · KKK 1831</p><ul class="chips2"><li>Wijsheid</li><li>Verstand</li><li>Raad</li><li>Sterkte</li><li>Kennis</li><li>Vroomheid</li><li>Ontzag voor de Heer</li></ul></div>
+<div><p class="num">De twaalf vruchten van de Geest · KKK 1832</p><ul class="chips2"><li>Liefde</li><li>Vreugde</li><li>Vrede</li><li>Geduld</li><li>Vriendelijkheid</li><li>Goedheid</li><li>Vrijgevigheid</li><li>Zachtmoedigheid</li><li>Trouw</li><li>Ingetogenheid</li><li>Zelfbeheersing</li><li>Kuisheid</li></ul></div></div></section>
+<section class="heartsec"><p class="num">De wond</p><h3 class="grp">Zonde en ondeugd</h3>
+<div class="three">
+<div><h3>Wat zonde is</h3><p>Een vergrijp tegen de rede, de waarheid en het rechte geweten: een tekort aan echte liefde voor God en de naaste (KKK 1849).</p></div>
+<div><h3>Doodzonde</h3><p>Vernietigt de liefde in het hart. Er zijn drie dingen tegelijk voor nodig: een ernstige zaak, volle kennis en weloverwogen instemming (KKK 1857–1859).</p></div>
+<div><h3>Dagelijkse zonde</h3><p>Verwondt de liefde zonder haar te vernietigen (KKK 1862–1863). Beide worden vergeven in de biecht; geen zonde is groter dan Gods barmhartigheid.</p></div>
+</div>
+<p class="num" style="margin-top:28px">De zeven hoofdzonden · KKK 1866</p>
+<p class="aside" style="margin-top:4px">Hoofdzonden genoemd omdat ze andere zonden voortbrengen. Herhaalde zonden verharden tot ondeugden (KKK 1865). Bij elk staat de deugd die er vanouds tegenover wordt gesteld.</p>
+<ol class="time"><li><time>I</time><div><b>Hoogmoed</b><p>Geheeld door nederigheid</p></div></li><li><time>II</time><div><b>Hebzucht</b><p>Geheeld door vrijgevigheid</p></div></li><li><time>III</time><div><b>Afgunst</b><p>Geheeld door welwillendheid</p></div></li><li><time>IV</time><div><b>Toorn</b><p>Geheeld door geduld</p></div></li><li><time>V</time><div><b>Onkuisheid</b><p>Geheeld door kuisheid</p></div></li><li><time>VI</time><div><b>Gulzigheid</b><p>Geheeld door matigheid</p></div></li><li><time>VII</time><div><b>Traagheid, of acedia</b><p>Geheeld door ijver</p></div></li></ol>
+</section>
+<section class="heartsec"><p class="num">De innerlijke stem</p><h3 class="grp">Het geweten</h3>
+<div class="three">
+<div><h3>Een oordeel van de rede</h3><p>Het geweten herkent of een concrete daad goed of kwaad is. Zijn waardigheid is dat ieder mens het moet volgen (KKK 1776–1782).</p></div>
+<div><h3>Het moet gevormd worden</h3><p>Door de Schrift, het gebed, de leer van de Kerk, de gaven van de Geest en wijze raad. Een taak voor het hele leven (KKK 1783–1785).</p></div>
+<div><h3>Geen vrijbrief</h3><p>Het geweten is geen vrijbrief om te doen wat ik wil, maar de plicht om te zoeken wat werkelijk goed is en dat te doen.</p></div>
+</div></section>
+<section class="heartsec"><p class="num">De weg</p><h3 class="grp">De geboden</h3>
+<p class="lede" style="font-size:19px">Jezus vat de hele wet samen in twee geboden: bemin God met heel je hart, je ziel en je verstand, en bemin je naaste als jezelf. De Tien Geboden werken die liefde uit (KKK 2055).</p>
+<ol class="time"><li><time>I</time><div><b>Ik ben de Heer, uw God: gij zult geen andere goden hebben naast Mij.</b></div></li><li><time>II</time><div><b>Gij zult de naam van de Heer, uw God, niet ijdel gebruiken.</b></div></li><li><time>III</time><div><b>Gedenk de dag des Heren en houd hem heilig.</b></div></li><li><time>IV</time><div><b>Eer uw vader en uw moeder.</b></div></li><li><time>V</time><div><b>Gij zult niet doden.</b></div></li><li><time>VI</time><div><b>Gij zult geen echtbreuk plegen.</b></div></li><li><time>VII</time><div><b>Gij zult niet stelen.</b></div></li><li><time>VIII</time><div><b>Gij zult tegen uw naaste niet vals getuigen.</b></div></li><li><time>IX</time><div><b>Gij zult de vrouw van uw naaste niet begeren.</b></div></li><li><time>X</time><div><b>Gij zult niet begeren wat uw naaste toebehoort.</b></div></li></ol>
+<p class="ref">De traditionele katholieke telling (KKK 2051)</p></section>
+<section class="heartsec"><p class="num">Liefde in de praktijk</p><h3 class="grp">De werken van barmhartigheid · KKK 2447</h3>
+<div class="two"><div><p class="num">Lichamelijk</p><ul class="chips2"><li>De hongerigen spijzen</li><li>De dorstigen laven</li><li>De naakten kleden</li><li>De vreemdelingen herbergen</li><li>De zieken bezoeken</li><li>De gevangenen bezoeken</li><li>De doden begraven</li></ul></div><div><p class="num">Geestelijk</p><ul class="chips2"><li>In moeilijkheden goede raad geven</li><li>De onwetenden onderrichten</li><li>Zondaars vermanen</li><li>De bedroefden troosten</li><li>Beledigingen vergeven</li><li>Onrecht geduldig verdragen</li><li>Bidden voor levenden en doden</li></ul></div></div></section>
+<section class="heartsec"><p class="num">Het einde van de weg</p><h3 class="grp">De zalige aanschouwing</h3>
+<div class="three">
+<div><h3>Van aangezicht tot aangezicht</h3><p>"Nu zien wij nog in een spiegel, in raadselen, maar dan van aangezicht tot aangezicht" (1 Kor 13:12). "Wij zullen Hem zien zoals Hij is" (1 Joh 3:2).</p></div>
+<div><h3>Een geschenk, geen loon dat we zelf opbouwen</h3><p>God kan niet gezien worden zoals Hij is, tenzij Hij zelf zijn mysterie voor ons opent en ons daartoe in staat stelt. De Kerk noemt dit de zalige aanschouwing (KKK 1028).</p></div>
+<div><h3>Wat de hemel is</h3><p>Gemeenschap van leven en liefde met de Heilige Drie-eenheid, met Maria, de engelen en alle zaligen: het uiteindelijke doel en de vervulling van de diepste verlangens van de mens (KKK 1024).</p></div>
+</div>
+<p class="aside">Alles op deze pagina, elke gewoonte, deugd en elk gebod, is de weg naar dat ene aanschouwen.</p>
+</section>
+<p class="back"><a href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM">Lees de Katechismus, deel drie (Engels) →</a>   <a href="#hearts">De drie Harten</a>   <a href="#contents">Inhoud</a></p>
 </main><main class="wrap view" data-view="fiveways" id="fiveways">
 <p class="num">Voor het verstand</p><h2 class="big">De vijf wegen van de H. Thomas van Aquino</h2>
-<p class="lede">Rond 1265 legde een dominicaan op één bladzijde van zijn Summa Theologiae vijf wegen vast waarlangs het verstand kan reizen van de wereld die we zien naar de God die we niet zien. Elke weg begint bij iets wat iedereen kan waarnemen.</p>
+<p class="lede">De H. Thomas van Aquino, dominicaan en theoloog, begon rond 1265 aan zijn Summa Theologiae. In één kort artikel daarvan zet hij vijf wegen uiteen om vanuit wat voor onze zintuigen duidelijk is te redeneren naar het bestaan van God. De slotwoorden van elke weg hieronder zijn van hemzelf.</p>
 <div class="two"><figure class="fig"><img alt="De triomf van de H. Thomas van Aquino, Benozzo Gozzoli" height="1056" loading="lazy" src="../art/aquinas.jpg" width="960"/><figcaption><b>De triomf van de H. Thomas van Aquino</b><span>Benozzo Gozzoli, ca. 1470–75</span><span>Musée du Louvre, Parijs</span></figcaption></figure>
 <div><div class="three" style="grid-template-columns:1fr;margin:0">
-<div><h3>Wat ze beweren</h3><p>Dat God bestaat: een eerste beweger, eerste oorzaak, noodzakelijk wezen, bron van alle volmaaktheid en leidende intelligentie. Ze tonen nog niet aan dat God Drie-eenheid is of dat Jezus zijn Zoon is. Dat kennen we uit de openbaring.</p></div>
+<div><h3>Wat ze beweren</h3><p>Dat God bestaat. Elke weg bereikt Hem onder een andere beschrijving: eerste beweger, eerste werkoorzaak, noodzakelijk wezen, oorzaak van elke volmaaktheid, en het verstand dat de natuur richt. Ze tonen nog niet aan dat God Drie-eenheid is of dat Jezus zijn Zoon is. Dat kennen we uit de openbaring.</p></div>
 <div><h3>Waar ze op rusten</h3><p>Thomas geeft ze in grote lijnen. Hun kracht hangt af van zijn opvatting over verandering, oorzaak en doel, en filosofen debatteren er nog steeds over. Toets ze; ze zijn geschreven om getoetst te worden.</p></div>
-<div><h3>Wat de Kerk leert</h3><p>Dat God met zekerheid gekend kan worden uit wat Hij gemaakt heeft, door het natuurlijk licht van de rede, en dat Hij daarnaast vrij heeft geopenbaard wat de rede alleen nooit zou bereiken (Eerste Vaticaans Concilie, Dei Filius).</p></div>
+<div><h3>Wat de Kerk leert</h3><p>Dat God met zekerheid gekend kan worden uit wat Hij gemaakt heeft, door het natuurlijk licht van de rede, en dat de openbaring deze waarheden gemakkelijker en zonder dwaling kenbaar maakt en mysteries onthult die de rede alleen nooit zou bereiken (Eerste Vaticaans Concilie, Dei Filius).</p></div>
 </div></div></div>
-<ol class="ways"><li><span class="rn">I</span><small>Prima via</small><b>De weg van de verandering</b><p><span>We zien</span>Dingen veranderen: wat slechts mogelijk zo is, wordt werkelijk zo.</p><p><span>De stap</span>Niets kan zichzelf in hetzelfde opzicht van mogelijkheid tot werkelijkheid brengen, dus elke verandering hangt, hier en nu, af van iets wat al werkelijk is. Die afhankelijkheid kan niet eindeloos doorgaan zonder een eerste.</p><p><span>Dus</span>Een eerste beweger, zelf onbewogen. <i>En dit noemt iedereen God.</i></p></li><li><span class="rn">II</span><small>Secunda via</small><b>De weg van de oorzaken</b><p><span>We zien</span>Oorzaken brengen gevolgen voort, in geordende ketens.</p><p><span>De stap</span>Niets kan oorzaak van zichzelf zijn, want dan zou het vóór zichzelf moeten bestaan. Neem de eerste oorzaak in zo'n keten weg, en de tussenliggende oorzaken en hun gevolgen verdwijnen ook.</p><p><span>Dus</span>Een eerste oorzaak van alles wat veroorzaakt is. <i>En dit noemt iedereen God.</i></p></li><li><span class="rn">III</span><small>Tertia via</small><b>De weg van het mogelijke en het noodzakelijke</b><p><span>We zien</span>Dingen ontstaan en vergaan; ze hoeven niet te bestaan.</p><p><span>De stap</span>Als alles zo was, zou niets verklaren waarom er nu iets is. Er moet iets zijn dat noodzakelijk bestaat en die noodzakelijkheid niet aan iets anders ontleent.</p><p><span>Dus</span>Een wezen dat uit zichzelf noodzakelijk is. <i>En dit noemt iedereen God.</i></p></li><li><span class="rn">IV</span><small>Quarta via</small><b>De weg van de graden</b><p><span>We zien</span>Dingen zijn meer of minder goed, waar en edel.</p><p><span>De stap</span>Meer en minder worden gezegd met het oog op een hoogste. Wat het hoogste is in zijn en goedheid, is de bron van zijn en goedheid in al het andere.</p><p><span>Dus</span>De bron van elke volmaaktheid. <i>En dit noemt iedereen God.</i></p></li><li><span class="rn">V</span><small>Quinta via</small><b>De weg van de ordening</b><p><span>We zien</span>Dingen zonder verstand werken regelmatig naar een doel.</p><p><span>De stap</span>Wat geen verstand heeft, kan zichzelf niet richten, zoals een pijl dat ook niet kan zonder boogschutter.</p><p><span>Dus</span>Een intelligentie die alle natuurlijke dingen naar hun doel richt. <i>En dit noemt iedereen God.</i></p></li></ol>
+<ol class="ways"><li><span class="rn">I</span><small>Prima via</small><b>De weg van de beweging</b><p><span>We zien</span>Dingen zijn in beweging, dat wil zeggen ze veranderen: wat mogelijk is, wordt tot werkelijkheid gebracht.</p><p><span>De stap</span>Niets kan in hetzelfde opzicht tegelijk mogelijk en werkelijk zijn, dus wat bewogen wordt, wordt bewogen door iets anders dat al werkelijk is. Een reeks bewegers die alleen bewegen voor zover ze zelf bewogen worden, kan niet doorgaan zonder een eerste.</p><p><span>Dus</span>Een eerste beweger, door geen ander in beweging gebracht; <i>“en hieronder verstaat iedereen God.”</i></p></li><li><span class="rn">II</span><small>Secunda via</small><b>De weg van de werkoorzaken</b><p><span>We zien</span>We vinden een orde van werkoorzaken: een eerste, tussenoorzaken, en hun gevolg.</p><p><span>De stap</span>Niets kan de werkoorzaak van zichzelf zijn, want dan zou het aan zichzelf vooraf moeten gaan. En als er geen eerste oorzaak was, waren er geen tussenoorzaken en geen uiteindelijk gevolg.</p><p><span>Dus</span>Een eerste werkoorzaak, <i>“waaraan iedereen de naam God geeft.”</i></p></li><li><span class="rn">III</span><small>Tertia via</small><b>De weg van het mogelijke en het noodzakelijke</b><p><span>We zien</span>Dingen ontstaan en vergaan; ze kunnen zijn en niet zijn.</p><p><span>De stap</span>Als alles zo was, redeneert Thomas, zou er ooit niets hebben bestaan, en dan had er nooit iets kunnen beginnen te bestaan. Maar er bestaan dingen. Dus moet er iets noodzakelijks zijn, en uiteindelijk een wezen waarvan de noodzakelijkheid niet door een ander is veroorzaakt.</p><p><span>Dus</span>Een wezen dat zijn noodzakelijkheid uit zichzelf heeft. <i>“Dit noemen alle mensen God.”</i></p></li><li><span class="rn">IV</span><small>Quarta via</small><b>De weg van de graden</b><p><span>We zien</span>Dingen zijn meer of minder goed, waar en edel.</p><p><span>De stap</span>Meer en minder worden gezegd in vergelijking met wat het hoogste is. Er is dus iets dat het hoogste is in waarheid, goedheid en zijn, en wat het hoogste is in een soort, is de oorzaak van alles in die soort.</p><p><span>Dus</span>Een oorzaak van het zijn, de goedheid en elke andere volmaaktheid van alle dingen; <i>“en dit noemen wij God.”</i></p></li><li><span class="rn">V</span><small>Quinta via</small><b>De weg van het bestuur van de dingen</b><p><span>We zien</span>Dingen zonder verstand werken naar een doel, altijd of bijna altijd op dezelfde manier.</p><p><span>De stap</span>Wat geen verstand heeft, kan niet naar een doel bewegen tenzij het wordt gericht door een verstandelijk wezen, zoals de pijl door de boogschutter.</p><p><span>Dus</span>Een verstandelijk wezen door wie alle natuurlijke dingen op hun doel worden gericht; <i>“en dit wezen noemen wij God.”</i></p></li></ol>
 <div class="three">
-<div><h3>Geen eerste moment in de tijd</h3><p>De eerste weg gaat over afhankelijkheid nu, zoals een stok alleen beweegt zolang een hand hem beweegt. Het is geen argument over hoe het heelal begon.</p></div>
-<div><h3>Niet "alles heeft een oorzaak"</h3><p>De tweede weg zegt dat niets zichzelf veroorzaakt, en dat een geordende keten van afhankelijke oorzaken een eerste nodig heeft. God is niet nog een schakel.</p></div>
-<div><h3>Niet "intelligent design"</h3><p>De vijfde weg vertrekt vanuit de gewone regelmaat van de natuur, niet vanuit gaten in wat de wetenschap kan verklaren.</p></div>
+<div><h3>Geen eerste moment in de tijd</h3><p>De eerste weg gaat over een orde van bewegers: de stok beweegt alleen omdat de hand hem beweegt. Het is geen argument dat het heelal een begin in de tijd had.</p></div>
+<div><h3>Niet "alles heeft een oorzaak"</h3><p>De tweede weg zegt dat niets zijn eigen werkoorzaak is, en dat een orde van zulke oorzaken niet zonder een eerste kan. God is niet nog een schakel in de keten.</p></div>
+<div><h3>Niet "intelligent design"</h3><p>De vijfde weg vertrekt vanuit het regelmatige, doelgerichte werken van natuurlijke dingen, niet vanuit gaten in wat de wetenschap kan verklaren.</p></div>
 </div>
 <p class="back"><a href="https://www.newadvent.org/summa/1002.htm">Lees de tekst van Thomas zelf (Engels): Summa Theologiae I, q. 2, a. 3 →</a></p>
 <section class="heart" id="heart">
@@ -682,6 +771,10 @@ footer p{font-size:15.5px}
 .bar{border-bottom:1px solid var(--gold)}#q{font:400 17px var(--serif)}
 footer .bless{color:var(--ink)}
 .grp{font:500 30px/1.2 var(--display);margin:46px 0 10px;clear:both}
+.heartsec{margin-top:56px;padding-top:30px;border-top:1px solid var(--gold);clear:both}.heartsec>.grp{margin-top:6px}
+.ref{margin:6px 0 0;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric)}
+.beat{margin:0;padding:0;list-style:none;border-top:1px solid var(--gold)}.beat li{padding:10px 0;border-bottom:1px solid var(--rule);font:italic 400 18px/1.45 var(--serif)}
+.chips2{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.chips2 li{border:1px solid var(--gold);padding:6px 12px;font:500 18px var(--display);background:#fff}.chips2 li:nth-child(odd){background:var(--lapis)}
 .msec{scroll-margin-top:60px}.msec .note{margin-bottom:10px}
 .toc{padding:60px 0 10px;scroll-margin-top:50px}.toc h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 24px}
 .toc h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
