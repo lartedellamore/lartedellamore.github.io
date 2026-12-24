@@ -11,7 +11,7 @@
 <meta property="og:description" content="A Catholic library for the mind and for the heart.">
 <meta property="og:image" content="https://lartedellamore.github.io/christ-embraced/art/wilton.jpg">
 <meta property="og:type" content="website">
-<meta name="claude:search" content="A Catholic resource library styled as a modern illuminated manuscript, for anyone exploring the faith. Opens with a prayer to the Holy Trinity, and includes Thomas Aquinas's Five Ways, the Sacred, Immaculate and chaste Hearts of the Holy Family, and the Catechism on virtue, vice and the beatific vision. Choose your starting point for a three-step path, see how someone becomes Catholic, browse eleven rooms of links each hung with a famous sacred painting, read a timeline of Church history beside the world religions, and compare world views side by side. Opens like a book. White vellum, gilded initials on pale blue, luminous Renaissance paintings.">
+<meta name="claude:search" content="A Catholic resource library styled as a modern illuminated manuscript, for anyone exploring the faith. Includes a prayer to the Holy Trinity, Thomas Aquinas's Five Ways, the Sacred, Immaculate and chaste Hearts of the Holy Family, and the Catechism on virtue, vice and the beatific vision. Choose your starting point for a three-step path, see how someone becomes Catholic, browse eleven rooms of links each hung with a famous sacred painting, read a timeline of Church history beside the world religions, and compare world views side by side. Opens like a book. White vellum, gilded initials on pale blue, luminous Renaissance paintings.">
 <style>
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
@@ -63,8 +63,10 @@ figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink
 .prayer li:first-child{font:500 clamp(22px,5.6vw,30px)/1.2 var(--display);font-style:normal;margin-bottom:12px}
 .prayer li:last-child{font-style:normal;color:var(--rubric);font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
 .prayer li:nth-child(1){animation-delay:3.2s}.prayer li:nth-child(2){animation-delay:4.4s}.prayer li:nth-child(3){animation-delay:5.6s}.prayer li:nth-child(4){animation-delay:6.8s}.prayer li:nth-child(5){animation-delay:8s}.prayer li:nth-child(6){animation-delay:9.2s}.prayer li:nth-child(7){animation-delay:10.2s}
-.gate h2{position:relative;font-size:clamp(34px,8.5vw,52px);line-height:1;margin:22px 0 0;animation:rise 1s ease 10.6s backwards}
-#enter{position:relative;margin-top:20px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation:rise 1s ease 11s backwards}
+.aug{position:relative;margin:18px 0 0;max-width:22em;font:italic 400 clamp(21px,5.2vw,27px)/1.4 var(--serif);animation:rise 1.2s ease 3s backwards}
+.aug cite{display:block;margin-top:10px;font:600 13px var(--label);letter-spacing:.16em;font-style:normal;text-transform:uppercase;color:var(--rubric)}
+.gate h2{position:relative;font-size:clamp(38px,9.5vw,60px);line-height:1;margin:26px 0 0;animation:rise 1s ease 4.4s backwards}
+#enter{position:relative;margin-top:20px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation:rise 1s ease 5s backwards}
 #enter:hover{background:var(--lapis)}
 #skip{position:fixed;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
 #intro.go .gate,#intro.go #skip{opacity:0}
@@ -78,18 +80,9 @@ body.locked{overflow:hidden}
       <div class="glow"></div>
       <span class="cap">C</span>
     </div>
-    <p class="num">A prayer to the Most Holy Trinity</p>
-    <ol class="prayer">
-      <li>O Most Holy Trinity, Father, Son and Holy Spirit,</li>
-      <li>let your light shine on the hidden life of Nazareth.</li>
-      <li>Through the Sacred Heart of Jesus, set our hearts on fire with your love.</li>
-      <li>By the prayers of Mary, whose Immaculate Heart kept all these things, teach us to say yes to your will.</li>
-      <li>By the prayers of Joseph, whose heart was most chaste, keep our hearts faithful and pure.</li>
-      <li>Open our eyes to the mystery of your love, and draw us home to you.</li>
-      <li>Amen</li>
-    </ol>
+    <blockquote class="aug">&ldquo;Too late loved I Thee, O Thou Beauty of ancient days, yet ever new.&rdquo;<cite>St. Augustine, Confessions X, 27</cite></blockquote>
     <h2>Christ Embraced</h2>
-    <button id="enter" type="button">Open the book</button>
+    <button id="enter" type="button">Learn in wonder</button>
   </div>
 </div>
 <script>
@@ -569,6 +562,18 @@ details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
 </main><main class="wrap view" id="hearts" data-view="hearts">
 <p class="num">The heart of Nazareth</p><h2 class="big">The Holy Family and the three Hearts</h2>
 <p class="lede">In the Bible the heart is the centre of the person: where we think, choose and love. So when Catholics speak of the Heart of Jesus, the Heart of Mary and the heart of Joseph, they mean the inner life of the family God chose to be born into.</p>
+<div class="pray2"><p class="num">A prayer to the Most Holy Trinity</p><ol>
+<li class="lead">Most Holy Trinity, Father, Son and Holy Spirit,</li>
+<li>illuminate for us the mystery of your love made visible in the Holy Family of Nazareth.</li>
+<li>Show us the Sacred Heart of Jesus, burning with love for us;</li>
+<li>the Immaculate Heart of Mary, who kept all these things and pondered them;</li>
+<li>and the heart of Joseph most chaste, her just and faithful spouse.</li>
+<li class="inv">Sacred Heart of Jesus, we place our trust in you.</li>
+<li class="inv">Immaculate Heart of Mary, pray for us.</li>
+<li class="inv">Saint Joseph, most chaste, pray for us.</li>
+<li class="inv">Jesus, Mary and Joseph, we give you our heart and our soul.</li>
+<li class="amen">Amen</li></ol>
+<p class="ref">Written for this site; the closing lines are traditional invocations of the Church</p></div>
 <div class="two"><figure class="fig"><img src="art/meadow.jpg" width="960" height="1229" alt="Madonna of the Meadow, Raphael" loading=lazy><figcaption><b>Madonna of the Meadow</b><span>Raphael, 1505–06</span><span>Kunsthistorisches Museum, Vienna</span></figcaption><p class="aside">Mary with the child Jesus and the young John the Baptist in an open, sunlit landscape.</p></figure>
 <div class="three" style="grid-template-columns:1fr;margin:0">
 <div><h3>A hidden life</h3><p>For about thirty years God made man lived an ordinary family life in Nazareth: work, prayer, obedience to Mary and Joseph. The Church sees in that hidden life a school for every family.</p></div>
@@ -600,7 +605,7 @@ details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
 <section class="heartsec"><p class="num">III · Venerated</p><h3 class="grp">The most chaste heart of Joseph</h3>
 <div class="two"><figure class="fig"><img src="art/pradoann.jpg" width="960" height="764" alt="The Annunciation, Fra Angelico" loading=lazy><figcaption><b>The Annunciation</b><span>Fra Angelico, c. 1426</span><span>Museo del Prado, Madrid</span></figcaption></figure>
 <div class="three" style="grid-template-columns:1fr;margin:0">
-<div><h3>An honest note</h3><p>Devotion to the heart of St. Joseph is a private devotion, loved by many but without its own feast in the Church's calendar. Joseph himself is honoured on 19 March and, as the Worker, on 1 May.</p></div>
+<div><h3>An honest note</h3><p>Devotion to the heart of St. Joseph is a private devotion. It has no feast, and the Holy See has not approved it as a distinct devotion. What the Church does honour is Joseph himself, called most chaste in his litany, on 19 March and, as the Worker, on 1 May.</p></div>
 <div><h3>A father's heart</h3><p>St. John Paul II called him the Guardian of the Redeemer: his fatherhood was real, lived in protection, work and obedience to God (Redemptoris Custos, 1989).</p></div>
 <div><h3>Chaste and creative</h3><p>Pope Francis describes Joseph's chastity as love that does not possess, and his creative courage as the practical resourcefulness with which he protected Jesus and Mary (Patris Corde, 2020).</p></div>
 <div><h3>Patron of the Church</h3><p>Blessed Pius IX declared him Patron of the Universal Church on 8 December 1870.</p></div>
@@ -611,7 +616,7 @@ details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
 <div class="three">
 <div><h3>Adoration and veneration</h3><p>Only God is adored. The Sacred Heart is adored because it is the Heart of the divine Son; Mary and Joseph are venerated as saints. Speaking of two or three Hearts together is a loving devotional custom, never a claim that they stand on the same level.</p></div>
 <div><h3>Why it draws people</h3><p>A heart can be understood by anyone. Long before a person can follow an argument, they can recognise love, faithfulness and a home.</p></div>
-<div><h3>A first step</h3><p>Pray the opening prayer of this site slowly, once a day for a week, and notice which line stays with you.</p></div>
+<div><h3>A first step</h3><p>Pray the prayer at the top of this page slowly, once a day for a week, and notice which line stays with you.</p></div>
 </div>
 <p class="back"><a href="#moral">The Catechism on the good life &rarr;</a> &nbsp; <a href="#pray">The prayer room</a></p>
 </main><main class="wrap view" id="moral" data-view="moral">
@@ -797,6 +802,9 @@ footer p{font-size:15.5px}
 .bar{border-bottom:1px solid var(--gold)}#q{font:400 17px var(--serif)}
 footer .bless{color:var(--ink)}
 .grp{font:500 30px/1.2 var(--display);margin:46px 0 10px;clear:both}
+.pray2{clear:both;max-width:36em;margin:10px auto 44px;padding:30px 24px 26px;border:3px double var(--gold);background:var(--tint);text-align:center}
+.pray2 ol{list-style:none;margin:14px 0 0;padding:0}.pray2 li{font:italic 400 19px/1.5 var(--serif);margin-bottom:8px}.pray2 li.lead{font:500 26px/1.25 var(--display);font-style:normal;margin-bottom:12px}.pray2 li.inv{font-style:normal}.pray2 li.amen{font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:var(--rubric);margin:10px 0 0}
+.pray2 .ref{margin-top:14px}
 .heartsec{margin-top:56px;padding-top:30px;border-top:1px solid var(--gold);clear:both}.heartsec>.grp{margin-top:6px}
 .ref{margin:6px 0 0;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric)}
 .beat{margin:0;padding:0;list-style:none;border-top:1px solid var(--gold)}.beat li{padding:10px 0;border-bottom:1px solid var(--rule);font:italic 400 18px/1.45 var(--serif)}

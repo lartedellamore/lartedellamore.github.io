@@ -12,7 +12,7 @@
 <meta content="Een katholieke bibliotheek voor het verstand en voor het hart." property="og:description"/>
 <meta content="https://lartedellamore.github.io/christ-embraced/art/wilton.jpg" property="og:image"/>
 <meta content="website" property="og:type"/>
-<meta content="Een katholieke bibliotheek in de stijl van een modern verlucht handschrift, voor iedereen die het geloof verkent, in het Nederlands. Opent met een gebed tot de Heilige Drie-eenheid, en bevat de vijf wegen van Thomas van Aquino, de Harten van de Heilige Familie en de Katechismus over deugd, ondeugd en de zalige aanschouwing. Kies je beginpunt voor een pad van drie stappen, zie hoe iemand katholiek wordt, blader door elf zalen met links die elk een beroemd religieus schilderij dragen, lees een tijdlijn van de kerkgeschiedenis en vergelijk wereldbeelden. Wit perkament, vergulde initialen op lichtblauw, stralende renaissanceschilderijen." name="claude:search"/>
+<meta content="A Catholic resource library styled as a modern illuminated manuscript, for anyone exploring the faith. Includes a prayer to the Holy Trinity, Thomas Aquinas's Five Ways, the Sacred, Immaculate and chaste Hearts of the Holy Family, and the Catechism on virtue, vice and the beatific vision. Choose your starting point for a three-step path, see how someone becomes Catholic, browse eleven rooms of links each hung with a famous sacred painting, read a timeline of Church history beside the world religions, and compare world views side by side. Opens like a book. White vellum, gilded initials on pale blue, luminous Renaissance paintings." name="claude:search"/>
 <style>
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
@@ -63,8 +63,10 @@ figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink
 .prayer li:first-child{font:500 clamp(22px,5.6vw,30px)/1.2 var(--display);font-style:normal;margin-bottom:12px}
 .prayer li:last-child{font-style:normal;color:var(--rubric);font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
 .prayer li:nth-child(1){animation-delay:3.2s}.prayer li:nth-child(2){animation-delay:4.4s}.prayer li:nth-child(3){animation-delay:5.6s}.prayer li:nth-child(4){animation-delay:6.8s}.prayer li:nth-child(5){animation-delay:8s}.prayer li:nth-child(6){animation-delay:9.2s}.prayer li:nth-child(7){animation-delay:10.2s}
-.gate h2{position:relative;font-size:clamp(34px,8.5vw,52px);line-height:1;margin:22px 0 0;animation:rise 1s ease 10.6s backwards}
-#enter{position:relative;margin-top:20px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation:rise 1s ease 11s backwards}
+.aug{position:relative;margin:18px 0 0;max-width:22em;font:italic 400 clamp(21px,5.2vw,27px)/1.4 var(--serif);animation:rise 1.2s ease 3s backwards}
+.aug cite{display:block;margin-top:10px;font:600 13px var(--label);letter-spacing:.16em;font-style:normal;text-transform:uppercase;color:var(--rubric)}
+.gate h2{position:relative;font-size:clamp(38px,9.5vw,60px);line-height:1;margin:26px 0 0;animation:rise 1s ease 4.4s backwards}
+#enter{position:relative;margin-top:20px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation:rise 1s ease 5s backwards}
 #enter:hover{background:var(--lapis)}
 #skip{position:fixed;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
 #intro.go .gate,#intro.go #skip{opacity:0}
@@ -78,18 +80,9 @@ body.locked{overflow:hidden}
 <div class="glow"></div>
 <span class="cap">C</span>
 </div>
-<p class="num">Een gebed tot de Allerheiligste Drie-eenheid</p>
-<ol class="prayer">
-<li>Allerheiligste Drie-eenheid, Vader, Zoon en Heilige Geest,</li>
-<li>laat uw licht schijnen over het verborgen leven van Nazaret.</li>
-<li>Ontsteek door het Heilig Hart van Jezus ons hart met uw liefde.</li>
-<li>Leer ons op de voorspraak van Maria, wier Onbevlekt Hart dit alles bewaarde, ja te zeggen op uw wil.</li>
-<li>Bewaar op de voorspraak van Jozef, wiens hart allerzuiverst was, ons hart trouw en zuiver.</li>
-<li>Open onze ogen voor het mysterie van uw liefde, en trek ons naar U toe, naar huis.</li>
-<li>Amen</li>
-</ol>
+<blockquote class="aug">“Laat heb ik U liefgekregen, o Schoonheid, zo oud en toch zo nieuw.”<cite>H. Augustinus, Belijdenissen X, 27</cite></blockquote>
 <h2>Christ Embraced</h2>
-<button id="enter" type="button">Open het boek</button>
+<button id="enter" type="button">Leer in verwondering</button>
 </div>
 </div>
 <script>
@@ -556,6 +549,18 @@ details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
 </main><main class="wrap view" data-view="hearts" id="hearts">
 <p class="num">Het hart van Nazaret</p><h2 class="big">De Heilige Familie en de drie Harten</h2>
 <p class="lede">In de Bijbel is het hart het middelpunt van de persoon: waar we denken, kiezen en liefhebben. Als katholieken dus spreken over het Hart van Jezus, het Hart van Maria en het hart van Jozef, bedoelen ze het innerlijk leven van het gezin waarin God geboren wilde worden.</p>
+<div class="pray2"><p class="num">Een gebed tot de Allerheiligste Drie-eenheid</p><ol>
+<li class="lead">Allerheiligste Drie-eenheid, Vader, Zoon en Heilige Geest,</li>
+<li>verlicht voor ons het mysterie van uw liefde, zichtbaar geworden in de Heilige Familie van Nazaret.</li>
+<li>Toon ons het Heilig Hart van Jezus, brandend van liefde voor ons;</li>
+<li>het Onbevlekt Hart van Maria, die dit alles bewaarde en overwoog;</li>
+<li>en het hart van de allerzuiverste Jozef, haar rechtvaardige en trouwe bruidegom.</li>
+<li class="inv">Heilig Hart van Jezus, wij vertrouwen op U.</li>
+<li class="inv">Onbevlekt Hart van Maria, bid voor ons.</li>
+<li class="inv">Heilige Jozef, allerzuiverste, bid voor ons.</li>
+<li class="inv">Jezus, Maria en Jozef, wij geven u ons hart en onze ziel.</li>
+<li class="amen">Amen</li></ol>
+<p class="ref">Geschreven voor deze site; de slotregels zijn traditionele aanroepingen van de Kerk</p></div>
 <div class="two"><figure class="fig"><img alt="Madonna in het groen, Rafaël" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>Madonna in het groen</b><span>Rafaël, 1505–06</span><span>Kunsthistorisches Museum, Wenen</span></figcaption><p class="aside">Maria met het kind Jezus en de jonge Johannes de Doper in een open, zonnig landschap.</p></figure>
 <div class="three" style="grid-template-columns:1fr;margin:0">
 <div><h3>Een verborgen leven</h3><p>Ongeveer dertig jaar leefde de mensgeworden God een gewoon gezinsleven in Nazaret: werk, gebed, gehoorzaamheid aan Maria en Jozef. De Kerk ziet in dat verborgen leven een school voor elk gezin.</p></div>
@@ -584,7 +589,7 @@ details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
 <section class="heartsec"><p class="num">III · Vereerd</p><h3 class="grp">Het allerzuiverste hart van Jozef</h3>
 <div class="two"><figure class="fig"><img alt="De Annunciatie, Fra Angelico" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>De Annunciatie</b><span>Fra Angelico, ca. 1426</span><span>Museo del Prado, Madrid</span></figcaption></figure>
 <div class="three" style="grid-template-columns:1fr;margin:0">
-<div><h3>Een eerlijke kanttekening</h3><p>De verering van het hart van de H. Jozef is een private devotie, door velen bemind maar zonder eigen feest op de kalender van de Kerk. Jozef zelf wordt gevierd op 19 maart en, als de Arbeider, op 1 mei.</p></div>
+<div><h3>Een eerlijke kanttekening</h3><p>De verering van het hart van de H. Jozef is een private devotie. Zij heeft geen feest, en de Heilige Stoel heeft haar niet als afzonderlijke devotie goedgekeurd. Wat de Kerk wel viert is Jozef zelf, in zijn litanie de allerzuiverste genoemd, op 19 maart en, als de Arbeider, op 1 mei.</p></div>
 <div><h3>Het hart van een vader</h3><p>De H. Johannes Paulus II noemde hem de Behoeder van de Verlosser: zijn vaderschap was echt, geleefd in bescherming, werk en gehoorzaamheid aan God (Redemptoris Custos, 1989).</p></div>
 <div><h3>Kuis en vindingrijk</h3><p>Paus Franciscus beschrijft Jozefs kuisheid als liefde die niet bezit, en zijn creatieve moed als de praktische vindingrijkheid waarmee hij Jezus en Maria beschermde (Patris Corde, 2020).</p></div>
 <div><h3>Patroon van de Kerk</h3><p>De zalige Pius IX riep hem op 8 december 1870 uit tot patroon van de universele Kerk.</p></div>
@@ -594,7 +599,7 @@ details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
 <div class="three">
 <div><h3>Aanbidding en verering</h3><p>Alleen God wordt aanbeden. Het Heilig Hart wordt aanbeden omdat het het Hart van de goddelijke Zoon is; Maria en Jozef worden vereerd als heiligen. Over twee of drie Harten samen spreken is een liefdevol devotioneel gebruik, nooit de bewering dat zij op hetzelfde niveau staan.</p></div>
 <div><h3>Waarom het mensen aantrekt</h3><p>Een hart begrijpt iedereen. Lang voordat iemand een argument kan volgen, herkent hij liefde, trouw en een thuis.</p></div>
-<div><h3>Een eerste stap</h3><p>Bid het openingsgebed van deze site langzaam, een week lang één keer per dag, en merk welke regel je bijblijft.</p></div>
+<div><h3>Een eerste stap</h3><p>Bid het gebed boven aan deze pagina langzaam, een week lang één keer per dag, en merk welke regel je bijblijft.</p></div>
 </div>
 <p class="back"><a href="#moral">De Katechismus over het goede leven →</a>   <a href="#pray">De gebedszaal</a></p>
 </main><main class="wrap view" data-view="moral" id="moral">
@@ -771,6 +776,9 @@ footer p{font-size:15.5px}
 .bar{border-bottom:1px solid var(--gold)}#q{font:400 17px var(--serif)}
 footer .bless{color:var(--ink)}
 .grp{font:500 30px/1.2 var(--display);margin:46px 0 10px;clear:both}
+.pray2{clear:both;max-width:36em;margin:10px auto 44px;padding:30px 24px 26px;border:3px double var(--gold);background:var(--tint);text-align:center}
+.pray2 ol{list-style:none;margin:14px 0 0;padding:0}.pray2 li{font:italic 400 19px/1.5 var(--serif);margin-bottom:8px}.pray2 li.lead{font:500 26px/1.25 var(--display);font-style:normal;margin-bottom:12px}.pray2 li.inv{font-style:normal}.pray2 li.amen{font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:var(--rubric);margin:10px 0 0}
+.pray2 .ref{margin-top:14px}
 .heartsec{margin-top:56px;padding-top:30px;border-top:1px solid var(--gold);clear:both}.heartsec>.grp{margin-top:6px}
 .ref{margin:6px 0 0;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric)}
 .beat{margin:0;padding:0;list-style:none;border-top:1px solid var(--gold)}.beat li{padding:10px 0;border-bottom:1px solid var(--rule);font:italic 400 18px/1.45 var(--serif)}
