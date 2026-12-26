@@ -23,3 +23,16 @@ Eight sentences on the fields 0 to 7, then a picture of the answers. The wording
 - Portfolio photographs: put them in `assets/photos/` and replace each `<span>` inside a `.mount` with an `<img>`.
 - Coaching fees and a booking link, once chosen.
 - Privacy statement and business details before taking payments.
+
+## The makers wing (`makers/`)
+A marketplace wing for ethical craftsmen, added December 2026. Four hand-written pages with their own stylesheet, outside `tools/build.py`:
+
+- `makers/index.html`: the wing's home page, with the waiting list (one email, like the guide)
+- `makers/maker.html`: a sample maker page, the seven-part story
+- `makers/product.html`: a sample product page
+- `makers/studio.html` and `makers/studio.js`: a preview of the Maker Studio, with tabs and a price calculator
+- `makers/makers.css`: the same palette and fonts as the house
+
+The three sample pages carry `noindex` and a line saying they are samples. Nothing can be bought here: there is no checkout and nothing is stored or sent.
+
+Still to add before it sells: a marketplace backend that splits each payment, maker terms, the privacy statement, and a Dutch version.
