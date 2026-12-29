@@ -195,6 +195,96 @@ def intake(lang="en"):
     </section>"""
 
 
+# ───────────────────────── The programme (coaching page) ─────────────────────────
+# Virtue Made Habit: the public offer only. The booklet, the coach manual and the
+# agreement are not on the site. Price, weeks and terms: change them here, in both languages.
+PROGRAMME = {
+    "en": dict(
+        eyebrow="My programme &middot; 24 weeks &middot; one to one", title="Virtue Made Habit",
+        lede="For adults who want their daily life to match what they believe. We build a few small habits together, one at a time, and treat them as what they really are: the practice of virtue, which makes you freer to love God and the people around you.",
+        body=["The habits are ordinary ones: sleep, food, movement, rest, relationships, prayer, the rhythm of your work. You choose the goals and the steps. I bring structure, attention and honest accountability, together with the riches of the Catholic tradition."],
+        who="Who it is for",
+        who_body=["For you, if you would rather change one small thing well than everything at once, and if you like the idea that a good habit can also be a virtue.",
+                  "You decide how much faith comes into our sessions: the virtues as our guide, a short prayer as well, or prayer and faith practices. It is always an invitation, never a requirement, and you can change your mind at any time.",
+                  "It is not the right place for a diet or a training plan, or when you need medical or psychological care. If that is what you need, I will tell you so and point you to someone who can help."],
+        how="How the 24 weeks go",
+        weeks=[("Weeks 1 to 4", "Prudence", "See your life clearly, and start small."),
+               ("Weeks 5 to 8", "Temperance", "Add what is good, until the excess has less room."),
+               ("Weeks 9 to 12", "Fortitude", "Make a plan for the difficult days. At the halfway review we look back, and you choose how to go on."),
+               ("Weeks 13 to 20", "Justice", "Give rest, work and the people you love what is due to them."),
+               ("Weeks 21 to 24", "Faith, hope and charity", "Prepare to carry your habits on without me.")],
+        how_note="Ten sessions of 50 minutes, online or in Amsterdam: every two weeks at first, every three weeks in the second half. In between you may send me one short message a week, and I answer within two working days.",
+        cost="What it costs",
+        costs=[("Discovery Session", "<b>Free</b> &middot; 50 minutes, to find out whether this suits you."),
+               ("The programme", "<b>&euro;750</b> &middot; all ten sessions, in two parts of &euro;375. This is the pilot price for my first clients; afterwards the programme will cost &euro;975."),
+               ("If you stop halfway", "Then the second part is simply never due.")],
+        cost_note="This is the full amount you pay, including any VAT. Please assume that your health insurance does not reimburse it.",
+        book="How to book",
+        book_body=["Write to me and tell me in a sentence or two what brings you here. We plan your free Discovery Session, and afterwards you take your time to decide. A no is a perfectly good answer. If it is a yes, you receive everything in writing before we begin.",
+                   "The programme is new, and I am starting with a small first group. That is why I ask my first clients for a short written check-in at the start, halfway and at the end. I cannot promise results. I do promise you my full attention and my honesty."],
+        button="Book a Discovery Session", subject="Discovery%20Session%20Virtue%20Made%20Habit"),
+    "nl": dict(
+        eyebrow="Mijn programma &middot; 24 weken &middot; &eacute;&eacute;n op &eacute;&eacute;n", title="Virtue Made Habit",
+        lede="Van deugd een gewoonte maken: voor volwassenen die willen dat hun dagelijks leven past bij wat ze geloven. Samen bouwen we een paar kleine gewoonten op, &eacute;&eacute;n tegelijk. Zo oefen je in deugden, en die maken je vrijer om God en de mensen om je heen lief te hebben.",
+        body=["Het zijn gewone gewoonten: slaap, eten, beweging, rust, relaties, gebed, het ritme van je werk. Jij kiest de doelen en de stappen. Ik zorg voor structuur en aandacht, spreek je eerlijk aan op wat je je hebt voorgenomen en put graag uit de rijkdom van de katholieke traditie."],
+        who="Voor wie het is",
+        who_body=["Voor jou, als je liever &eacute;&eacute;n klein ding goed verandert dan alles tegelijk, en als het je aanspreekt dat een goede gewoonte ook een deugd kan zijn.",
+                  "Jij bepaalt hoeveel geloof er in onze sessies een plek krijgt: alleen de deugden als leidraad, ook een kort gebed, of gebed en geloofsoefeningen. Het is altijd een uitnodiging, nooit een verplichting, en je kunt je keuze op elk moment veranderen.",
+                  "Zoek je een dieet of een trainingsschema, of heb je medische of psychologische zorg nodig? Dan ben je hier niet op de juiste plek. Dat zeg ik je dan eerlijk, en ik wijs je de weg naar iemand die je wel kan helpen."],
+        how="Hoe de 24 weken verlopen",
+        weeks=[("Week 1 tot en met 4", "Prudentie", "Je leven helder zien, en klein beginnen."),
+               ("Week 5 tot en met 8", "Matigheid", "Het goede toevoegen, tot er minder ruimte is voor wat te veel is."),
+               ("Week 9 tot en met 12", "Moed", "Een plan maken voor de moeilijke dagen. Halverwege kijken we samen terug, en kies jij hoe je verdergaat."),
+               ("Week 13 tot en met 20", "Rechtvaardigheid", "Rust, werk en de mensen van wie je houdt geven wat hun toekomt."),
+               ("Week 21 tot en met 24", "Geloof, hoop en liefde", "Je voorbereiden om je gewoonten zonder mij voort te zetten.")],
+        how_note="Tien sessies van 50 minuten, online of in Amsterdam: eerst om de twee weken, in de tweede helft om de drie weken. Tussendoor mag je me &eacute;&eacute;n kort bericht per week sturen. Ik antwoord binnen twee werkdagen.",
+        cost="Wat het kost",
+        costs=[("Kennismakingssessie", "<b>Gratis</b> &middot; 50 minuten, om te ontdekken of dit bij je past."),
+               ("Het programma", "<b>&euro;750</b> &middot; alle tien de sessies, in twee delen van &euro;375. Dit is de pilotprijs voor mijn eerste cli&euml;nten; daarna kost het programma &euro;975."),
+               ("Als je halverwege stopt", "Dan hoef je het tweede deel niet te betalen.")],
+        cost_note="Dit is het volledige bedrag dat je betaalt, inclusief eventuele btw. Ga ervan uit dat je zorgverzekering het niet vergoedt.",
+        book="Hoe je boekt",
+        book_body=["Schrijf me en vertel in een paar zinnen wat je hier brengt. We plannen je gratis kennismakingssessie, en daarna neem je rustig de tijd om te beslissen. Nee is ook een goed antwoord. Wordt het een ja, dan krijg je alles op papier voordat we beginnen.",
+                   "Het programma is nieuw, en ik begin met een kleine eerste groep. Daarom vraag ik mijn eerste cli&euml;nten om aan het begin, halverwege en aan het eind kort op te schrijven hoe het gaat. Resultaten kan ik niet beloven. Mijn volle aandacht en eerlijkheid beloof ik je wel."],
+        button="Boek een kennismaking", subject="Kennismakingssessie%20Virtue%20Made%20Habit"),
+}
+
+
+def programme(lang="en"):
+    p = PROGRAMME[lang]
+    paras = lambda xs: "\n".join(f"        <p>{x}</p>" for x in xs)
+    weeks = "\n".join(f"        <dt>{w}</dt><dd><b>{v}</b><br>{d}</dd>" for w, v, d in p["weeks"])
+    costs = "\n".join(f"        <dt>{k}</dt><dd>{v}</dd>" for k, v in p["costs"])
+    return f"""    <section class="sec" id="programme" aria-labelledby="v-t">
+      <span class="rule" aria-hidden="true"></span>
+      <p class="eyebrow">{p["eyebrow"]}</p>
+      <h2 class="h2" id="v-t">{p["title"]}</h2>
+      <p class="lede">{p["lede"]}</p>
+      <div class="prose">
+{paras(p["body"])}
+      </div>
+      <h3 class="h3">{p["who"]}</h3>
+      <div class="prose">
+{paras(p["who_body"])}
+      </div>
+      <h3 class="h3">{p["how"]}</h3>
+      <dl class="terms">
+{weeks}
+      </dl>
+      <p class="small">{p["how_note"]}</p>
+      <h3 class="h3">{p["cost"]}</h3>
+      <dl class="terms">
+{costs}
+      </dl>
+      <p class="small">{p["cost_note"]}</p>
+      <h3 class="h3">{p["book"]}</h3>
+      <div class="prose">
+{paras(p["book_body"])}
+      </div>
+      <div class="row"><a class="btn" href="mailto:{EMAIL}?subject={p["subject"]}">{p["button"]}</a></div>
+    </section>"""
+
+
 # ───────────────────────── The free guide (home page) ─────────────────────────
 # The PDF is not on the site. A visitor asks for it by email and Wietske replies with it.
 GUIDE = {
@@ -281,7 +371,7 @@ HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <h2 class="h2" id="i-t">Seven rooms, one door.</h2>
       <ol class="index">
         <li><span class="n">i</span><a class="t" href="{APP}" rel="noopener">Illuminated Life</a><span class="state open">Open</span><span class="d">A rule of life across eight fields, numbered 0 to 7, with the soul at the centre. No streaks, no points; the saints managed without a leaderboard.</span></li>
-        <li><span class="n">ii</span><a class="t" href="coaching.html">Health and lifestyle coaching</a><span class="state open">Open</span><span class="d">One to one, online or in Amsterdam. From &euro;95 a session.</span></li>
+        <li><span class="n">ii</span><a class="t" href="coaching.html">Health and lifestyle coaching</a><span class="state open">Open</span><span class="d">One to one, online or in Amsterdam. My 24-week programme <a href="coaching.html#programme">Virtue Made Habit</a>, or single sessions at &euro;95.</span></li>
         <li><span class="n">iii</span><a class="t" href="photography.html">Photography</a><span class="state open">Open</span><span class="d">Weddings, engagements, families and portraits. From &euro;195.</span></li>
         <li><span class="n">iv</span><a class="t" href="letter.html">The Letter</a><span class="state open">Free</span><span class="d">Once a week: one thing for the body, one for the mind, one story for the soul.</span></li>
         <li><span class="n">v</span><a class="t" href="atelier.html#digital">Digital products</a><span class="state">In the making</span><span class="d">Catholic Healing Arts.</span></li>
@@ -300,12 +390,14 @@ COACHING = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="lede">Most people do not need more information about sleep, food or exercise. They need someone patient, honest and on their side while they change one thing. That is the whole job, and it is a beautiful one.</p>
     </section>
 
+{programme()}
+
     <section class="sec" aria-labelledby="w-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="w-t">How I work</h2>
       <ol class="steps">
         <li><b>Begin with yourself</b><span>You fill in the <a href="#intake">short intake</a> below: eight sentences, five minutes. You see at once where you stand, and I know what you need before we first speak.</span></li>
-        <li><b>A first conversation</b><span>Twenty minutes, free. You tell me where you are and what you hope for. I tell you honestly whether I can help, and if I cannot, who can.</span></li>
+        <li><b>A first conversation</b><span>Free, and without obligation. You tell me where you are and what you hope for. I tell you honestly whether I can help, and if I cannot, who can.</span></li>
         <li><b>The whole picture</b><span>Together we look at your life as it really is: sleep, food, movement, work, the people you love, rest, and prayer if that is part of your life. Without judgement, and with a good deal of gratitude for what is already there.</span></li>
         <li><b>One field at a time</b><span>We choose the one change that carries the others with it, and make it small enough to survive your hardest week. Small is not modest. Small is what lasts.</span></li>
         <li><b>Habits that hold</b><span>We meet regularly, adjust what did not work, celebrate what did, and keep building until the habit no longer needs me. That is the day I am happiest.</span></li>
@@ -318,11 +410,11 @@ COACHING = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="f-t">Fees</h2>
       <dl class="terms">
-        <dt>First conversation</dt><dd>20 minutes, free. You and I find out whether this suits.</dd>
+        <dt>First conversation</dt><dd>Free. 20 minutes for single sessions, 50 minutes for the programme. You and I find out whether this suits.</dd>
         <dt>Single session</dt><dd><b>&euro;95</b> &middot; 60 minutes, online or in Amsterdam.</dd>
-        <dt>A season together</dt><dd><b>&euro;540</b> &middot; three months, six sessions, with short messages in between. This is where real change usually happens.</dd>
+        <dt>Virtue Made Habit</dt><dd><b>&euro;750</b> &middot; 24 weeks, ten sessions of 50 minutes. Everything about it is <a href="#programme">above</a>.</dd>
       </dl>
-      <p class="small">Fees include VAT.</p>
+      <p class="small">Fees are the full amount you pay, including any VAT.</p>
       <p class="small">If the fee is the only thing standing between you and help, write to me anyway. I will find a way with you.</p>
     </section>
 
@@ -334,7 +426,7 @@ COACHING = f"""    <section class="sec" aria-labelledby="h-t">
         <dt>Languages</dt><dd>English and Dutch.</dd>
         <dt>Coach</dt><dd>Wietske, certified holistic health coach (Institute for Integrative Nutrition), studying for a bachelor&rsquo;s degree in Psychology.</dd>
       </dl>
-      <p class="small">Coaching supports healthy living. It does not diagnose or treat illness and is no substitute for your doctor or therapist.</p>
+      <p class="small">Coaching supports healthy living. It does not diagnose or treat illness and is no substitute for your doctor, dietitian or therapist. It is not spiritual direction or confession either.</p>
     </section>
 
 {contact("Tell me where you are.")}"""
@@ -610,7 +702,7 @@ NL_HOME = f"""    <section class="crest" aria-labelledby="h-t">
       <h2 class="h2" id="i-t">Zeven kamers, &eacute;&eacute;n deur.</h2>
       <ol class="index">
         <li><span class="n">i</span><a class="t" href="{APP}" rel="noopener">Illuminated Life</a><span class="state open">Open</span><span class="d">Een leefregel over acht velden, genummerd van 0 tot 7, met de ziel in het midden. Geen streaks, geen punten; de heiligen redden het ook zonder ranglijst. (De app is in het Engels.)</span></li>
-        <li><span class="n">ii</span><a class="t" href="coaching.html">Gezondheids- en leefstijlcoaching</a><span class="state open">Open</span><span class="d">E&eacute;n op &eacute;&eacute;n, online of in Amsterdam. Vanaf &euro;95 per sessie.</span></li>
+        <li><span class="n">ii</span><a class="t" href="coaching.html">Gezondheids- en leefstijlcoaching</a><span class="state open">Open</span><span class="d">E&eacute;n op &eacute;&eacute;n, online of in Amsterdam. Mijn programma van 24 weken, <a href="coaching.html#programme">Virtue Made Habit</a>, of losse sessies voor &euro;95.</span></li>
         <li><span class="n">iii</span><a class="t" href="photography.html">Fotografie</a><span class="state open">Open</span><span class="d">Bruiloften, verlovingen, gezinnen en portretten. Vanaf &euro;195.</span></li>
         <li><span class="n">iv</span><a class="t" href="letter.html">De Brief</a><span class="state open">Gratis</span><span class="d">Eens per week: iets voor het lichaam, iets voor de geest, een verhaal voor de ziel.</span></li>
         <li><span class="n">v</span><a class="t" href="atelier.html#digital">Digitale producten</a><span class="state">In de maak</span><span class="d">Catholic Healing Arts.</span></li>
@@ -629,12 +721,14 @@ NL_COACHING = f"""    <section class="sec" aria-labelledby="h-t">
       <p class="lede">De meeste mensen hebben niet meer informatie nodig over slaap, eten of bewegen. Ze hebben iemand nodig die geduldig en eerlijk is en aan hun kant staat, terwijl zij &eacute;&eacute;n ding veranderen. Dat is het hele werk, en het is mooi werk.</p>
     </section>
 
+{programme("nl")}
+
     <section class="sec" aria-labelledby="w-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="w-t">Hoe ik werk</h2>
       <ol class="steps">
         <li><b>Begin bij jezelf</b><span>Je vult hieronder de <a href="#intake">korte intake</a> in: acht zinnen, vijf minuten. Je ziet meteen waar je staat, en ik weet wat je nodig hebt voordat we elkaar spreken.</span></li>
-        <li><b>Een eerste gesprek</b><span>Twintig minuten, gratis. Jij vertelt waar je staat en waar je op hoopt. Ik zeg eerlijk of ik je kan helpen, en zo niet, wie wel.</span></li>
+        <li><b>Een eerste gesprek</b><span>Gratis en vrijblijvend. Jij vertelt waar je staat en waar je op hoopt. Ik zeg eerlijk of ik je kan helpen, en zo niet, wie wel.</span></li>
         <li><b>Het hele plaatje</b><span>Samen kijken we naar je leven zoals het werkelijk is: slaap, eten, beweging, werk, de mensen van wie je houdt, rust, en gebed als dat bij je leven hoort. Zonder oordeel, en met veel dankbaarheid voor wat er al is.</span></li>
         <li><b>E&eacute;n veld tegelijk</b><span>We kiezen de ene verandering die de andere meetrekt, en maken haar klein genoeg om ook je zwaarste week te doorstaan. Klein is niet bescheiden. Klein is wat blijft.</span></li>
         <li><b>Gewoonten die blijven</b><span>We spreken elkaar regelmatig, stellen bij wat niet werkte, vieren wat wel werkte, en bouwen door tot de gewoonte mij niet meer nodig heeft. Dat is de dag waarop ik het gelukkigst ben.</span></li>
@@ -647,11 +741,11 @@ NL_COACHING = f"""    <section class="sec" aria-labelledby="h-t">
       <span class="rule" aria-hidden="true"></span>
       <h2 class="h2" id="f-t">Tarieven</h2>
       <dl class="terms">
-        <dt>Kennismaking</dt><dd>20 minuten, gratis. Samen ontdekken jij en ik of het klikt.</dd>
+        <dt>Kennismaking</dt><dd>Gratis. 20 minuten voor losse sessies, 50 minuten voor het programma. Samen ontdekken jij en ik of het klikt.</dd>
         <dt>Losse sessie</dt><dd><b>&euro;95</b> &middot; 60 minuten, online of in Amsterdam.</dd>
-        <dt>Een seizoen samen</dt><dd><b>&euro;540</b> &middot; een traject van drie maanden, zes sessies, met korte berichten tussendoor. Hier vindt de echte verandering meestal plaats.</dd>
+        <dt>Virtue Made Habit</dt><dd><b>&euro;750</b> &middot; 24 weken, tien sessies van 50 minuten. Je leest er <a href="#programme">hierboven</a> alles over.</dd>
       </dl>
-      <p class="small">Tarieven zijn inclusief btw.</p>
+      <p class="small">Tarieven zijn het volledige bedrag dat je betaalt, inclusief eventuele btw.</p>
       <p class="small">Is het tarief het enige wat tussen jou en hulp in staat? Schrijf me toch. Dan zoek ik met je naar een oplossing.</p>
     </section>
 
@@ -663,7 +757,7 @@ NL_COACHING = f"""    <section class="sec" aria-labelledby="h-t">
         <dt>Talen</dt><dd>Nederlands en Engels.</dd>
         <dt>Coach</dt><dd>Wietske, gecertificeerd holistisch gezondheidscoach (Institute for Integrative Nutrition), bezig met een bachelor Psychologie.</dd>
       </dl>
-      <p class="small">Coaching ondersteunt een gezonde leefstijl. Ik stel geen diagnoses, behandel geen ziekten en vervang je arts of therapeut niet.</p>
+      <p class="small">Coaching ondersteunt een gezonde leefstijl. Ik stel geen diagnoses, behandel geen ziekten en vervang je arts, di&euml;tist of therapeut niet. Ook is het geen geestelijke begeleiding of biecht.</p>
     </section>
 
 {contact("Vertel me waar je staat.", "nl")}"""
@@ -915,13 +1009,13 @@ NL_ABOUT = f"""    <section class="sec" aria-labelledby="h-t">
 
 PAGES = [
     ("index.html", "L'arte dell'amore", "Coaching, photography and tools for a life ordered to love. Amsterdam.", "L&rsquo;arte dell&rsquo;amore &nbsp;&middot;&nbsp; <b>Amsterdam</b>", HOME, "en"),
-    ("coaching.html", "Coaching · L'arte dell'amore", "One-to-one holistic health and lifestyle coaching, online or in Amsterdam. From 95 euros a session.", "Coaching &nbsp;&middot;&nbsp; <b>one to one</b>", COACHING, "en"),
+    ("coaching.html", "Coaching · L'arte dell'amore", "One-to-one health and lifestyle coaching, online or in Amsterdam: the 24-week programme Virtue Made Habit, or single sessions.", "Coaching &nbsp;&middot;&nbsp; <b>one to one</b>", COACHING, "en"),
     ("photography.html", "Photography · L'arte dell'amore", "Wedding, engagement, family and portrait photography from Amsterdam.", "Photography &nbsp;&middot;&nbsp; <b>natural light</b>", PHOTO, "en"),
     ("atelier.html", "Atelier · L'arte dell'amore", "Illuminated Life, digital products, apps, art prints and gifts.", "Atelier &nbsp;&middot;&nbsp; <b>made with love</b>", ATELIER, "en"),
     ("letter.html", "The Letter · L'arte dell'amore", "A free weekly letter for body, mind and soul.", "The Letter &nbsp;&middot;&nbsp; <b>weekly</b>", LETTER, "en"),
     ("about.html", "About · L'arte dell'amore", "Wietske, holistic health coach and photographer in Amsterdam.", "About &nbsp;&middot;&nbsp; <b>Wietske</b>", ABOUT, "en"),
     ("index.html", "L'arte dell'amore", "Coaching, fotografie en hulpmiddelen voor een leven gericht op liefde. Amsterdam.", "L&rsquo;arte dell&rsquo;amore &nbsp;&middot;&nbsp; <b>Amsterdam</b>", NL_HOME, "nl"),
-    ("coaching.html", "Coaching · L'arte dell'amore", "Holistische gezondheids- en leefstijlcoaching, één op één, online of in Amsterdam. Vanaf 95 euro per sessie.", "Coaching &nbsp;&middot;&nbsp; <b>&eacute;&eacute;n op &eacute;&eacute;n</b>", NL_COACHING, "nl"),
+    ("coaching.html", "Coaching · L'arte dell'amore", "Gezondheids- en leefstijlcoaching, één op één, online of in Amsterdam: het programma Virtue Made Habit van 24 weken, of losse sessies.", "Coaching &nbsp;&middot;&nbsp; <b>&eacute;&eacute;n op &eacute;&eacute;n</b>", NL_COACHING, "nl"),
     ("photography.html", "Fotografie · L'arte dell'amore", "Bruidsfotografie, verlovingsreportages, gezins- en portretfotografie vanuit Amsterdam.", "Fotografie &nbsp;&middot;&nbsp; <b>natuurlijk licht</b>", NL_PHOTO, "nl"),
     ("atelier.html", "Atelier · L'arte dell'amore", "Illuminated Life, digitale producten, apps, kunstprints en geschenken.", "Atelier &nbsp;&middot;&nbsp; <b>met liefde gemaakt</b>", NL_ATELIER, "nl"),
     ("letter.html", "De Brief · L'arte dell'amore", "Een gratis wekelijkse brief voor lichaam, geest en ziel.", "De Brief &nbsp;&middot;&nbsp; <b>wekelijks</b>", NL_LETTER, "nl"),
