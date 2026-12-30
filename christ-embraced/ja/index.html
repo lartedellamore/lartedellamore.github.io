@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<link href="https://lartedellamore.github.io/christ-embraced/" hreflang="en" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/nl/" hreflang="nl" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/es/" hreflang="es" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/zh/" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/ja/" hreflang="ja" rel="alternate"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Christ Embraced カトリック図書館</title>
+<meta content="信仰を探し求めるすべての人のための、無料のカトリック図書館。どこから始めるか、聖トマス・アクィナスの五つの道、教会博士、教会を訪ねる、カトリックになる、映画、音楽、アプリなど。" name="description"/>
+<meta content="Christ Embraced" property="og:title"/>
+<meta content="知性のため、そして心のためのカトリック図書館。" property="og:description"/>
+<meta content="https://lartedellamore.github.io/christ-embraced/art/wilton.jpg" property="og:image"/>
+<meta content="website" property="og:type"/>
+<meta content="現代の彩色写本のように仕立てたカトリック資料の図書館。信仰を探し求めるすべての人のために。至聖なる三位一体への祈り、聖トマス・アクィナスの五つの道、聖家族のイエスのみ心・マリアの汚れなきみ心・ヨセフのいと清き心、そして徳と悪徳と至福直観についてのカテキズムを収めています。出発点を選んで三つの小さな歩みをたどり、人がどのようにカトリックになるかを知り、名高い聖画を一枚ずつ掲げた十一の部屋のリンクをめぐり、世界の諸宗教と並べた教会史の年表を読み、世界観を見比べることができます。一冊の本のように開きます。白い羊皮紙、淡い青地に金の頭文字、光に満ちたルネサンス絵画。" name="claude:search"/>
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:italic;font-display:swap;src:url(../fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/eb-garamond-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/eb-garamond-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/eb-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant SC";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/cormorant-sc-latin-600-normal.woff2) format("woff2")}
+/* Plan: a book of hours made modern. White vellum, blue-black ink, gilded initials on pale lapis, rose rubrics, luminous paintings framed in a double gold line. */
+:root{--wall:#fff;--paper:#fff;--ink:#2a3f5f;--soft:#566b88;--rule:#e6dab4;--sage:#e8eef8;--gold:#a8842c;--tint:#fbf8ef;--lapis:#dfe9f6;--rubric:#a5506a;
+--display:"Cormorant Garamond",Georgia,serif;--serif:"EB Garamond",Georgia,serif;--sans:"EB Garamond",Georgia,serif;--label:"Cormorant SC","EB Garamond",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--serif)}
+body::before{content:"";position:fixed;inset:7px;border:1px solid var(--gold);pointer-events:none;z-index:60}
+a{color:inherit}img{max-width:100%;height:auto;display:block}figure{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}h1,h2{color:var(--ink);font-weight:500}
+.view{padding-top:70px;padding-bottom:40px}.big{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}.lede{max-width:36em;font:400 18px/1.6 var(--serif);margin:0 0 28px}
+.emblem{width:150px;height:auto;display:block;margin:0 auto 6px;fill:none;stroke:var(--gold);stroke-width:1.4}
+.num{margin:0;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+figcaption{margin-top:12px;padding-left:12px;border-left:1px solid var(--gold);font-size:12px;line-height:1.5;color:var(--soft)}
+figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink)}figcaption span{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>.d a,.langs a{color:inherit;text-decoration:underline;text-underline-offset:3px}.langs{margin:8px 0 0;font-size:16px;line-height:1.7;color:var(--soft)}</style><style id="langcss">details.lang{background:var(--paper);z-index:9}details.lang:hover{background:var(--paper)}details.lang summary{list-style:none;cursor:pointer}details.lang summary::-webkit-details-marker{display:none}details.lang div{position:absolute;right:-1px;top:100%;margin-top:6px;background:var(--paper);border:1px solid var(--gold);display:grid;min-width:9em}details.lang div a{padding:10px 14px;text-decoration:none;color:var(--ink);white-space:nowrap;letter-spacing:.04em;font:500 17px var(--serif);text-transform:none}details.lang div a:hover{background:var(--lapis)}</style><style>html{--serif:"EB Garamond","Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Source Han Serif JP",serif;--display:"Cormorant Garamond","Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Source Han Serif JP",serif;--label:"Cormorant SC","Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif}body *{font-style:normal!important}</style></head>
+<body>
+<style>
+#intro{position:fixed;inset:0;z-index:50;background:#fff;overflow:hidden auto;transition:opacity 1s ease .75s}
+#intro.go{opacity:0;pointer-events:none}
+.gate{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:56px 22px 30px;text-align:center;transition:opacity .5s}
+.burst{position:relative;width:84px;height:84px;margin-bottom:14px}
+.burst svg{position:absolute;left:50%;top:50%;width:2400px;height:2400px;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
+.burst path{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-dasharray:1;animation:draw 1.6s cubic-bezier(.5,0,.2,1) backwards,dim 1.4s ease 2.8s forwards}
+.burst path:nth-child(2){animation-delay:.3s,2.8s}.burst path:nth-child(3){animation-delay:.6s,2.8s}.burst path:nth-child(4){animation-delay:.9s,2.8s}.burst path:nth-child(5){animation-delay:1.2s,2.8s}
+.gate .num{position:relative;animation:rise 1s ease 2.8s backwards}
+.five{position:relative;list-style:none;margin:10px 0 0;padding:0;text-align:left}
+.five li{display:grid;grid-template-columns:2.3em 1fr;font:500 clamp(18px,4.6vw,22px)/1.25 var(--display);padding:4px 0;animation:rise .9s ease backwards}
+.five em{display:block;font:italic 400 .82em/1.3 var(--serif);color:var(--soft)}
+.thisis{position:relative;margin:14px 0 0;font:500 clamp(22px,5.6vw,28px)/1.2 var(--display);color:var(--gold);animation:rise 1.1s ease 6.4s backwards}
+.thisis small{white-space:nowrap;display:block;margin-top:4px;font:600 12px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.five i{font:600 .8em var(--label);font-style:normal;color:var(--gold);letter-spacing:.1em;padding-top:.2em}
+.five li:nth-child(1){animation-delay:3.2s}.five li:nth-child(2){animation-delay:3.8s}.five li:nth-child(3){animation-delay:4.4s}.five li:nth-child(4){animation-delay:5s}.five li:nth-child(5){animation-delay:5.6s}
+.burst .glow{position:absolute;left:50%;top:50%;width:62vmin;height:62vmin;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(244,226,160,.8) 13%,rgba(223,233,246,.5) 38%,rgba(255,255,255,0) 68%);animation:bloom 1.6s cubic-bezier(.2,.7,.2,1) 1.9s backwards,beat 1.5s ease-in-out 3.6s infinite;transition:transform 1.5s cubic-bezier(.6,0,.3,1)}
+.burst .cap{position:relative;display:grid;place-items:center;width:84px;height:84px;font:600 66px/1 var(--display);color:var(--gold);border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis);animation:rise 1s ease 2.3s backwards}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes dim{to{opacity:.28}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes bloom{from{transform:translate(-50%,-50%) scale(0);opacity:0}}
+@keyframes beat{0%,100%{transform:translate(-50%,-50%) scale(1)}12%{transform:translate(-50%,-50%) scale(1.07)}24%{transform:translate(-50%,-50%) scale(1)}36%{transform:translate(-50%,-50%) scale(1.045)}50%{transform:translate(-50%,-50%) scale(1)}}
+.gate .num{position:relative;animation:rise 1s ease 2.7s backwards}
+.prayer{position:relative;list-style:none;margin:16px 0 0;padding:0;max-width:30em}
+.prayer li{font:italic 400 clamp(18px,4.4vw,22px)/1.45 var(--serif);color:var(--ink);margin:0 0 9px;animation:rise 1.1s ease backwards}
+.prayer li:first-child{font:500 clamp(22px,5.6vw,30px)/1.2 var(--display);font-style:normal;margin-bottom:12px}
+.prayer li:last-child{font-style:normal;color:var(--rubric);font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+.prayer li:nth-child(1){animation-delay:3.2s}.prayer li:nth-child(2){animation-delay:4.4s}.prayer li:nth-child(3){animation-delay:5.6s}.prayer li:nth-child(4){animation-delay:6.8s}.prayer li:nth-child(5){animation-delay:8s}.prayer li:nth-child(6){animation-delay:9.2s}.prayer li:nth-child(7){animation-delay:10.2s}
+.aug{position:relative;margin:18px 0 0;max-width:24em;font:italic 400 clamp(18px,4.6vw,23px)/1.4 var(--serif);animation:rise 1.2s ease 7.6s backwards}
+.aug cite{display:block;margin-top:10px;font:600 13px var(--label);letter-spacing:.16em;font-style:normal;text-transform:uppercase;color:var(--rubric)}
+.gate h2{position:relative;font-size:clamp(38px,9.5vw,60px);line-height:1;margin:18px 0 0;animation:rise 1s ease 8.8s backwards}
+#enter{position:relative;margin-top:20px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation:rise 1s ease 9.4s backwards}
+#enter:hover{background:var(--lapis)}
+#skip{position:fixed;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
+#intro.go .gate,#intro.go #skip{opacity:0}
+@media (max-height:780px){.gate{padding:44px 22px 22px}.burst,.burst .cap{width:60px;height:60px}.burst .cap{font-size:46px}.burst{margin-bottom:10px}.five li{font-size:17px;padding:2px 0}.thisis{margin-top:8px;font-size:21px}.aug{margin-top:12px;font-size:17px}.aug cite{margin-top:6px}.gate h2{font-size:34px;margin-top:12px}#enter{margin-top:14px;padding:12px 24px}}
+@media (min-width:700px) and (min-height:781px) and (max-height:960px){.gate{padding:40px 22px 40px}.five li{font-size:19px;padding:2px 0}.thisis{font-size:24px;margin-top:10px}.aug{font-size:19px;margin-top:12px}.gate h2{font-size:44px;margin-top:12px}#enter{margin-top:14px}}
+body.locked{overflow:hidden}
+</style>
+<div aria-label="ようこそ" id="intro" role="dialog">
+<button id="skip" type="button">スキップ</button>
+<div class="gate">
+<div aria-hidden="true" class="burst">
+<svg viewbox="-1200 -1200 2400 2400"><path d="M-1200 -260L0 0" pathlength="1"></path><path d="M-760 -1200L0 0" pathlength="1"></path><path d="M0 -1200L0 0" pathlength="1"></path><path d="M760 -1200L0 0" pathlength="1"></path><path d="M1200 -260L0 0" pathlength="1"></path></svg>
+<div class="glow"></div>
+<span class="cap">C</span>
+</div>
+<p class="num">五つの道 · 聖トマス・アクィナス</p>
+<ol class="five"><li><i>I</i><span>ものは変化する<em>ゆえに、自らは動かされない第一の動者がある</em></span></li><li><i>II</i><span>ものには原因がある<em>ゆえに、第一の原因がある</em></span></li><li><i>III</i><span>ものは存在しないこともありえたのに、存在している<em>ゆえに、必然的に存在するものがある</em></span></li><li><i>IV</i><span>ものは善く、あるものはより善い<em>ゆえに、すべての善の源がある</em></span></li><li><i>V</i><span>ものは目的に向かう<em>ゆえに、それらを導く知性がある</em></span></li></ol>
+<p class="thisis">「……そしてこれをわたしたちは神と呼ぶ。」<small>『神学大全』第一部 第二問 第三項</small></p>
+<blockquote class="aug">「主よ、あなたはわたしたちをご自身に向けてお造りになりました。わたしたちの心は、あなたのうちに憩うまで安らぎを得ません。」<cite>聖アウグスティヌス『告白』</cite></blockquote>
+<h2>Christ Embraced</h2>
+<button id="enter" type="button">驚きのうちに学ぶ</button>
+</div>
+</div>
+<script>
+(function(){
+  var intro=document.getElementById('intro');
+  if(location.hash.length>1){intro.remove();return}
+  document.body.classList.add('locked');
+  var go=function(){
+    intro.classList.add('go');document.body.classList.remove('locked');
+    setTimeout(function(){intro.remove()},1900);
+  };
+  document.getElementById('enter').addEventListener('click',go);document.getElementById('skip').addEventListener('click',go);
+})();
+</script>
+<style>
+.hero{text-align:center;padding:26px 0 50px}
+.top{display:flex;justify-content:space-between;gap:16px;padding:8px 0 34px;font:600 13px var(--label);letter-spacing:.16em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.top b{font:italic 500 21px var(--display);letter-spacing:0}
+.hero h1{font-size:clamp(54px,13vw,150px);line-height:.95;letter-spacing:-.01em;margin:6px 0 0}
+.hero h1 i{font-style:normal;display:inline-block;color:var(--gold);font-weight:600;padding:.02em .14em 0;margin-right:.06em;border:4px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/10px 10px var(--lapis)}
+.hero blockquote{margin:30px auto 0;max-width:26em;font:italic 400 clamp(19px,2.6vw,24px)/1.5 var(--serif)}
+.hero cite{display:block;margin-top:10px;font-style:normal;color:var(--rubric)}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:34px auto;max-width:340px}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:var(--gold)}
+.orn i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+.hero figure{max-width:820px;margin:0 auto}.hero figcaption{text-align:left}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin:40px 0 60px}
+.next a{display:block;text-decoration:none;border-top:1px solid var(--gold);padding:18px 0}
+.next b{display:block;font:500 clamp(26px,3.6vw,36px)/1.1 var(--display)}.next span{color:var(--soft)}.next a:hover b{font-style:italic}
+@media(max-width:620px){.top .mid{display:none}}
+</style>
+<header class="hero" data-view="home">
+<div class="wrap">
+<div class="top"><b>Christ Embraced</b><span class="mid">知性のために、心のために</span><a href="#start">ここから始める</a></div>
+<p class="num">問いを抱くすべての人のためのカトリック図書館</p>
+<h1><i>C</i>hrist Embraced</h1>
+<blockquote>「愛する皆さん、あなたがたの心の目が照らされ、聖なる者たちの受け継ぐ栄光ある遺産を知ることができますように。」<cite>エフェソ 1・18 による</cite></blockquote>
+<div class="orn"><i></i></div>
+<figure><img alt="ウィルトンの二連祭壇画、作者不詳" height="750" src="../art/wilton.jpg" width="960"/><figcaption><b>ウィルトンの二連祭壇画</b><span>作者不詳、1395年頃–99</span><span>ロンドン、ナショナル・ギャラリー</span></figcaption></figure>
+</div>
+</header>
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--gold)}
+.bar .wrap{display:flex;gap:20px;align-items:center}
+.bar nav{display:flex;gap:22px;overflow-x:auto;min-width:0;flex:1;scrollbar-width:none;padding:14px 0}
+.bar nav a{white-space:nowrap;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.lang{flex:none;font:600 13px var(--label);letter-spacing:.16em;text-decoration:none;color:var(--ink);border:1px solid var(--gold);padding:5px 9px}.lang:hover{background:var(--lapis)}
+@media(max-width:620px){.bar .wrap{position:relative}.lang{position:absolute;right:16px;top:10px}#q{margin-right:56px}}
+.bar nav a.on{border-bottom:1px solid var(--gold);padding-bottom:4px}
+.bar nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#q{flex:0 0 170px;min-width:0;font:400 15px var(--sans);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--gold);border-radius:0;padding:6px 0}
+#q::placeholder{color:var(--soft)}
+@media(max-width:620px){.bar .wrap{flex-direction:column-reverse;align-items:stretch;gap:0;padding-top:8px}#q{flex:auto}}
+</style>
+<div class="bar"><div class="wrap">
+<nav aria-label="ページ"><a href="#contents">目次</a><a href="#start">はじめに</a><a href="#media">映画 · 音楽 · アプリ</a><a href="#library">図書館</a></nav>
+<details class="lang"><summary lang="ja" aria-label="Language">日本語</summary><div><a href="../" hreflang="en" lang="en">English</a><a href="../nl/" hreflang="nl" lang="nl">Nederlands</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></details>
+<input aria-label="図書館を検索" id="q" placeholder="図書館を検索" type="search"/>
+</div></div>
+<style>
+.path,.become{padding:70px 0 30px;scroll-margin-top:60px}
+.become h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+.path h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.doors{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.doors button{font:500 15px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--gold);padding:12px 16px;cursor:pointer;text-align:left}
+.doors button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.door{margin-bottom:34px}.door h3{font:italic 400 clamp(22px,3.4vw,30px)/1.2 var(--serif);margin-bottom:14px}
+.aside{font:italic 400 16px/1.6 var(--serif);color:var(--soft);margin:14px 0 0;max-width:34em}
+.stages{list-style:none;margin:0 0 34px;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--gold)}
+.stages li{counter-increment:st;padding:16px 16px 18px 0;border-bottom:1px solid var(--rule)}
+.stages li::before{content:counter(st,upper-roman);display:block;font:400 26px var(--display);color:var(--gold)}
+.stages b{display:block;font:400 19px/1.25 var(--serif);margin:4px 0}.stages span{font-size:14px;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin:10px 0 24px}
+.three>div{border-top:1px solid var(--gold);padding:16px 0 18px}
+.three h3{font:400 21px/1.25 var(--serif);margin-bottom:6px}.three p{margin:0;font-size:15px;color:var(--soft)}
+.steps a{display:grid;grid-template-columns:clamp(54px,9vw,110px) 1fr;align-items:baseline;gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.steps i{grid-row:span 2;font:400 clamp(40px,6vw,64px)/1 var(--display);font-style:normal;color:var(--gold)}
+.steps b{font:400 clamp(21px,3vw,28px)/1.2 var(--serif)}
+.steps span{color:var(--soft);font-size:15px}
+.steps a:hover b{font-style:italic}
+.key{margin:18px 0 0;font-size:13px;color:var(--soft)}
+.key i,.k i{font-style:normal;background:var(--sage);color:var(--ink);padding:1px 6px;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+</style>
+<main class="wrap" data-view="home">
+<nav aria-label="目次" class="toc" id="contents">
+<p class="num">この本の全体</p><h2>目次</h2>
+<p class="lede tocl">六つの部分を、多くの人が歩む順に並べました。どこから始めてもかまいません。どのページも最後に次のページを示しています。</p>
+<div class="tocg">
+<div><h3><i>I</i>驚き</h3><p>神は存在するのか。人はどうやってそれを知るのか。</p><a href="#fiveways">五つの道、そして心</a><a href="#worldviews">世界観の比較</a><a href="#why">よくある問い</a></div>
+<div><h3><i>II</i>始める</h3><p>最初の実際的な一歩。</p><a href="#start">あなたはどこから出発しますか</a><a href="#visiting">教会を訪ねる</a><a href="#become">カトリックになる</a></div>
+<div><h3><i>III</i>学ぶ</h3><p>教会が何を教えているか、それがどこから来たか。</p><a href="#moral">善く生きることについてのカテキズム</a><a href="#doctors">教会博士</a><a href="#history">歴史</a><a href="#thebody">からだは何のためにあるのか</a></div>
+<div><h3><i>IV</i>祈り、生きる</h3><p>日々の生活としての信仰。</p><a href="#pray">祈り</a><a href="#hearts">聖家族と三つのみ心</a><a href="#healed">キリストによるいやし</a><a href="#wellbeing">健康と心身の健やかさ</a><a href="#monastery">修道院に滞在する</a></div>
+<div><h3><i>V</i>観る・聴く</h3><p>道連れによいもの。</p><a href="#films">映画とドラマ</a><a href="#music">音楽</a><a href="#apps">アプリ</a><a href="#podcasts">ポッドキャスト</a><a href="#follow">フォローしたい人</a></div>
+<div><h3><i>VI</i>図書館</h3><p>すべての資料を、部屋ごとに。</p><a href="#library">全十一室</a><a href="#scripture">聖書</a><a href="#collection">絵画</a></div>
+</div>
+</nav>
+<section class="path" id="start">
+<p class="num">玄関ホール</p>
+<h2>あなたはどこから出発しますか</h2>
+<p class="lede">教会に入る道は一つではありません。いちばん自分に近い一文を選び、小さな三歩を踏み出してください。誰も数えていませんし、いつ立ち止まって考えてもかまいません。</p>
+<div aria-label="出発点" class="doors" role="tablist">
+<button aria-selected="true" data-d="d1" role="tab">神が存在するかどうか、わからない</button>
+<button data-d="d2" role="tab">何かを信じている、または別の宗教を信じている</button>
+<button data-d="d3" role="tab">キリスト者だが、カトリックではない</button>
+<button data-d="d4" role="tab">カトリックの洗礼を受けたが、離れてしまった</button>
+<button data-d="d5" role="tab">準備はできた。どうすれば加われる？</button>
+</div>
+<div class="door" id="d1"><h3>答えからではなく、問いから始める</h3><ol class="steps">
+<li><a href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><i>1</i><b>Sycamore の映像を一本観る</b><span>幸福、意味、神は存在するのかについての二十分。何の約束も求められません。</span></a></li>
+<li><a href="#fiveways"><i>2</i><b>アクィナスの五つの道を歩く</b><span>世界から神へと向かう五つの短い論証。八百年前のもので、今も議論が続いています。</span></a></li>
+<li><a href="#visiting"><i>3</i><b>教会を訪ね、ただ眺めてみる</b><span>ミサで後ろの席に座ってみましょう。驚かないように、何があるかをここで説明します。</span></a></li></ol></div>
+<div class="door" id="d2"><h3>真実なものを携えて来てください</h3><ol class="steps">
+<li><a href="#worldviews"><i>1</i><b>世界観を並べて比べる</b><span>それぞれが神、人間、何が間違っているのか、どう癒やされるのかについて何を語るか。</span></a></li>
+<li><a href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><i>2</i><b>キリスト教の主張を平易なことばで聞く</b><span>Sycamore は、あなたがすでに同意していると決めつけずに、イエスが誰であるかを説明します。</span></a></li>
+<li><a href="https://app.formed.org/app/collections/116436"><i>3</i><b>全体像を見る</b><span>The Catholic Faith Explained。Formed の動画講座（英語）。</span></a></li></ol>
+<p class="aside">教会は、他の宗教の中にある真実で聖なるものを何一つ退けません。あなたが歩んできた道を軽んじるよう求められることはありません。</p></div>
+<div class="door" id="d3"><h3>あなたはすでにキリストにおける兄弟姉妹です</h3><ol class="steps">
+<li><a href="https://youtu.be/JohiCo_z3Ng"><i>1</i><b>なぜ単なるキリスト者ではなくカトリックなのか</b><span>多くの人が最初に尋ねる問いへの、Brian Holdsworth の答え。</span></a></li>
+<li><a href="https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"><i>2</i><b>教会が実際に教えていることを読む</b><span>『カテキズム要約（コンペンディウム）』は、たいていの疑問に教会自身のことばで答えています。</span></a></li>
+<li><a href="#become"><i>3</i><b>受け入れの式がどのようなものかを知る</b><span>あなたの洗礼が繰り返されることはありません。信仰を宣言し、堅信と聖体を受けます。</span></a></li></ol></div>
+<div class="door" id="d4"><h3>あなたは今もカトリックです。やり直す必要はありません</h3><ol class="steps">
+<li><a href="https://masstimes.org/"><i>1</i><b>今度の日曜日、ミサに行く</b><span>近くのミサの時間を調べましょう。静かに入れば大丈夫です。どこにいたのかと尋ねる人はいません。</span></a></li>
+<li><a href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><i>2</i><b>ゆるしの秘跡を受ける</b><span>どれほど間が空いていても。久しぶりだと司祭に伝えれば、導いてくれます。</span></a></li>
+<li><a href="https://hallow.app.link/Bh9px8hHl1b"><i>3</i><b>毎日十分の祈りを取り戻す</b><span>そのうえで、堅信や初聖体をまだ受けていなければ、小教区に尋ねてみてください。</span></a></li></ol></div>
+<div class="door" id="d5"><h3>最初の一歩は、ひとつの会話です</h3><ol class="steps">
+<li><a href="https://masstimes.org/"><i>1</i><b>最寄りの小教区を探す</b><span>電話かメールで「カトリックになりたいのですが」と伝えてください。司祭か、入門講座の担当者につないでもらいましょう。</span></a></li>
+<li><a href="https://ascensionpress.com/blogs/articles/how-to-become-catholic-step-by-step"><i>2</i><b>段階ごとの手引きを読む</b><span>これからの数か月がどのようなものかを知るために。</span></a></li>
+<li><a href="#become"><i>3</i><b>道のり全体を見る</b><span>最初の問い合わせから復活徹夜祭まで、段階ごとに。</span></a></li></ol></div>
+<nav aria-label="次へ" class="pager"><a class="pv" href="#worldviews"><small>前へ</small><b>世界観の比較</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#visiting"><small>次へ</small><b>教会を訪ねる</b></a></nav></section>
+<section class="become" id="become">
+<p class="num">道のり</p>
+<h2>人はどのようにカトリックになるか</h2>
+<p class="lede">教会はこれを「成人のキリスト教入信式」（英語の略称は OCIA、以前は RCIA）と呼びます。試験のある講座ではなく、共同体とともに歩む旅であり、その長さは一人ひとりに合わせられます。</p>
+<ol class="stages">
+<li><b>問い求める時期</b><span>問いを投げかけ、福音を聞き、先へ進むかどうかを決めます。何の約束もいりません。</span></li>
+<li><b>入門式</b><span>洗礼の準備をする人、すなわち求道者として迎え入れられます。</span></li>
+<li><b>求道期</b><span>信仰を学び、聖書とともに祈り、小教区の生活を分かち合います。ほんとうの成長に必要なだけの時間をかけて。</span></li>
+<li><b>洗礼志願式</b><span>ふつう四旬節の初めに、教会はあなたを復活祭の秘跡を受ける者として正式に選びます。</span></li>
+<li><b>清めと照らしの期間</b><span>四旬節。祈りと回心の時です。三回の「清めと照らしの典礼」はあなたのための祈りであって、決して試験ではありません。</span></li>
+<li><b>復活徹夜祭</b><span>洗礼、堅信、聖体を一夜のうちに受けます。</span></li>
+<li><b>入信の秘跡直後の導き</b><span>復活節。受けた秘跡のうちに成長していく時です。</span></li>
+</ol>
+<div class="three">
+<div><h3>洗礼を受けたことがない</h3><p>上の七つの段階をたどり、洗礼、堅信、聖体を受けます。</p></div>
+<div><h3>他のキリスト教共同体で洗礼を受けた</h3><p>あなたの洗礼は認められ、決して繰り返されません。あなたに合った準備ののち、信仰を宣言し、堅信と聖体をもって完全な交わりに受け入れられます。</p></div>
+<div><h3>カトリックの洗礼を受けたが、信仰教育を受けていない、または長く離れていた</h3><p>あなたはすでにカトリックです。まだ受けていない秘跡の準備を小教区が手伝ってくれますし、ゆるしの秘跡があなたを待っています。</p></div>
+</div>
+<div class="three">
+<div><h3>はじめてのミサ</h3><p>どなたでも参加できます。周りの人と一緒に座り、立ち、ひざまずいても、ただ座っていてもかまいません。聖体拝領のときは席にとどまるか、その習慣のあるところでは、腕を胸の前で交差させて進み出て祝福を受けます。聖体を受けるのは、完全な交わりに入ってからです。</p></div>
+<div><h3>圧力は決してありません</h3><p>教会は、信仰は自由な行為でなければならないと教えています。誰も回心を強いられてはなりません。あなたは招かれており、答えはあなたのものです。</p></div>
+<div><h3>費用について</h3><p>かかりません。小教区での準備は無料です。求められるのは、時間と誠実さ、そして祈ろうとする心です。</p></div>
+</div>
+<nav aria-label="次へ" class="pager"><a class="pv" href="#visiting"><small>前へ</small><b>教会を訪ねる</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#moral"><small>次へ</small><b>善く生きることについてのカテキズム</b></a></nav></section>
+</main>
+<main class="wrap view" data-view="library" id="library">
+<div class="libhead"><p class="num">第 VI 部 · 図書館</p><h2 class="big">十一の部屋、それぞれに一枚の絵</h2>
+<p class="lede">どの部屋にも、カトリック生活の一つの面をさらに深めるための最良の場所を集めました。歩き回るもよし、上で検索するもよし。</p>
+<p class="roomnav"><a href="#believe">I 信じる</a><a href="#scripture">II 聖書</a><a href="#teaching">III 教え</a><a href="#pray">IV 祈り</a><a href="#mass">V ミサ</a><a href="#healing">VI いやし</a><a href="#body">VII からだ</a><a href="#listen">VIII 聴く</a><a href="#watch">IX 観る</a><a href="#read">X 読む</a><a href="#deeper">XI さらに深く</a><a href="#collection">絵画</a></p></div>
+<style>
+.roomnav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:14px 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--rule)}
+.roomnav a{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}.roomnav a:hover{text-decoration:underline;text-underline-offset:5px}
+.room,.ask{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,84px);padding:80px 0 20px;scroll-margin-top:50px;align-items:start}
+.room figure,.ask figure{position:sticky;top:76px}
+.room figure img,.ask figure img{width:100%;box-shadow:0 26px 44px -30px #b39a5c}
+.room:nth-of-type(even) figure{order:2}
+.room h2,.ask h2{font-size:clamp(36px,5.4vw,64px);line-height:1.02;margin:10px 0 14px}
+.note{margin:0 0 26px;max-width:32em;font:italic 400 17px/1.6 var(--serif);color:var(--soft)}
+.r{display:grid;grid-template-columns:118px 1fr 20px;gap:2px 16px;padding:16px 0;border-top:1px solid var(--rule);text-decoration:none}
+.list .r:last-child{border-bottom:1px solid var(--rule)}
+.k{grid-row:span 2;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding-top:6px;line-height:1.5}
+.k i{display:table;margin-top:6px}
+.n{font:400 21px/1.25 var(--serif)}
+.d{grid-column:2;font-size:14.5px;color:var(--soft)}
+.go{grid-column:3;grid-row:1;align-self:center;transition:transform .2s}
+a.r:hover .n{font-style:italic}a.r:hover .go{transform:translateX(5px)}
+.ask{background:var(--tint);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);margin:60px -24px 0;padding:70px 24px}
+.ask h3{font:600 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:26px 0 0;padding-bottom:8px;border-bottom:1px solid var(--gold)}
+.ask ol{margin:0;padding:0;list-style:none}
+.ask li{padding:12px 0;border-bottom:1px solid #e0cf9c;font:400 16.5px/1.5 var(--serif)}
+.ask li b{font:600 14px var(--sans)}
+.prayers{padding:34px 0 0}
+.prayers>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px;margin-top:10px;border-top:1px solid var(--gold)}
+details{border-bottom:1px solid var(--rule);padding:13px 0}
+summary{cursor:pointer;font:400 20px var(--serif)}
+details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
+@media(max-width:760px){.room,.ask{grid-template-columns:1fr;padding-top:60px}.room figure,.ask figure{position:static;order:0!important;max-width:440px}.r{grid-template-columns:1fr 20px}.k{grid-row:auto;grid-column:1/-1;padding:0}.k i{display:inline;margin:0 0 0 8px}.n{grid-column:1}.d{grid-column:1}.go{grid-column:2;grid-row:2}}
+#none{padding:70px 0;font:italic 400 19px var(--serif);color:var(--soft)}
+</style>
+<p class="key" style="padding-top:50px"><i>追加</i> 元のリンクページにはなかったもの   <i>広くキリスト教</i> 他のキリスト者による制作。その長所ゆえに良いものですが、カトリックの教えを表明するものではありません</p>
+<section class="room" id="believe">
+<figure><img alt="鍵の授与、ピエトロ・ペルジーノ" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>鍵の授与</b><span>ピエトロ・ペルジーノ、1481年頃–82</span><span>バチカン市国、システィーナ礼拝堂</span></figcaption></figure>
+<div class="list"><p class="num">第 I 室</p><h2>なぜ信じるのか、なぜカトリックなのか</h2><p class="note">キリストがペトロの手に鍵を渡しています。教会は自らを、考え出されたものではなく、与えられたものと理解しています。</p>
+<a class="r" href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><span class="k">映像シリーズ</span><span class="n">Sycamore</span><span class="d">どうすれば幸せを見いだせるのか。人生の意味とは何か。神は存在するのか。祈りに意味はあるのか。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://app.formed.org/app/collections/116436"><span class="k">動画講座</span><span class="n">The Catholic Faith Explained</span><span class="d">教会が何を、なぜ信じているかを Formed で一通りたどります。多くの小教区で無料で利用できます。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/JohiCo_z3Ng"><span class="k">動画</span><span class="n">なぜ単なるキリスト者ではなくカトリックなのか</span><span class="d">多くの人が最初に尋ねる問いに、Brian Holdsworth が答えます。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/vMEgmq356S0"><span class="k">動画</span><span class="n">カトリックの教えは聖書のどこにあるのか</span><span class="d">フランシスコ会士 Casey Cole 神父が、聖書とカトリックの信仰について語ります。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://ascensionpress.com/blogs/articles/how-to-become-catholic-step-by-step"><span class="k">手引き</span><span class="n">カトリックになるには</span><span class="d">最初の問いから教会に受け入れられるまでに何が起こるか。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/BB4YR9R74eg"><span class="k">ドキュメンタリー</span><span class="n">History Proves Catholicism</span><span class="d">Distinguo による長編ドキュメンタリー。初代教会の教父から教理の発展まで。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.instagram.com/fathermikeschmitz"><span class="k">フォロー</span><span class="n">Mike Schmitz 神父</span><span class="d">短く、温かく、明快な教え。多くの初心者がこの司祭から始めます。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.wordonfire.org"><span class="k">ウェブサイト<i>追加</i></span><span class="n">Word on Fire</span><span class="d">Robert Barron 司教による、信仰・美・文化についての記事、説教、映像作品。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="ask" id="why">
+<figure><img alt="チェステッロの受胎告知、サンドロ・ボッティチェリ" height="904" loading="lazy" src="../art/cestello.jpg" width="960"/><figcaption><b>チェステッロの受胎告知</b><span>サンドロ・ボッティチェリ、1489–90</span><span>フィレンツェ、ウフィツィ美術館</span></figcaption></figure>
+<div>
+<p class="num">間奏</p><h2>「なぜ」と問うたことはありますか</h2>
+<p class="note">どうして、そのようなことがありえましょうか。マリアも天使に問いを投げかけました。一人で思いめぐらすための、あるいは考えの違う友人のもとへ携えていくための問いです。</p>
+<h3>実在と存在</h3><ol>
+<li><b>起源。</b> 宇宙に始まりがあるなら、それは空間と時間の外にある原因を意味しないでしょうか。</li>
+<li><b>無。</b> 創造主なしに、どうして無から何かが生じたのでしょうか。</li>
+<li><b>微調整。</b> 宇宙が生命のために精密に調整されているなら、それは設計者がいるしるしではないでしょうか。</li></ol>
+<h3>道徳と意味</h3><ol>
+<li><b>客観的な道徳。</b> 神なしに、何を根拠に、あることが個人の好みや社会の取り決めではなく客観的に悪いと言えるのでしょうか。</li>
+<li><b>目的。</b> より高い存在がないなら、何が人間の命を、石や木と比べて本来的に価値あるものにするのでしょうか。</li>
+<li><b>価値。</b> わたしたちが魂のない原子の集まりにすぎないなら、なぜ善悪の感覚や、超越的な意味への渇きがあるのでしょうか。</li></ol>
+<h3>論理と意識</h3><ol>
+<li><b>理性。</b> あなたの脳が計画のない進化の産物にすぎないなら、なぜ自分の推論が客観的な真理を見いだせると信頼するのでしょうか。</li>
+<li><b>論理。</b> 論理の法則はどこから来るのでしょうか。なぜそれは非物質的なのでしょうか。</li></ol>
+<h3>誠実な対話のために</h3><ol>
+<li><b>開かれた心。</b> 何があれば神を信じますか。あなたが納得することはありえますか。</li>
+<li><b>証拠。</b> 証拠が導くところへ、どこまでもついて行く用意がありますか。</li>
+<li><b>定義。</b> 神を信じないと言うとき、あなたが退けている神とは、正確にはどのような神ですか。</li></ol>
+</div>
+</section>
+<section class="room" id="scripture">
+<figure><img alt="受胎告知、レオナルド・ダ・ヴィンチ" height="435" loading="lazy" src="../art/leoann.jpg" width="960"/><figcaption><b>受胎告知</b><span>レオナルド・ダ・ヴィンチ、1472年頃–76</span><span>フィレンツェ、ウフィツィ美術館</span></figcaption></figure>
+<div class="list"><p class="num">第 II 室</p><h2>聖書</h2><p class="note">天使は、書見台のそばにいるマリアを見つけます。カトリックの聖書は七十三巻、旧約四十六巻と新約二十七巻です。まず福音書から始めましょう。いちばん短いのはマルコです。</p>
+<a class="r" href="https://open.spotify.com/show/4Pppt42NPK2XzKwNIoW7BR"><span class="k">ポッドキャスト</span><span class="n">一年で読む聖書</span><span class="d">聖書全体を三百六十五回の短いエピソードで読み、解説します。一年のどの日からでも始められます。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bible.usccb.org/daily-bible-reading"><span class="k">毎日<i>追加</i></span><span class="n">今日のミサの朗読</span><span class="d">今日、世界中のすべてのカトリック教会で読まれる朗読箇所。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bible.usccb.org/bible"><span class="k">オンラインで読む<i>追加</i></span><span class="n">オンライン聖書</span><span class="d">注つきのカトリック訳聖書の全文（NABRE、英語）。無料で読めます。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bibleproject.com"><span class="k">アニメーション<i>広くキリスト教</i></span><span class="n">BibleProject</span><span class="d">聖書の各書とテーマをアニメーションで概観します。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://get.theapp.co/b170"><span class="k">アプリ<i>広くキリスト教</i></span><span class="n">Street Light</span><span class="d">ラップと音楽で伝える聖書。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ignatianspirituality.com"><span class="k">実践<i>追加</i></span><span class="n">聖書とともに祈る</span><span class="d">ゆっくり読み、福音の場面の中に自分を置く、イグナチオの方法。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="teaching">
+<figure><img alt="聖体の論議、ラファエロ" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>聖体の論議</b><span>ラファエロ、1509–10</span><span>バチカン市国、署名の間</span></figcaption></figure>
+<div class="list"><p class="num">第 III 室</p><h2>教会が教えていること</h2><p class="note">天と地が、一つの小さな白いホスチアのまわりに集っています。原典そのものを、バチカンから無料で。</p>
+<a class="r" href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM"><span class="k">参考資料</span><span class="n">カトリック教会のカテキズム</span><span class="d">四部構成：信仰宣言、キリスト教の神秘を祝う、キリストと一致して生きる、キリスト教の祈り。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"><span class="k">参考資料<i>追加</i></span><span class="n">カトリック教会のカテキズム要約</span><span class="d">同じ信仰を短い問答で。より入りやすい出発点です。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://ascensionpress.com"><span class="k">ポッドキャスト<i>追加</i></span><span class="n">一年で読むカテキズム</span><span class="d">Mike Schmitz 神父が、毎日のエピソードでカテキズム全体を読みます。Ascension か、お使いのポッドキャストアプリで。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.youcat.org"><span class="k">書籍とアプリ<i>追加</i></span><span class="n">YOUCAT</span><span class="d">若者のために、わかりやすいことばで書かれたカテキズム。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm"><span class="k">文書<i>追加</i></span><span class="n">第二バチカン公会議</span><span class="d">十六の文書：四つの憲章、九つの教令、三つの宣言。『教会憲章』と『神の啓示に関する教義憲章』から始めましょう。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va"><span class="k">ウェブサイト<i>追加</i></span><span class="n">聖座</span><span class="d">歴代教皇の回勅、説教、書簡の全文。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="pray">
+<figure><img alt="受胎告知、フラ・アンジェリコ" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>受胎告知</b><span>フラ・アンジェリコ、1440年頃–45</span><span>フィレンツェ、サン・マルコ修道院</span></figcaption></figure>
+<div class="list"><p class="num">第 IV 室</p><h2>祈りと信心</h2><p class="note">おめでとう、恵まれた方。最初のアヴェ・マリアは、静かな部屋で天使が語ったことばでした。小さく始め、忠実に続けましょう。</p>
+<a class="r" href="https://hallow.app.link/Bh9px8hHl1b"><span class="k">アプリ</span><span class="n">Hallow</span><span class="d">導きつきの祈り、ロザリオ、眠りのための黙想、毎日の福音の黙想。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://link.ascension-app.com/JLwnGim42Ab"><span class="k">アプリ</span><span class="n">Ascension</span><span class="d">聖書とカテキズムを並べ、それを解説するポッドキャストとともに。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#monastery"><span class="k">ページ</span><span class="n">修道院に滞在する</span><span class="d">客として過ごす、数日間の沈黙と祈り。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.usccb.org/how-to-pray-the-rosary"><span class="k">やり方<i>追加</i></span><span class="n">ロザリオを祈る</span><span class="d">すべての祈りと四つの神秘を、一歩ずつ。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ignatianspirituality.com/ignatian-prayer/the-examen/"><span class="k">実践<i>追加</i></span><span class="n">一日の究明（エグザメン）</span><span class="d">聖イグナチオの夕べの祈り。今日一日のどこに神はおられたか。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://universalis.com"><span class="k">毎日<i>追加</i></span><span class="n">教会の祈り（時課の典礼）</span><span class="d">教会そのものの毎日の祈り。詩編による朝と晩の祈りです。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://pray-as-you-go.org"><span class="k">音声<i>追加</i></span><span class="n">Pray As You Go</span><span class="d">音楽と聖書による、毎日およそ十二分の祈り。イエズス会の制作。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.thedivinemercy.org"><span class="k">信心<i>追加</i></span><span class="n">神のいつくしみ</span><span class="d">聖ファウスティナを通して与えられたチャプレットとメッセージ。「イエスよ、あなたに信頼します。」</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.franciscanmedia.org/saint-of-the-day/"><span class="k">毎日<i>追加</i></span><span class="n">今日の聖人</span><span class="d">毎朝、天にいる友をひとり。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section aria-label="はじめての祈り" class="prayers">
+<p class="num">そらで覚えたい四つの祈り</p>
+<div>
+<details><summary>十字架のしるし</summary><p>父と子と聖霊のみ名によって。アーメン。</p></details>
+<details><summary>主の祈り</summary><p>天におられるわたしたちの父よ、み名が聖とされますように。み国が来ますように。みこころが天に行われるとおり地にも行われますように。わたしたちの日ごとの糧を今日もお与えください。わたしたちの罪をおゆるしください。わたしたちも人をゆるします。わたしたちを誘惑におちいらせず、悪からお救いください。アーメン。</p></details>
+<details><summary>アヴェ・マリアの祈り</summary><p>アヴェ、マリア、恵みに満ちた方、主はあなたとともにおられます。あなたは女のうちで祝福され、ご胎内の御子イエスも祝福されています。神の母聖マリア、わたしたち罪びとのために、今も、死を迎える時も、お祈りください。アーメン。</p></details>
+<details><summary>栄唱</summary><p>栄光は父と子と聖霊に。初めのように今もいつも世々に。アーメン。</p></details>
+</div>
+</section>
+<section class="room" id="mass">
+<figure><img alt="最後の晩餐、レオナルド・ダ・ヴィンチ" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>最後の晩餐</b><span>レオナルド・ダ・ヴィンチ、1495年頃–98</span><span>ミラノ、サンタ・マリア・デッレ・グラツィエ教会</span></figcaption></figure>
+<div class="list"><p class="num">第 V 室</p><h2>ミサと秘跡</h2><p class="note">わたしの記念としてこれを行いなさい。レオナルドが食堂の壁に描いたことは、すべての祭壇の上で起こっています。カトリック生活の中心は、その場に身を置いて生きるものです。</p>
+<a class="r" href="https://masstimes.org/"><span class="k">検索</span><span class="n">ミサを探す</span><span class="d">世界中どこでも、お近くの教会のミサとゆるしの秘跡の時間。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#visiting"><span class="k">ページ</span><span class="n">教会を訪ねる</span><span class="d">はじめての訪問で何があるか、それぞれが何を意味するか。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><span class="k">秘跡<i>追加</i></span><span class="n">ゆるしの秘跡</span><span class="d">和解とは何か、どのように受けるか。長い年月が空いた場合も含めて。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM"><span class="k">カテキズム<i>追加</i></span><span class="n">七つの秘跡</span><span class="d">洗礼、堅信、聖体、ゆるし（和解とも呼ばれます）、病者の塗油、叙階、結婚。第二部を参照。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="healing">
+<figure><img alt="牧場の聖母、ラファエロ" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>牧場の聖母</b><span>ラファエロ、1505–06</span><span>ウィーン、美術史美術館</span></figcaption></figure>
+<div class="list"><p class="num">第 VI 室</p><h2>いやし</h2><p class="note">遊ぶ子どもたちを見守る母。傷ついた場所のために。信仰と、良い専門的なケアは共にあるものです。</p>
+<a class="r" href="https://youtu.be/euOy4JuzC3Y"><span class="k">動画</span><span class="n">イエスのまなざしの中でのいやし</span><span class="d">いやしを求めていますか。Mike Schmitz 神父と Miriam James Heidland 修道女が、ありのままのあなたをキリストに見つめていただくことについて語ります。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#healed"><span class="k">ページ</span><span class="n">キリストによるいやし</span><span class="d">いやしについて教会が教えていること、そしてその限界を正直に。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="body">
+<figure><img alt="アダムの創造、ミケランジェロ" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>アダムの創造</b><span>ミケランジェロ、1512年頃</span><span>バチカン市国、システィーナ礼拝堂</span></figcaption></figure>
+<div class="list"><p class="num">第 VII 室</p><h2>からだの神学</h2><p class="note">ひと触れによって形づくられた。からだは神に望まれ、愛されています。聖ヨハネ・パウロ二世が語る、愛とからだ、そして人間であることの意味。</p>
+<a class="r" href="#thebody"><span class="k">ページ</span><span class="n">からだは何のためにあるのか</span><span class="d">その教えを十の考えで。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/cqrD-d_jiw8"><span class="k">動画</span><span class="n">からだの神学 速習講座</span><span class="d">Mike Schmitz 神父、第一回：初めから。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/8BH5kaPFCTw"><span class="k">動画</span><span class="n">カトリック信者がからだについて信じていること、信じていないこと</span><span class="d">なぜからだは大切で、決して単なる殻ではないのか。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU"><span class="k">ポッドキャスト</span><span class="n">からだの神学ポッドキャスト</span><span class="d">その教えを、一話ずつ、ゆっくりとひもときます。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="listen">
+<figure><img alt="マニフィカトの聖母、サンドロ・ボッティチェリ" height="960" loading="lazy" src="../art/magnificat.jpg" width="960"/><figcaption><b>マニフィカトの聖母</b><span>サンドロ・ボッティチェリ、1483年頃</span><span>フィレンツェ、ウフィツィ美術館</span></figcaption></figure>
+<div class="list"><p class="num">第 VIII 室</p><h2>聴く</h2><p class="note">マリアは自分の歌を書きとめます。わたしの魂は主をあがめます。通勤の道で、台所で、静かなひとときに。</p>
+<a class="r" href="https://open.spotify.com/show/4audpwYFJYOGvS5fdXU0Kn"><span class="k">ポッドキャスト</span><span class="n">Catholic Classics</span><span class="d">偉大な霊的著作の朗読と解説。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/playlist/6ArbX1KUm3ecS5PNJbC7Qj"><span class="k">プレイリスト</span><span class="n">カトリック音楽</span><span class="d">祈りと賛美のためのカトリック音楽の Spotify プレイリスト。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/playlist/3CZtfPXQ3ZZLlKCVvfFG5Y"><span class="k">プレイリスト<i>広くキリスト教</i></span><span class="n">現代のキリスト教音楽</span><span class="d">キリスト教世界各地の現代の賛美の歌。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="watch">
+<figure><img alt="キリストの変容、ラファエロ" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>キリストの変容</b><span>ラファエロ、1516–20</span><span>バチカン市国、バチカン絵画館</span></figcaption></figure>
+<div class="list"><p class="num">第 IX 室</p><h2>観る</h2><p class="note">彼らはその栄光を見た。物語のうちに信仰を運ぶ映画。</p>
+<div class="r"><span class="k">映画（1943年）<i>レンタルまたは配信</i></span><span class="n">聖処女（The Song of Bernadette）</span><span class="d">聖母を見て、それを決して否まなかったルルドの少女。</span></div>
+<div class="r"><span class="k">映画（2004年）<i>レンタルまたは配信</i></span><span class="n">パッション</span><span class="d">イエスの生涯の最後の十二時間。非常に生々しい描写があります。</span></div>
+<div class="r"><span class="k">映画（2020年）<i>レンタルまたは配信</i></span><span class="n">ファティマ（Fatima）</span><span class="d">三人の羊飼いの子どもと、一九一七年ポルトガルでの出現。</span></div>
+<div class="r"><span class="k">映画（2025年）<i>レンタルまたは配信</i></span><span class="n">Carlo Acutis: Roadmap to Reality</span><span class="d">最初のミレニアル世代の聖人、聖体への愛、そしてデジタル時代を歩む道。</span></div><a class="r" href="https://www.miracolieucaristici.org/gp/Liste/list.html"><span class="k">展覧会</span><span class="n">世界の聖体の奇跡</span><span class="d">聖カルロ・アクティスが作った展覧会。奇跡ごとに、国ごとに。</span><span aria-hidden="true" class="go">→</span></a><div class="r"><span class="k">他の言語</span><span class="d"><a href="https://www.miracolieucaristici.org/nd/Liste/list.html" lang="nl" hreflang="nl">Nederlands</a> · <a href="https://www.miracolieucaristici.org/es/Liste/list.html" lang="es" hreflang="es">Español</a> · <a href="https://www.miracolieucaristici.org/fr/Liste/list.html" lang="fr" hreflang="fr">Français</a> · <a href="https://www.miracolieucaristici.org/de/Liste/list.html" lang="de" hreflang="de">Deutsch</a> · <a href="https://www.miracolieucaristici.org/it/Liste/list.html" lang="it" hreflang="it">Italiano</a> · <a href="https://www.miracolieucaristici.org/pr/Liste/list.html" lang="pt" hreflang="pt">Português</a> · <a href="https://www.miracolieucaristici.org/pl/Liste/list.html" lang="pl" hreflang="pl">Polski</a> · <a href="https://www.miracolieucaristici.org/cn/Liste/list.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> · <a href="https://www.miracolieucaristici.org/gp/Liste/list.html" lang="ja" hreflang="ja">日本語</a> · <a href="https://www.miracolieucaristici.org/ar/Liste/list.html" lang="ar" hreflang="ar">العربية</a></span></div><a class="r" href="https://watch.thechosen.tv/"><span class="k">ドラマシリーズ<i>広くキリスト教</i></span><span class="n">The Chosen（選ばれし者）</span><span class="d">イエスに呼ばれた人々の目を通して描くイエスの生涯。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/qJXmdY4lVR0"><span class="k">映画（2019年）</span><span class="n">名もなき生涯（A Hidden Life）</span><span class="d">ヒトラーへの忠誠の誓いを拒んだオーストリアの農夫、福者フランツ・イェーガーシュテッター。公式予告編。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/LhIfV67Fnc8"><span class="k">映画（1965年）</span><span class="n">サウンド・オブ・ミュージック</span><span class="d">召命、家族、勇気。その中心に修道院があります。YouTube ムービーで。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/j2KDj7qxnds"><span class="k">映画（2014年）<i>広くキリスト教</i></span><span class="n">神は死んだのか（God's Not Dead）</span><span class="d">一人の学生が、哲学の授業で神への信仰を弁護します。公式予告編。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/eQm6xJ9W-aM"><span class="k">映画（2017年）<i>広くキリスト教</i></span><span class="n">The Case for Christ（キリストは実在したか）</span><span class="d">懐疑的な新聞記者が、復活の反証に乗り出します。</span><span aria-hidden="true" class="go">→</span></a>
+<div class="r"><span class="k">映画（2019年）<i>レンタルまたは配信</i></span><span class="n">グレース・オブ・ゴッド 告発の時</span><span class="d">リヨンでの聖職者による虐待の被害者たちが正義を求めるフランスのドラマ。重い作品で、入門者向けのリストには珍しいものです。</span></div>
+</div>
+</section>
+<section class="room" id="read">
+<figure><img alt="受胎告知、フラ・アンジェリコ" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>受胎告知</b><span>フラ・アンジェリコ、1426年頃</span><span>マドリード、プラド美術館</span></figcaption></figure>
+<div class="list"><p class="num">第 X 室</p><h2>読む</h2><p class="note">本が彼女の膝の上に開かれています。最初の一年のための十冊を、やさしいものから順に。</p>
+<div class="r"><span class="k">Scott Hahn、Kimberly Hahn<i>追加</i></span><span class="n">ローマ・スイート・ホーム（Rome Sweet Home）</span><span class="d">友人からの手紙のように読める回心の物語。</span></div>
+<div class="r"><span class="k">リジューの聖テレーズ<i>追加</i></span><span class="n">ある霊魂の物語（自叙伝）</span><span class="d">信頼と愛の「小さき道」。</span></div>
+<div class="r"><span class="k">C・S・ルイス<i>追加</i></span><span class="n">キリスト教の精髄</span><span class="d">すべてのキリスト者が共有する信仰を、聖公会信徒が弁証します。</span></div>
+<div class="r"><span class="k">Scott Hahn（スコット・ハーン）<i>追加</i></span><span class="n">子羊の晩餐（The Lamb's Supper）</span><span class="d">地上の天国として見るミサ。</span></div>
+<div class="r"><span class="k">聖アウグスティヌス<i>追加</i></span><span class="n">告白</span><span class="d">安らぎを得ない心を、彼自身のことばで。</span></div>
+<div class="r"><span class="k">聖フランシスコ・サレジオ<i>追加</i></span><span class="n">信心生活入門</span><span class="d">ふつうの生活を送る人のための聖性。</span></div>
+<div class="r"><span class="k">トマス・ア・ケンピス<i>追加</i></span><span class="n">キリストにならいて</span><span class="d">一章ずつ読める短い章立て。</span></div>
+<div class="r"><span class="k">G・K・チェスタトン<i>追加</i></span><span class="n">正統とは何か</span><span class="d">喜びに満ち、逆説的で、身の引き締まる一冊。</span></div>
+<div class="r"><span class="k">ベネディクト十六世<i>追加</i></span><span class="n">ナザレのイエス</span><span class="d">教皇が描いた主の肖像。</span></div>
+<div class="r"><span class="k">聖ヨハネ・パウロ二世<i>追加</i></span><span class="n">男と女に神は彼らを創造された</span><span class="d">からだの神学の源泉。</span></div>
+</div>
+</section>
+<section class="room" id="deeper">
+<figure><img alt="ヘントの祭壇画、フーベルト・ファン・エイクとヤン・ファン・エイク" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>ヘントの祭壇画</b><span>フーベルト・ファン・エイクとヤン・ファン・エイク、1432</span><span>ヘント、聖バーフ大聖堂</span></figcaption></figure>
+<div class="list"><p class="num">第 XI 室</p><h2>問い、さらに深く</h2><p class="note">一匹の小羊を囲む十二枚のパネル。問いがより具体的になってきたときに。</p>
+<a class="r" href="https://www.catholic.com"><span class="k">回答<i>追加</i></span><span class="n">Catholic Answers</span><span class="d">反論や誠実な問いに対する、何千もの明快な答え。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.newadvent.org"><span class="k">図書館<i>追加</i></span><span class="n">New Advent</span><span class="d">教父たちの著作、聖トマス・アクィナスの『神学大全』、カトリック百科事典。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.magisterium.com"><span class="k">ツール<i>追加</i></span><span class="n">Magisterium AI</span><span class="d">質問すると、教会文書に基づく答えが出典つきで得られます。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vaticannews.va/en.html"><span class="k">ニュース<i>追加</i></span><span class="n">バチカン・ニュース</span><span class="d">教皇と世界の教会を、日ごとに。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ewtn.com"><span class="k">メディア<i>追加</i></span><span class="n">EWTN</span><span class="d">カトリックのテレビとラジオ。毎日のミサを生中継。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<p hidden="" id="none">該当するものがありません。ロザリオ、聖書、映画など、もっと簡単なことばで試してください。</p>
+<style>
+.coll{padding:100px 0 40px;scroll-margin-top:40px}
+.coll h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 30px}
+.hang{columns:3 260px;column-gap:34px}
+.hang figure{break-inside:avoid;margin-bottom:38px}
+</style>
+<section class="coll" id="collection">
+<p class="num">この壁に掛かる絵画</p>
+<h2>コレクション</h2>
+<div class="hang"><figure><img alt="ウィルトンの二連祭壇画、作者不詳" height="750" loading="lazy" src="../art/wilton.jpg" width="960"/><figcaption><b>ウィルトンの二連祭壇画</b><span>作者不詳、1395年頃–99</span><span>ロンドン、ナショナル・ギャラリー</span></figcaption></figure><figure><img alt="鍵の授与、ピエトロ・ペルジーノ" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>鍵の授与</b><span>ピエトロ・ペルジーノ、1481年頃–82</span><span>バチカン市国、システィーナ礼拝堂</span></figcaption></figure><figure><img alt="チェステッロの受胎告知、サンドロ・ボッティチェリ" height="904" loading="lazy" src="../art/cestello.jpg" width="960"/><figcaption><b>チェステッロの受胎告知</b><span>サンドロ・ボッティチェリ、1489–90</span><span>フィレンツェ、ウフィツィ美術館</span></figcaption></figure><figure><img alt="受胎告知、レオナルド・ダ・ヴィンチ" height="435" loading="lazy" src="../art/leoann.jpg" width="960"/><figcaption><b>受胎告知</b><span>レオナルド・ダ・ヴィンチ、1472年頃–76</span><span>フィレンツェ、ウフィツィ美術館</span></figcaption></figure><figure><img alt="聖体の論議、ラファエロ" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>聖体の論議</b><span>ラファエロ、1509–10</span><span>バチカン市国、署名の間</span></figcaption></figure><figure><img alt="受胎告知、フラ・アンジェリコ" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>受胎告知</b><span>フラ・アンジェリコ、1440年頃–45</span><span>フィレンツェ、サン・マルコ修道院</span></figcaption></figure><figure><img alt="最後の晩餐、レオナルド・ダ・ヴィンチ" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>最後の晩餐</b><span>レオナルド・ダ・ヴィンチ、1495年頃–98</span><span>ミラノ、サンタ・マリア・デッレ・グラツィエ教会</span></figcaption></figure><figure><img alt="牧場の聖母、ラファエロ" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>牧場の聖母</b><span>ラファエロ、1505–06</span><span>ウィーン、美術史美術館</span></figcaption></figure><figure><img alt="アダムの創造、ミケランジェロ" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>アダムの創造</b><span>ミケランジェロ、1512年頃</span><span>バチカン市国、システィーナ礼拝堂</span></figcaption></figure><figure><img alt="マニフィカトの聖母、サンドロ・ボッティチェリ" height="960" loading="lazy" src="../art/magnificat.jpg" width="960"/><figcaption><b>マニフィカトの聖母</b><span>サンドロ・ボッティチェリ、1483年頃</span><span>フィレンツェ、ウフィツィ美術館</span></figcaption></figure><figure><img alt="キリストの変容、ラファエロ" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>キリストの変容</b><span>ラファエロ、1516–20</span><span>バチカン市国、バチカン絵画館</span></figcaption></figure><figure><img alt="受胎告知、フラ・アンジェリコ" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>受胎告知</b><span>フラ・アンジェリコ、1426年頃</span><span>マドリード、プラド美術館</span></figcaption></figure><figure><img alt="ヘントの祭壇画、フーベルト・ファン・エイクとヤン・ファン・エイク" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>ヘントの祭壇画</b><span>フーベルト・ファン・エイクとヤン・ファン・エイク、1432</span><span>ヘント、聖バーフ大聖堂</span></figcaption></figure><figure><img alt="聖トマス・アクィナスの勝利、ベノッツォ・ゴッツォリ" height="1056" loading="lazy" src="../art/aquinas.jpg" width="960"/><figcaption><b>聖トマス・アクィナスの勝利</b><span>ベノッツォ・ゴッツォリ、1470年頃–75</span><span>パリ、ルーヴル美術館</span></figcaption></figure><figure><img alt="システィーナの聖母、ラファエロ" height="1316" loading="lazy" src="../art/sistine.jpg" width="960"/><figcaption><b>システィーナの聖母</b><span>ラファエロ、1512–13</span><span>ドレスデン、アルテ・マイスター絵画館</span></figcaption></figure><figure><img alt="ロス・ベネラブレスの無原罪の御宿り、バルトロメ・エステバン・ムリーリョ" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>ロス・ベネラブレスの無原罪の御宿り</b><span>バルトロメ・エステバン・ムリーリョ、1678年頃</span><span>マドリード、プラド美術館</span></figcaption></figure></div>
+</section>
+<nav aria-label="次へ" class="pager"><a class="pv" href="#media"><small>前へ</small><b>映画、音楽、アプリ</b></a><a class="ct" href="#contents">目次</a><span></span></nav></main>
+<style>
+.time{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.time li{display:grid;grid-template-columns:clamp(96px,16vw,180px) 1fr;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.time time{font:400 clamp(19px,2.6vw,26px)/1.2 var(--display);color:var(--gold)}
+.time small{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.time .tW small{background:var(--sage);padding:1px 6px;color:var(--ink)}.time .tT small{border-bottom:1px solid var(--ink);color:var(--ink)}
+.time b{display:block;font:400 21px/1.25 var(--serif);margin:3px 0}.time p{margin:0;font-size:15px;color:var(--soft);max-width:40em}
+.wvs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px 34px;margin-bottom:40px}
+.wv{border-top:1px solid var(--gold);padding-top:14px}
+.wv:first-child{background:var(--tint);padding:14px 16px;border:1px solid var(--gold)}
+.wv h3{font:400 27px/1.15 var(--display);color:var(--gold);margin-bottom:10px}
+.wv dl{margin:0}.wv dt{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+.wv dd{margin:2px 0 0;font:400 15.5px/1.5 var(--serif)}
+.ch{margin-top:14px;padding-top:10px;border-top:1px solid var(--rule)}.ch p{margin:0 0 8px;font-size:14px;color:var(--soft)}.ch b{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.back{margin:30px 0;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+</style>
+<main class="wrap view" data-view="history" id="history">
+<p class="num">第 III 部 · 学ぶ</p><h2 class="big">二千年、そしてそれ以前</h2>
+<p class="lede">教会は空白の世界に現れたのではありません。この年表は、教会の歩みを大宗教や世界観と並べて示し、カトリック信者が誇りに思えない章も含めています。年代は選んだもので、多くはおおよそです。</p>
+<ol class="time"><li class="tW"><time>紀元前1800年頃</time><div><small>世界の宗教</small><b>アブラハム</b><p>伝承によれば、神はアブラハムを呼び、彼と契約を結びます。ユダヤ教徒、キリスト教徒、イスラム教徒はみな彼を仰ぎ見ます。</p></div></li><li class="tW"><time>紀元前1500年頃</time><div><small>世界の宗教</small><b>ヴェーダ</b><p>ヒンドゥー教最古の聖典がインドで形づくられます。ヒンドゥー教には唯一の開祖がなく、何世紀もかけて育ちました。</p></div></li><li class="tW"><time>紀元前1250年頃</time><div><small>世界の宗教</small><b>モーセとシナイ</b><p>伝承によれば、エジプト脱出と律法の授与。ユダヤ教を決定づける出来事です。</p></div></li><li class="tW"><time>年代に議論あり</time><div><small>世界の宗教</small><b>ザラスシュトラ（ゾロアスター）</b><p>ゾロアスター教のペルシアの預言者。研究者による年代の推定は、紀元前1500年頃から600年頃まで幅があります。</p></div></li><li class="tW"><time>紀元前6〜5世紀</time><div><small>世界の宗教</small><b>師たちの世紀</b><p>中国の孔子（紀元前551〜479年）、伝承で道教の源とされる老子、インドのマハーヴィーラとジャイナ教、そして紀元前5世紀頃のゴータマ・シッダールタ、すなわちブッダ。</p></div></li><li class="tC"><time>紀元前6〜4年頃</time><div><small>教会</small><b>イエスの誕生</b><p>ヘロデ大王の時代、ベツレヘムで。キリスト者は彼を、人となられた神と告白します。</p></div></li><li class="tC"><time>紀元30〜33年頃</time><div><small>教会</small><b>十字架、復活、聖霊降臨</b><p>イエスはポンティオ・ピラトのもとで十字架につけられ、三日目に復活します。五十日後、聖霊が使徒たちに降り、教会はその使命を始めます。</p></div></li><li class="tC"><time>50〜100年頃</time><div><small>教会</small><b>新約聖書が書かれる</b><p>まずパウロの手紙、次いで福音書と残りの書。</p></div></li><li class="tC"><time>64〜67年頃</time><div><small>教会</small><b>ペトロとパウロ、ローマで死す</b><p>二人ともネロのもとで殉教します。正確な年は不明です。</p></div></li><li class="tC"><time>313</time><div><small>教会</small><b>ミラノ勅令</b><p>コンスタンティヌスとリキニウスがキリスト者に寛容を認めます。キリスト教を帝国の国教にしたわけではありません。</p></div></li><li class="tC"><time>325</time><div><small>教会</small><b>ニケア公会議</b><p>最初の公会議は、キリストをまことの神、「父と一体」と告白します。</p></div></li><li class="tC"><time>381</time><div><small>教会</small><b>コンスタンチノープル公会議</b><p>聖霊の神性を告白し、今もミサで唱えられる信条を完成させます。</p></div></li><li class="tC"><time>393 · 397</time><div><small>教会</small><b>聖書の目録が示される</b><p>ヒッポとカルタゴの教会会議が、聖書として受け入れられた書を列挙します。同様の目録は382年のローマ教会会議とも結びつけられています。聖ヒエロニムスがそれをラテン語に訳します。</p></div></li><li class="tC"><time>431 · 451</time><div><small>教会</small><b>エフェソとカルケドン</b><p>マリアは神の母と呼ばれ、キリストは神性と人性という二つの本性における一つの位格と告白されます。</p></div></li><li class="tC"><time>530年頃</time><div><small>教会</small><b>聖ベネディクトの戒律</b><p>修道院がヨーロッパの学校、農場、図書館となります。</p></div></li><li class="tW"><time>622</time><div><small>世界の宗教</small><b>イスラム教</b><p>ムハンマド（570年頃〜632年）がメッカを離れてメディナへ。イスラム暦はこの出来事から数えられます。</p></div></li><li class="tT"><time>1054</time><div><small>つらい章</small><b>東西の分かれ</b><p>ローマとコンスタンチノープルの断絶の、慣例上の年。実際には分離は何世紀もかけて進みました。1965年、教皇パウロ六世と総主教アテナゴラスは相互の破門を取り消しましたが、完全な交わりはまだ回復していません。</p></div></li><li class="tT"><time>1095–1291</time><div><small>つらい章</small><b>十字軍</b><p>ウルバヌス二世の呼びかけからアッコ陥落までの、聖地への大規模な武装遠征。動機は入り混じり、実際にはしばしば残虐でした。ユダヤ教徒、イスラム教徒、東方のキリスト者にとって痛ましい遺産です。</p></div></li><li class="tC"><time>1209年頃 · 1216年</time><div><small>教会</small><b>フランシスコとドミニコ</b><p>フランシスコの兄弟会が教皇の口頭の認可を受け、説教者修道会（ドミニコ会）が認可されます。両者は清貧と説教によって教会を刷新します。</p></div></li><li class="tC"><time>1265–74</time><div><small>教会</small><b>『神学大全』</b><p>聖トマス・アクィナスが信仰と理性をともに説き明かします。彼の死により未完のまま残されました。</p></div></li><li class="tW"><time>1469</time><div><small>世界の宗教</small><b>シク教</b><p>グル・ナーナクがパンジャーブに生まれ、唯一の神への信愛を教えます。</p></div></li><li class="tT"><time>1517</time><div><small>つらい章</small><b>宗教改革</b><p>マルティン・ルターの抗議が、プロテスタント諸共同体を生む分裂の始まりとなります。イングランドのローマとの断絶は1534年に正式なものとなります。</p></div></li><li class="tC"><time>1545–63</time><div><small>教会</small><b>トリエント公会議</b><p>聖書、恩恵、秘跡についての教理を明確にし、聖職者を改革します。</p></div></li><li class="tT"><time>1633</time><div><small>つらい章</small><b>ガリレオ</b><p>ガリレオは、地球が動くと教えたために断罪されます。1992年、聖ヨハネ・パウロ二世は、この件の扱いに重大な誤りがあったこと、とりわけ科学の問題と信仰の事柄を区別できなかったことを認めました。</p></div></li><li class="tW"><time>18〜19世紀</time><div><small>世界の宗教</small><b>啓蒙主義と近代の無神論</b><p>理性が啓示に対立させられ、フォイエルバッハ、マルクス、ニーチェらの思想家は、神は人間の投影だと論じます。</p></div></li><li class="tW"><time>1863</time><div><small>世界の宗教</small><b>バハイ教</b><p>バハオラがバグダードで自らの使命を告げます。</p></div></li><li class="tC"><time>1869–70</time><div><small>教会</small><b>第一バチカン公会議</b><p>信仰と理性について教え、教皇の不可謬性を定義します。これは信仰と道徳に関する荘厳な定義だけに及び、教皇の語るすべてに及ぶものではありません。1870年に中断。</p></div></li><li class="tC"><time>1962–65</time><div><small>教会</small><b>第二バチカン公会議</b><p>カトリック教会が認める第21回公会議。教会、聖書、典礼、信教の自由、他の諸宗教についての十六の文書。</p></div></li><li class="tC"><time>1992</time><div><small>教会</small><b>カトリック教会のカテキズム</b><p>聖ヨハネ・パウロ二世が、四世紀ぶりとなる普遍的なカテキズムを公布します。</p></div></li><li class="tT"><time>2000</time><div><small>つらい章</small><b>ゆるしを願う日</b><p>大聖年の3月12日、聖ヨハネ・パウロ二世は、歴史を通じて教会の子らが犯した罪について、教会を代表して公に神のゆるしを願いました。</p></div></li><li class="tT"><time>2002年以降</time><div><small>つらい章</small><b>虐待の危機</b><p>聖職者による未成年者への性的虐待とその隠蔽が、世界中で明るみに出ます。深い傷であり、今なお向き合い続けています。</p></div></li><li class="tC"><time>2025</time><div><small>教会</small><b>教皇レオ十四世</b><p>2025年5月8日に選出。今日の聖ペトロの後継者です。</p></div></li></ol>
+
+<nav aria-label="次へ" class="pager"><a class="pv" href="#doctors"><small>前へ</small><b>教会博士</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#thebody"><small>次へ</small><b>からだは何のためにあるのか</b></a></nav></main><main class="wrap view" data-view="worldviews" id="worldviews">
+<p class="num">第 I 部 · 驚き</p><h2 class="big">世界観はどう違うか</h2>
+<p class="lede">宗教的であれそうでなかれ、どの世界観も同じ六つの問いに答えます。究極の実在とは何か、人間とは何か、何が損なわれたのか、それはどう正されるのか、死後に何があるのか、そしてイエスとは誰か。以下では、それぞれの伝統を、その信奉者自身が認めるであろう形で要約しています。どれも一枚のカードでは示しきれないほど多様ですから、彼ら自身のことばでも読んでみてください。</p>
+<div class="wvs"><article class="wv"><h3>カトリック</h3><dl><dt>神、または究極の実在</dt><dd>三つの位格における唯一の神：父と子と聖霊。愛である創造主。</dd><dt>人間</dt><dd>神にかたどって、からだと魂をもって、神との交わりのために造られた。</dd><dt>何が損なわれたのか</dt><dd>罪。その交わりの断絶であり、わたしたちだけでは修復できません。</dd><dt>その癒やし</dt><dd>恩恵。神はイエスにおいて人となり、死んで復活されました。これは信仰と秘跡のうちに受け取られ、愛のうちに生きられます。</dd><dt>死後</dt><dd>審判。天国、そこへ向かう途上である人々が受ける清め、または地獄。からだの復活。</dd><dt>イエス</dt><dd>まことの神、まことの人、唯一の救い主。</dd></dl><div class="ch"><p><b>このページで用いる物差し</b>他の項目は、まずそれぞれ自身のことばで説明し、次に、教会がそれについて教えることに照らして述べます。</p></div></article><article class="wv"><h3>東方正教会</h3><dl><dt>神、または究極の実在</dt><dd>ニケア信条にあるとおりの三位一体。</dd><dt>人間</dt><dd>神にかたどって造られ、神のいのちにあずかるよう召されている（テオーシス、神化）。</dd><dt>何が損なわれたのか</dt><dd>罪と死。</dd><dt>その癒やし</dt><dd>キリストの死と復活。秘跡（聖なる機密）と祈りのうちに生きられます。</dd><dt>死後</dt><dd>審判、天国または地獄、からだの復活。</dd><dt>イエス</dt><dd>まことの神、まことの人、救い主。</dd></dl><div class="ch"><p><b>教会が認めること</b>使徒継承、司祭職、まことの秘跡、とりわけ聖体。きわめて近いきずな。</p><p><b>異なる点</b>ローマの司教の役割。完全な交わりは1054年頃から途絶えており、祈りと対話を通して求められています。</p></div></article><article class="wv"><h3>プロテスタント</h3><dl><dt>神、または究極の実在</dt><dd>ニケア信条にあるとおりの三位一体。</dd><dt>人間</dt><dd>神にかたどって造られ、堕落し、しかし愛されている。</dd><dt>何が損なわれたのか</dt><dd>罪がわたしたちを神から引き離す。</dd><dt>その癒やし</dt><dd>キリストの死と復活を、信仰によって受け取る。聖書が最終的な権威。非常に幅広い諸教会の家族です。</dd><dt>死後</dt><dd>天国または地獄。からだの復活。</dd><dt>イエス</dt><dd>まことの神、まことの人、救い主。</dd></dl><div class="ch"><p><b>教会が認めること</b>洗礼が彼らをキリストに結びます。聖書、信仰、希望、愛、聖霊のたまものが真に存在しています。</p><p><b>異なる点</b>権威と教会、秘跡の数と意味、叙階、聖体の充満。</p></div></article><article class="wv"><h3>ユダヤ教</h3><dl><dt>神、または究極の実在</dt><dd>万物の創造主である唯一の神。イスラエルと契約を結ばれた。</dd><dt>人間</dt><dd>神にかたどって造られ、自由で責任ある存在。</dd><dt>何が損なわれたのか</dt><dd>神とその掟から離れること。</dd><dt>その癒やし</dt><dd>トーラーへの忠実、悔い改め、祈り、正義といつくしみの行い。</dd><dt>死後</dt><dd>考えはさまざま。多くは来たるべき世と死者の復活を認めます。</dd><dt>イエス</dt><dd>メシアではなく、神でもない。</dd></dl><div class="ch"><p><b>教会が認めること</b>教会はユダヤの民を通して旧約聖書を受け取りました。イスラエルへの神のたまものと招きは取り消されません。反ユダヤ主義は退けられます。</p><p><b>異なる点</b>教会はイエスを、神の計画が満ちあふれるに至るメシアと告白します。</p></div></article><article class="wv"><h3>イスラム教</h3><dl><dt>神、または究極の実在</dt><dd>唯一の神（アッラー）。絶対的に唯一で、慈悲深く全能。</dd><dt>人間</dt><dd>地上における神のしもべであり代理者。受け継いだ罪なしに生まれる。</dd><dt>何が損なわれたのか</dt><dd>神を忘れ、神に背くこと。</dd><dt>その癒やし</dt><dd>神への服従：五行と、ムハンマドに啓示されたクルアーンの導き。</dd><dt>死後</dt><dd>審判。楽園または地獄。</dd><dt>イエス</dt><dd>イーサー。おとめマリアから生まれた偉大な預言者。神の子ではなく、多数派の見解では十字架につけられていない。</dd></dl><div class="ch"><p><b>教会が認めること</b>唯一の創造主への礼拝、イエスとマリアへの崇敬、審判への待望、祈り、施し、断食。</p><p><b>異なる点</b>イエスは神の子であり、唯一の救い主。神は三位一体。</p></div></article><article class="wv"><h3>ヒンドゥー教</h3><dl><dt>神、または究極の実在</dt><dd>きわめて多様。一つの究極の実在（ブラフマン）が多くの姿で礼拝されます。一つの人格神に帰依する伝統もあります。</dd><dt>人間</dt><dd>多くの生を経めぐる永遠の自己（アートマン）。</dd><dt>何が損なわれたのか</dt><dd>自らの真の本性についての無知。業（カルマ）がわたしたちを輪廻に縛りつける。</dd><dt>その癒やし</dt><dd>知識、信愛、無私の行為の道。解脱（モークシャ）へと導く。</dd><dt>死後</dt><dd>解脱に至るまでの転生。</dd><dt>イエス</dt><dd>しばしば聖なる師、あるいは神的なものの現れとして敬われる。</dd></dl><div class="ch"><p><b>教会が認めること</b>神的な神秘の観想、そして苦行・瞑想・愛に満ちた信愛による解脱の探求。</p><p><b>異なる点</b>キリストは道であり、真理であり、いのちであって、いくつかある啓示の一つではありません。</p></div></article><article class="wv"><h3>仏教</h3><dl><dt>神、または究極の実在</dt><dd>中心に創造神はなく、その問いは脇に置かれます。伝統によって異なります。</dd><dt>人間</dt><dd>恒常的な自己はなく、移り変わる状態の流れがある。</dd><dt>何が損なわれたのか</dt><dd>苦。それは渇愛と執着から生じる。</dd><dt>その癒やし</dt><dd>八正道。悟り（涅槃）へと導く。</dd><dt>死後</dt><dd>涅槃に至るまでの転生。</dd><dt>イエス</dt><dd>賢明な師として多くの人に尊敬される。教えの中での役割はない。</dd></dl><div class="ch"><p><b>教会が認めること</b>移り変わるこの世がわたしたちを満たしえないという認識と、解脱への真剣な探求。</p><p><b>異なる点</b>救いは人格的な神からのたまものであり、キリストにおいて与えられます。</p></div></article><article class="wv"><h3>シク教</h3><dl><dt>神、または究極の実在</dt><dd>唯一の神。形なく永遠。</dd><dt>人間</dt><dd>神と一つになることができる。</dd><dt>何が損なわれたのか</dt><dd>自己中心。それが神をわたしたちから隠す。</dd><dt>その癒やし</dt><dd>神の名を心にとどめること、誠実な労働、分かち合いと奉仕、グルたちの教えに従うこと。</dd><dt>死後</dt><dd>神との合一に至るまでの転生。</dd><dt>イエス</dt><dd>尊敬される。教えの中での役割はない。</dd></dl><div class="ch"><p><b>教会が認めること</b>唯一の神への信愛と、他者への惜しみない奉仕。</p><p><b>異なる点</b>神は御子イエス・キリストにおいて決定的に語られました。</p></div></article><article class="wv"><h3>無神論と世俗的ヒューマニズム</h3><dl><dt>神、または究極の実在</dt><dd>神はいない。自然がすべてである。</dd><dt>人間</dt><dd>進化の産物。尊厳は理性と共感に基づく。</dd><dt>何が損なわれたのか</dt><dd>無知、苦しみ、不正。</dd><dt>その癒やし</dt><dd>科学、理性、人間の連帯。</dd><dt>死後</dt><dd>死は人の終わりである。</dd><dt>イエス</dt><dd>歴史上の人物。多くの人にとっては道徳の教師。</dd></dl><div class="ch"><p><b>教会が認めること</b>教会は無神論を真剣に受けとめ、それが人間の自由への願いから、あるいは信者の過ちから生じうることを認めます。</p><p><b>異なる点</b>神への望みは人の心に書き込まれています。神なしには、人間の尊厳はその土台を失います。</p></div></article><article class="wv"><h3>不可知論</h3><dl><dt>神、または究極の実在</dt><dd>神が存在するかどうかはわからない。おそらく知りえない。</dd><dt>人間</dt><dd>見解はさまざま。</dd><dt>何が損なわれたのか</dt><dd>見解はさまざま。</dd><dt>その癒やし</dt><dd>誠実な判断の保留。確かさなしによく生きること。</dd><dt>死後</dt><dd>わからない。</dd><dt>イエス</dt><dd>見解はさまざま。</dd></dl><div class="ch"><p><b>教会が認めること</b>知っているふりをしない人の誠実さ。</p><p><b>異なる点</b>すべての人は真理を探し続けるよう召されており、神は知られうる方です。探求は肩をすくめて終わるべきではありません。</p></div></article><article class="wv"><h3>スピリチュアルだが宗教的ではない</h3><dl><dt>神、または究極の実在</dt><dd>さまざま：宇宙的なエネルギー、宇宙そのもの、あるいは内なる神性。</dd><dt>人間</dt><dd>個人的な旅の途上にある霊的な存在。</dd><dt>何が損なわれたのか</dt><dd>真の自己、あるいは全体とのつながりの喪失。</dd><dt>その癒やし</dt><dd>自己発見、瞑想、多くの伝統から選び取った実践。</dd><dt>死後</dt><dd>しばしば生まれ変わり、または源への回帰。</dd><dt>イエス</dt><dd>数ある悟りを得た師の一人。</dd></dl><div class="ch"><p><b>教会が認めること</b>意味、沈黙、超越へのほんものの渇き。</p><p><b>異なる点</b>神は人格的な方であり、語られ、わたしたちのもとに来られます。わたしたちは見いだすというより、見いだされるのです。</p></div></article></div>
+<div class="three"><div><h3>これらすべてについて教会が保つ立場</h3><p>教会は他の宗教の中にある真実で聖なるものを何一つ退けず、同時に、キリストを真理の充満として告げ知らせます。その両方を同時に。</p></div>
+<div><h3>キリストを一度も知らなかった人々</h3><p>自分の落ち度によらずにキリストとその教会を知らないが、誠実に神を求め、良心に従う人々は、つねにキリストを通して、救われることができます。</p></div>
+<div><h3>自由</h3><p>すべての人には信教の自由への権利と、真理を探し求める義務があります。強いられた信仰は信仰ではありません。</p></div></div>
+
+<nav aria-label="次へ" class="pager"><a class="pv" href="#fiveways"><small>前へ</small><b>五つの道、そして心</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#start"><small>次へ</small><b>あなたはどこから出発しますか</b></a></nav></main><main class="wrap view" data-view="media" id="media">
+<p class="num">第 V 部 · 観る・聴く</p><h2 class="big">映画、音楽、アプリ、そして声</h2>
+<p class="lede">スマートフォン、画面、ヘッドホンに入れておきたいものを、一か所に。</p>
+<p class="roomnav"><a href="#apps">アプリ</a><a href="#films">映画とドラマ</a><a href="#music">音楽</a><a href="#podcasts">ポッドキャスト</a><a href="#follow">フォローしたい人</a></p>
+<section class="msec" id="apps"><h3 class="grp">アプリ</h3><p class="note">まず一つから。祈りには Hallow、聖書には Ascension。</p><div class="list"><a class="r" href="https://hallow.app.link/Bh9px8hHl1b"><span class="k">祈り</span><span class="n">Hallow</span><span class="d">導きつきの祈り、ロザリオ、眠りのための黙想、毎日の福音の黙想。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://link.ascension-app.com/JLwnGim42Ab"><span class="k">聖書とカテキズム</span><span class="n">Ascension</span><span class="d">聖書とカテキズムを並べ、それを解説するポッドキャストとともに。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://app.formed.org/app/collections/116436"><span class="k">映画と講座</span><span class="n">Formed</span><span class="d">カトリックの映画、講話、講座をオンデマンドで。多くの小教区で無料で利用できます。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://pray-as-you-go.org"><span class="k">毎日の祈り<i>追加</i></span><span class="n">Pray As You Go</span><span class="d">音楽、聖書、沈黙による一日およそ十二分。イエズス会の制作。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://universalis.com"><span class="k">教会の祈り（時課の典礼）<i>追加</i></span><span class="n">Universalis</span><span class="d">教会の毎日の祈りとミサの朗読を、スマートフォンで。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youcat.org"><span class="k">カテキズム<i>追加</i></span><span class="n">YOUCAT</span><span class="d">若者のために説明された信仰。毎日のアプリつき。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.magisterium.com"><span class="k">質問<i>追加</i></span><span class="n">Magisterium AI</span><span class="d">教会文書に基づく、出典つきの答え。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://get.theapp.co/b170"><span class="k">聖書<i>広くキリスト教</i></span><span class="n">Street Light</span><span class="d">ラップと音楽で伝える聖書。</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="films"><h3 class="grp">映画とドラマ</h3><p class="note">映画に「レンタルまたは配信」とある場合は、ふだんお使いのサービスで探してください。このサイトは公式の情報源にのみリンクしています。</p><div class="list"><div class="r"><span class="k">映画（1943年）<i>レンタルまたは配信</i></span><span class="n">聖処女（The Song of Bernadette）</span><span class="d">聖母を見て、それを決して否まなかったルルドの少女。</span></div><div class="r"><span class="k">映画（2004年）<i>レンタルまたは配信</i></span><span class="n">パッション</span><span class="d">イエスの生涯の最後の十二時間。非常に生々しい描写があります。</span></div><div class="r"><span class="k">映画（2020年）<i>レンタルまたは配信</i></span><span class="n">ファティマ（Fatima）</span><span class="d">三人の羊飼いの子どもと、一九一七年ポルトガルでの出現。</span></div><div class="r"><span class="k">映画（2025年）<i>レンタルまたは配信</i></span><span class="n">Carlo Acutis: Roadmap to Reality</span><span class="d">最初のミレニアル世代の聖人、聖体への愛、そしてデジタル時代を歩む道。</span></div><a class="r" href="https://www.miracolieucaristici.org/gp/Liste/list.html"><span class="k">展覧会</span><span class="n">世界の聖体の奇跡</span><span class="d">聖カルロ・アクティスが作った展覧会。奇跡ごとに、国ごとに。</span><span aria-hidden="true" class="go">→</span></a><div class="r"><span class="k">他の言語</span><span class="d"><a href="https://www.miracolieucaristici.org/nd/Liste/list.html" lang="nl" hreflang="nl">Nederlands</a> · <a href="https://www.miracolieucaristici.org/es/Liste/list.html" lang="es" hreflang="es">Español</a> · <a href="https://www.miracolieucaristici.org/fr/Liste/list.html" lang="fr" hreflang="fr">Français</a> · <a href="https://www.miracolieucaristici.org/de/Liste/list.html" lang="de" hreflang="de">Deutsch</a> · <a href="https://www.miracolieucaristici.org/it/Liste/list.html" lang="it" hreflang="it">Italiano</a> · <a href="https://www.miracolieucaristici.org/pr/Liste/list.html" lang="pt" hreflang="pt">Português</a> · <a href="https://www.miracolieucaristici.org/pl/Liste/list.html" lang="pl" hreflang="pl">Polski</a> · <a href="https://www.miracolieucaristici.org/cn/Liste/list.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> · <a href="https://www.miracolieucaristici.org/gp/Liste/list.html" lang="ja" hreflang="ja">日本語</a> · <a href="https://www.miracolieucaristici.org/ar/Liste/list.html" lang="ar" hreflang="ar">العربية</a></span></div><a class="r" href="https://watch.thechosen.tv/"><span class="k">ドラマシリーズ<i>広くキリスト教</i></span><span class="n">The Chosen（選ばれし者）</span><span class="d">イエスに呼ばれた人々の目を通して描くイエスの生涯。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/qJXmdY4lVR0"><span class="k">映画（2019年）</span><span class="n">名もなき生涯（A Hidden Life）</span><span class="d">ヒトラーへの忠誠の誓いを拒んだオーストリアの農夫、福者フランツ・イェーガーシュテッター。公式予告編。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/LhIfV67Fnc8"><span class="k">映画（1965年）</span><span class="n">サウンド・オブ・ミュージック</span><span class="d">召命、家族、勇気。その中心に修道院があります。YouTube ムービーで。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/j2KDj7qxnds"><span class="k">映画（2014年）<i>広くキリスト教</i></span><span class="n">神は死んだのか（God's Not Dead）</span><span class="d">一人の学生が、哲学の授業で神への信仰を弁護します。公式予告編。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/eQm6xJ9W-aM"><span class="k">映画（2017年）<i>広くキリスト教</i></span><span class="n">The Case for Christ（キリストは実在したか）</span><span class="d">懐疑的な新聞記者が、復活の反証に乗り出します。</span><span aria-hidden="true" class="go">→</span></a><div class="r"><span class="k">映画（2019年）<i>レンタルまたは配信</i></span><span class="n">グレース・オブ・ゴッド 告発の時</span><span class="d">リヨンでの聖職者による虐待の被害者たちが正義を求めるフランスのドラマ。重い作品で、入門者向けのリストには珍しいものです。</span></div></div></section>
+<section class="msec" id="music"><h3 class="grp">音楽</h3><p class="note">Christ Embraced による二つのプレイリスト。</p><div class="list"><a class="r" href="https://open.spotify.com/playlist/6ArbX1KUm3ecS5PNJbC7Qj"><span class="k">プレイリスト</span><span class="n">カトリック音楽</span><span class="d">祈りと賛美のためのカトリック音楽の Spotify プレイリスト。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/playlist/3CZtfPXQ3ZZLlKCVvfFG5Y"><span class="k">プレイリスト<i>広くキリスト教</i></span><span class="n">現代のキリスト教音楽</span><span class="d">キリスト教世界各地の現代の賛美の歌。</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="podcasts"><h3 class="grp">ポッドキャスト</h3><p class="note">通勤の道で、台所で、静かなひとときに。</p><div class="list"><a class="r" href="https://open.spotify.com/show/4Pppt42NPK2XzKwNIoW7BR"><span class="k">毎日</span><span class="n">一年で読む聖書</span><span class="d">Mike Schmitz 神父とともに、聖書全体を三百六十五回の短いエピソードで。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://ascensionpress.com"><span class="k">毎日<i>追加</i></span><span class="n">一年で読むカテキズム</span><span class="d">カテキズム全体の朗読と解説。Ascension か、お使いのポッドキャストアプリで。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/show/4audpwYFJYOGvS5fdXU0Kn"><span class="k">書籍</span><span class="n">Catholic Classics</span><span class="d">偉大な霊的著作の朗読と解説。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU"><span class="k">愛とからだ</span><span class="n">からだの神学ポッドキャスト</span><span class="d">その教えを、一話ずつ、ゆっくりとひもときます。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.abidingtogetherpodcast.com"><span class="k">いやし<i>追加</i></span><span class="n">Abiding Together</span><span class="d">Miriam James Heidland 修道女、Michelle Benzinger、Heather Khym が、いやしと神との友情について語ります。</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="follow"><h3 class="grp">フォローしたい人</h3><p class="note">オンラインで耳を傾ける価値のある教師たち。ここに挙げたからといって、各人の発言すべてに同意するという意味ではありません。そして、どんな画面も小教区の代わりにはなりません。</p><div class="list"><a class="r" href="https://www.youtube.com/@AscensionPresents"><span class="k">司祭 · YouTube</span><span class="n">Mike Schmitz 神父</span><span class="d">温かく、テンポよく、明快。Ascension Presents チャンネルと Instagram で。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BishopBarron"><span class="k">司教 · YouTube<i>追加</i></span><span class="n">Robert Barron 司教</span><span class="d">Word on Fire の創設者による、信仰、哲学、映画、文化。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BreakingInTheHabit"><span class="k">修道士 · YouTube<i>追加</i></span><span class="n">Casey Cole 神父（フランシスコ会）</span><span class="d">Breaking In The Habit：フランシスコ会士がユーモアを交えてカトリック生活を説明します。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BrianHoldsworth"><span class="k">信徒 · YouTube<i>追加</i></span><span class="n">Brian Holdsworth</span><span class="d">回心者が、なぜ信じるのかを思慮深く語るエッセイ。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@ThomisticInstitute"><span class="k">ドミニコ会 · YouTube<i>追加</i></span><span class="n">The Thomistic Institute</span><span class="d">Aquinas 101：五つの道を含む、聖トマスについての短いアニメーション講座。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@pintswithaquinas"><span class="k">信徒 · YouTube<i>追加</i></span><span class="n">Matt Fradd</span><span class="d">Pints With Aquinas：神学とキリスト者の生活についての長い対話。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.instagram.com/father_david_michael"><span class="k">司祭 · Instagram<i>追加</i></span><span class="n">David Michael Moses 神父</span><span class="d">ごくふつうの司祭の生活を見せてくれる、テキサスの若い小教区司祭。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.abidingtogetherpodcast.com"><span class="k">修道女 · ポッドキャスト<i>追加</i></span><span class="n">Miriam James Heidland 修道女（SOLT）</span><span class="d">いやしについて語り、執筆しています。Abiding Together の共同ホスト。</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<nav aria-label="次へ" class="pager"><a class="pv" href="#monastery"><small>前へ</small><b>修道院に滞在する</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#library"><small>次へ</small><b>図書館</b></a></nav></main><main class="wrap view" data-view="healed" id="healed">
+<p class="num">第 IV 部 · 祈り、生きる</p><h2 class="big">キリストによるいやし</h2>
+<p class="lede">人はふつう、論証だけで信仰にたどり着くわけではありません。何かを抱えてやって来ます。悲しみ、恥、誰かに負わされた傷、自分がしてしまって取り消せないこと。福音書は、イエスが多くの時間をまさにそのような人々とともに過ごされたことを伝えています。</p>
+<div class="two"><figure class="fig"><img alt="キリストの変容、ラファエロ" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>キリストの変容</b><span>ラファエロ、1516–20</span><span>バチカン市国、バチカン絵画館</span></figcaption><p class="aside">絵の下半分を見てください。父親が苦しむ息子を連れて来ましたが、誰も助けられません。上には栄光、下には困窮。そしてキリストはそこへ降りて来られます。</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>キリストは人の全体をいやす</h3><p>キリストは病人をいやし、苦しみに心を動かされました。そのいやしは、からだよりもさらに深く及びます。罪からの自由と、回復された神との友情です。</p></div>
+<div><h3>二つのいやしの秘跡</h3><p>教会は二つを挙げます。ゆるしの秘跡において、キリストはゆるし、和解させます。病者の塗油において、重い病にある人を力づけます。</p></div>
+<div><h3>受けるゆるし、与えるゆるし</h3><p>ゆるされること、そして少しずつゆるすことを学ぶことは、ほかの何も届かないところをいやすことがあります。それは道のりであって、一瞬で済むことはまれです。</p></div>
+</div></div>
+<div class="three">
+<div><h3>いやしを祈り求める</h3><p>教会はそれを勧めています。自分のために、また他の人のために、信頼をもって、結果は神のみ手にゆだねて。</p></div>
+<div><h3>いやしは保証されていない</h3><p>どれほど熱心な祈りも、必ず回復をもたらすわけではありません。カテキズムははっきりそう述べていますし、聖パウロ自身もいやされませんでした。</p></div>
+<div><h3>病が続くのは信仰が弱いからではない</h3><p>あなたがまだ苦しんでいるのは信じ方が足りなかったからだ、などと誰も言うべきではありません。教会はそのようなことを教えていません。</p></div>
+<div><h3>医療と心理療法は必要なまま</h3><p>祈りは治療の代わりにはなりません。医師にかかり、セラピストにかかってください。恩恵はふつうのケアとともに働き、決してそれに逆らいません。</p></div>
+<div><h3>苦しみは意味を帯びうる</h3><p>苦しみはそれ自体では善いものではありません。十字架上のキリストに結ばれるとき、それは無駄になる必要はなく、他者への愛となることができます。</p></div>
+<div><h3>ひとりで抱える必要はない</h3><p>司祭、霊的指導者、信頼できる友人、小教区。キリストによるいやしは、ほとんどいつも人を通して起こります。</p></div>
+</div>
+<p class="num" style="margin-top:44px">どこから始めるか</p>
+<ol class="steps">
+<li><a href="https://youtu.be/euOy4JuzC3Y"><i>1</i><b>イエスのまなざしの中でのいやし</b><span>Mike Schmitz 神父と Miriam James Heidland 修道女が、ありのままのあなたをキリストに見つめていただくことについて語ります。</span></a></li>
+<li><a href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><i>2</i><b>ゆるしの秘跡を受ける</b><span>カトリック信者であれば。まだそうでない場合も、司祭にただ話を聞いてもらうことはできます。</span></a></li>
+<li><a href="https://www.abidingtogetherpodcast.com"><i>3</i><b>Abiding Together</b><span>いやしと神との友情についてのポッドキャスト。ホストは Miriam 修道女、Michelle Benzinger、Heather Khym。</span></a></li>
+</ol>
+
+<nav aria-label="次へ" class="pager"><a class="pv" href="#hearts"><small>前へ</small><b>聖家族と三つのみ心</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#wellbeing"><small>次へ</small><b>健康と心身の健やかさ</b></a></nav></main><main class="wrap view" data-view="visiting" id="visiting">
+<p class="num">第 II 部 · 始める</p><h2 class="big">教会を訪ねる</h2>
+<p class="lede">カトリックである必要も、何かを信じている必要も、どうすればよいか知っている必要もありません。教会はすべての人に開かれています。訪れる人に求められるのは、静かな敬意だけです。このページのほかの内容はすべて、不意を突かれないための説明です。</p>
+<div class="two"><figure class="fig"><img alt="鍵の授与、ピエトロ・ペルジーノ" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>鍵の授与</b><span>ピエトロ・ペルジーノ、1481年頃–82</span><span>バチカン市国、システィーナ礼拝堂</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>行く前に</h3><p>ミサの時間を調べ、十分前に着き、携帯電話を消音にしましょう。迎えてくれる人にとって大切な場にふさわしい服装で。きちんとして控えめであれば十分です。</p></div>
+<div><h3>どこに座るか</h3><p>どこでも。後ろの席で大丈夫です。誰もあなたが誰なのか尋ねませんし、気にもしません。</p></div>
+<div><h3>あなたに求められること</h3><p>静けさと小さな声。周りの人に合わせても、ずっと座っていてもかまいません。心にもない信仰のしぐさは、決してしないでください。</p></div>
+</div></div>
+<p class="num" style="margin-top:40px">何を目にするか、それが何を意味するか</p>
+<ol class="time">
+<li><time>聖水盤</time><div><small>入口で</small><b>聖水と十字架のしるし</b><p>カトリック信者は指を浸して十字を切り、自分の洗礼を思い起こします。訪問者はしてもよく、しなくてもかまいません。</p></div></li>
+<li><time>ランプ</time><div><small>祭壇の近く</small><b>聖櫃に向かって片ひざをつく</b><p>金色の箱のそばに赤いランプがともっています。それが聖櫃で、聖体が納められています。カトリック信者は片ひざをついて、そこにおられるキリストを礼拝します。おじぎをしても、何もしなくてもかまいません。</p></div></li>
+<li><time>立つ</time><div><small>ミサの間</small><b>立つ、座る、ひざまずく</b><p>開祭、福音、信仰宣言のときは立ち、朗読と説教のときは座り、中心となる祈りの間はひざまずきます（国によっては立ったままです）。よければ一緒に、あるいは座ったままで。</p></div></li>
+<li><time>平和</time><div><small>聖体拝領の前</small><b>平和のあいさつ</b><p>近くの人のほうを向き、会釈や握手をして「主の平和」と言います。会釈を返すだけで十分です。</p></div></li>
+<li><time>聖体拝領</time><div><small>ミサの中心</small><b>カトリックでなければ、席にとどまってください</b><p>聖体を受けることはカトリック教会との完全な交わりを表すので、訪問者は拝領しません。席にとどまるか、その習慣のあるところでは、腕を胸の前で交差させて進み出て祝福を受けます。誰も変だとは思いません。</p></div></li>
+<li><time>献金かご</time><div><small>コレクション</small><b>献金は任意です</b><p>気兼ねなく、そのまま隣へ回してください。</p></div></li>
+</ol>
+<div class="three">
+<div><h3>ミサ以外の時間に訪ねる</h3><p>中に入り、座り、眺め、ろうそくをともしましょう。典礼が行われているときは脇にとどまり、写真を撮る前には尋ねてください。</p></div>
+<div><h3>あなたには当てはまらない決まり</h3><p>主日のミサにあずかる義務と、聖体拝領前一時間の断食は、カトリック信者を拘束するものです。訪問者はどちらも負いません。</p></div>
+<div><h3>そのあとで</h3><p>話したければ、入口で司祭に、今日が初めてだったと伝えてください。来てくれたことを喜んでくれるでしょう。</p></div>
+</div>
+<p class="back"><a href="https://masstimes.org/">お近くのミサを探す →</a></p>
+<nav aria-label="次へ" class="pager"><a class="pv" href="#start"><small>前へ</small><b>あなたはどこから出発しますか</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#become"><small>次へ</small><b>カトリックになる</b></a></nav></main><main class="wrap view" data-view="monastery" id="monastery">
+<p class="num">第 IV 部 · 祈り、生きる</p><h2 class="big">修道院に滞在する</h2>
+<p class="lede">修道院は十五世紀にわたり、見知らぬ人のための部屋を保ってきました。聖ベネディクトの戒律は、すべての客をキリストを迎えるように迎えよと修道士に命じています。多くの大修道院は今もそうしており、そこでの数日は、棚いっぱいの本よりも多く祈りについて教えてくれることがあります。</p>
+<div class="two"><figure class="fig"><img alt="受胎告知、フラ・アンジェリコ" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>受胎告知</b><span>フラ・アンジェリコ、1440年頃–45</span><span>フィレンツェ、サン・マルコ修道院</span></figcaption><p class="aside">フラ・アンジェリコはこれを、自分の修道院の階段の上に描きました。兄弟たちは自室へ向かうたびにその前を通ったのです。</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>誰が行けるか</h3><p>多くの修道院は、どの信仰の人も、信仰をもたない人も客として迎えますが、方針は修道院ごとに異なります。手紙を書いて尋ねてください。</p></div>
+<div><h3>手配のしかた</h3><p>ゲストハウス（黙想の家）のある修道院を探し、接客係の修道士に手紙を書き、早めに予約しましょう。初めてなら二、三泊がよいでしょう。</p></div>
+<div><h3>費用について</h3><p>ふつうは、部屋と食事に対する控えめな目安の献金です。予約の際に尋ねてください。</p></div>
+</div></div>
+<p class="num" style="margin-top:40px">修道院の一日のかたち</p>
+<ol class="time"><li><time>読書課（Vigils）</time><div><small>夜、または夜明け前</small><p>世が眠っている間の詩編と朗読。朝課（Matins）とも呼ばれます。</p></div></li><li><time>朝の祈り（Lauds）</time><div><small>夜明け</small><p>朝の賛美。</p></div></li><li><time>三時課（Terce）</time><div><small>午前半ば</small><p>仕事の合間の短い休止。</p></div></li><li><time>六時課（Sext）</time><div><small>正午</small><p>第六時の祈り。</p></div></li><li><time>九時課（None）</time><div><small>午後半ば</small><p>第九時の祈り。</p></div></li><li><time>晩の祈り（Vespers）</time><div><small>夕方</small><p>夕べの祈り。あずかるのにいちばん美しいことが多い時課です。</p></div></li><li><time>寝る前の祈り（Compline）</time><div><small>就寝前</small><p>夜の祈り。このあと「大沈黙」が始まります。</p></div></li></ol>
+<p class="aside">名称は変わりませんが、時刻は修道院ごとに異なります。客はふつう、好きなだけ多く、あるいは少なく参加できます。</p>
+<div class="three">
+<div><h3>沈黙</h3><p>ほとんどの客がいちばん心に残ると言う贈り物。食事は沈黙のうちにとることもあり、寝る前の祈りのあとは朝まで家じゅうが静まります。携帯電話はかばんにしまっておきましょう。</p></div>
+<div><h3>Ora et labora（祈り、かつ働け）</h3><p>祈り、働く。ベネディクト会の一日は、その両方に秩序ある時間を与えます。客に庭や台所の手伝いを勧める修道院もあります。</p></div>
+<div><h3>Lectio divina（霊的読書）</h3><p>聖書をゆっくりと祈りのうちに読むこと。数行を読み、一つのことばにとどまり、それが祈りに変わるのを待ちます。</p></div>
+<div><h3>持ち物</h3><p>聖書、ノート、早朝の聖堂のための暖かい服。あとはほとんど何もいりません。</p></div>
+<div><h3>自分に起こること</h3><p>一日目に落ち着かないのはふつうです。二日目には、リズムがあなたを運びはじめます。</p></div>
+<div><h3>話し相手</h3><p>ほとんどのゲストハウスでは、頼めば修道士や修道女との面談を取り計らってくれます。</p></div>
+</div>
+<p class="back"><a href="https://universalis.com">Universalis で自宅でも時課を祈る →</a></p>
+<nav aria-label="次へ" class="pager"><a class="pv" href="#wellbeing"><small>前へ</small><b>健康と心身の健やかさ</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#media"><small>次へ</small><b>映画、音楽、アプリ</b></a></nav></main><main class="wrap view" data-view="hearts" id="hearts">
+<p class="num">第 IV 部 · 祈り、生きる</p><h2 class="big">聖家族と三つのみ心</h2>
+<p class="lede">聖書では、心は人の中心です。わたしたちが考え、選び、愛する場所です。ですから、カトリック信者がイエスのみ心、マリアのみ心、ヨセフの心と言うとき、それは神がその中に生まれることを選ばれた家族の内なるいのちを意味しています。</p>
+<div class="pray2"><p class="num">至聖なる三位一体への祈り</p><ol>
+<li class="lead">至聖なる三位一体、父と子と聖霊よ、</li>
+<li>ナザレの聖家族のうちに目に見えるものとなったあなたの愛の神秘を、わたしたちのために照らしてください。</li>
+<li>わたしたちへの愛に燃えるイエスのみ心を、</li>
+<li>これらのことをすべて心に納めて思いめぐらしたマリアの汚れなきみ心を、</li>
+<li>そして、その正しく忠実な夫、いと清きヨセフの心をお示しください。</li>
+<li class="inv">イエスのみ心、わたしたちはあなたに信頼します。</li>
+<li class="inv">マリアの汚れなきみ心、わたしたちのために祈ってください。</li>
+<li class="inv">いと清き聖ヨセフ、わたしたちのために祈ってください。</li>
+<li class="inv">イエス、マリア、ヨセフ、わたしたちの心と魂をおささげします。</li>
+<li class="amen">アーメン</li></ol>
+<p class="ref">このサイトのために書かれた祈り。結びの数行は教会の伝統的な射祷です</p></div>
+<div class="two"><figure class="fig"><img alt="牧場の聖母、ラファエロ" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>牧場の聖母</b><span>ラファエロ、1505–06</span><span>ウィーン、美術史美術館</span></figcaption><p class="aside">開けた、陽光あふれる風景の中の、幼子イエスと幼い洗礼者ヨハネを連れたマリア。</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>隠れた生活</h3><p>人となられた神は、およそ三十年の間、ナザレでごくふつうの家庭生活を送られました。仕事、祈り、マリアとヨセフへの従順。教会はその隠れた生活のうちに、すべての家庭のための学びやを見ています。</p></div>
+<div><h3>家庭の教会</h3><p>カテキズムはキリスト者の家庭を「家庭の教会」と呼びます。信仰と祈りと愛が最初に学ばれ、分かち合われる場です（カテキズム 1655–1658）。</p></div>
+<div><h3>祝日</h3><p>聖家族は降誕祭の後の日曜日に、降誕祭が日曜日に当たる年は12月30日に祝われます。</p></div>
+</div></div>
+<section class="heartsec"><p class="num">I · 礼拝される</p><h3 class="grp">イエスのみ心</h3>
+<div class="two"><figure class="fig"><img alt="最後の晩餐、レオナルド・ダ・ヴィンチ" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>最後の晩餐</b><span>レオナルド・ダ・ヴィンチ、1495年頃–98</span><span>ミラノ、サンタ・マリア・デッレ・グラツィエ教会</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>その意味</h3><p>み心とはイエスご自身です。人間の心と神の愛をもってわたしたちを愛しておられます。刺し貫かれたみ心はその愛のしるしです（カテキズム 478）。神の御子のみ心であるがゆえに、礼拝を受けます。</p></div>
+<div><h3>パレ・ル・モニアル</h3><p>1673年から1675年にかけて、フランスの修道女、聖マルガリタ・マリア・アラコクは、キリストがご自分のみ心を示された出現を報告しました。それは新しい教理を加えたのではなく、愛の応答へと招くものでした。</p></div>
+<div><h3>どのように生きられるか</h3><p>信頼、感謝、償い、そして月の最初の金曜日（初金曜日）に聖体を受ける習慣。それは愛し方の一つであって、機械的に獲得する保証では決してありません。</p></div>
+<div><h3>いつ</h3><p>イエスのみ心の祭日は、聖霊降臨後第二主日の後の金曜日です。</p></div>
+</div></div>
+<p class="back"><a href="https://www.vatican.va/content/francesco/en/encyclicals/documents/20241024-enciclica-dilexit-nos.html">教皇フランシスコ『ディレクシット・ノス』（2024年）を読む →</a><a href="https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html">ピオ十二世『ハウリエティス・アクアス』（1956年）</a></p>
+</section>
+<section class="heartsec"><p class="num">II · 崇敬される</p><h3 class="grp">マリアの汚れなきみ心</h3>
+<div class="two"><figure class="fig"><img alt="ロス・ベネラブレスの無原罪の御宿り、バルトロメ・エステバン・ムリーリョ" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>ロス・ベネラブレスの無原罪の御宿り</b><span>バルトロメ・エステバン・ムリーリョ、1678年頃</span><span>マドリード、プラド美術館</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>福音に根ざして</h3><p>聖ルカは三度、マリアが物事を心に納めている姿を描きます。イエスの誕生のとき（ルカ 2・19）、シメオンが彼女の魂を剣が刺し貫くと予告するとき（2・35）、そして神殿でイエスを見つけた後（2・51）。</p></div>
+<div><h3>その意味</h3><p>マリアの心は、その信仰、神と御子への愛、そして母として御子の使命にあずかることのしるしです。マリアは最初の弟子であって、決して第二の救い主ではありません。</p></div>
+<div><h3>ファティマ（Fatima）</h3><p>この信心は、1917年のファティマでの出現の後、広く広まりました。1942年、ピオ十二世は教会と人類をマリアの汚れなきみ心に奉献しました。</p></div>
+<div><h3>いつ</h3><p>マリアの汚れなきみ心の記念日は、イエスのみ心の祭日の翌日です。二つの祝日は隣り合っています。</p></div>
+</div></div>
+</section>
+<section class="heartsec"><p class="num">III · 崇敬される</p><h3 class="grp">いと清きヨセフの心</h3>
+<div class="two"><figure class="fig"><img alt="受胎告知、フラ・アンジェリコ" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>受胎告知</b><span>フラ・アンジェリコ、1426年頃</span><span>マドリード、プラド美術館</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>正直な注記</h3><p>聖ヨセフの心への信心は、私的な信心です。祝日はなく、聖座はこれを独立した信心として認可していません。教会が実際に敬っているのはヨセフその人であり、連願の中で「いと清き」と呼ばれ、3月19日に、また労働者として5月1日に祝われます。</p></div>
+<div><h3>父の心</h3><p>聖ヨハネ・パウロ二世は彼を「救い主の守護者」と呼びました。その父性はほんものであり、保護と労働と神への従順のうちに生きられたものでした（『レデンプトリス・クストス』1989年）。</p></div>
+<div><h3>貞潔で、創造的</h3><p>教皇フランシスコは、ヨセフの貞潔を所有しない愛として、またその創造的な勇気を、イエスとマリアを守った実際的な機転として描いています（『パトリス・コルデ』2020年）。</p></div>
+<div><h3>教会の保護者</h3><p>福者ピオ九世は、1870年12月8日、彼を普遍教会の保護者と宣言しました。</p></div>
+</div></div>
+<p class="back"><a href="https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html">『パトリス・コルデ』を読む →</a><a href="https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_15081989_redemptoris-custos.html">レデンプトリス・クストス</a></p>
+</section>
+<div class="three">
+<div><h3>礼拝と崇敬</h3><p>礼拝されるのは神だけです。み心が礼拝されるのは、それが神である御子のみ心だからです。マリアとヨセフは聖人として崇敬されます。二つ、あるいは三つの心を並べて語るのは、愛にあふれた信心上の習慣であって、それらが同じ水準にあるという主張では決してありません。</p></div>
+<div><h3>なぜ人を引きつけるのか</h3><p>心は誰にでもわかります。論証を追えるようになるずっと前から、人は愛と誠実さと「わが家」を見分けることができます。</p></div>
+<div><h3>最初の一歩</h3><p>このページの冒頭の祈りを、一週間、一日一度ゆっくり祈ってみてください。そして、どの行が心に残るかに気づいてください。</p></div>
+</div>
+
+<nav aria-label="次へ" class="pager"><a class="pv" href="#thebody"><small>前へ</small><b>からだは何のためにあるのか</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#healed"><small>次へ</small><b>キリストによるいやし</b></a></nav></main><main class="wrap view" data-view="moral" id="moral">
+<p class="num">第 III 部 · 学ぶ</p><h2 class="big">善く生きることについてのカテキズム</h2>
+<p class="lede">カテキズムの第三部は、最も古い問いに答えます。わたしはどう生きるべきか、何のために生きているのか。その答えは、まず規則の一覧ではありません。幸福の約束に始まり、神を見ることに終わります。</p>
+<div class="two"><figure class="fig"><img alt="ヘントの祭壇画、フーベルト・ファン・エイクとヤン・ファン・エイク" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>ヘントの祭壇画</b><span>フーベルト・ファン・エイクとヤン・ファン・エイク、1432</span><span>ヘント、聖バーフ大聖堂</span></figcaption><p class="aside">あらゆる聖人たちが小羊のもとへ流れ集います。道徳生活が向かう先を描いた絵です。</p></figure>
+<div><p class="num">目的地</p><h3 class="grp" style="margin-top:6px">至福のために造られた</h3>
+<p class="lede" style="font-size:19px">真福八端はイエスの宣教の中心にあり、神がすべての人の心に書き込まれた幸福を描いています（カテキズム 1716–1729）。</p>
+<ol class="beat"><li>心の貧しい人は幸い。天の国はその人たちのものだから。</li><li>柔和な人は幸い。その人たちは地を受け継ぐから。</li><li>悲しむ人は幸い。その人たちは慰められるから。</li><li>義に飢え渇く人は幸い。その人たちは満たされるから。</li><li>あわれみ深い人は幸い。その人たちはあわれみを受けるから。</li><li>心の清い人は幸い。その人たちは神を見るから。</li><li>平和をつくる人は幸い。その人たちは神の子と呼ばれるから。</li><li>義のために迫害される人は幸い。天の国はその人たちのものだから。</li></ol>
+<p class="ref">マタイ 5・3–10</p></div></div>
+<section class="heartsec"><p class="num">わたしたちはどう変わるか</p><h3 class="grp">習慣：隠れたエンジン</h3>
+<div class="three">
+<div><h3>徳とは何か</h3><p>「善を行う、習慣的で堅固な心構え。」それによって人は、善い行いをするだけでなく、自分の最善を差し出すことができます（カテキズム 1803）。</p></div>
+<div><h3>習慣はどう形づくられるか</h3><p>聖トマス・アクィナスは習慣（ハビトゥス）を、繰り返される行為によって築かれる一種の第二の本性と呼びます。一つひとつの選択が、良くも悪くも、次の選択を少し容易にします。</p></div>
+<div><h3>努力と恩恵</h3><p>人間的な徳は、教育と意図的な行為と忍耐によって身につき、神の恩恵によって清められ、高められます（カテキズム 1810–1811）。</p></div>
+</div></section>
+<section class="heartsec"><p class="num">蝶番</p><h3 class="grp">四つの枢要徳</h3>
+<div class="three"><div><h3>賢明</h3><p>行いにおける正しい理性。ある状況の中で真の善を見きわめ、それに至る正しい手段を選ぶこと。諸徳の御者。</p><p class="ref">カテキズム 1806</p></div><div><h3>正義</h3><p>神と隣人に、それぞれにふさわしいものを帰そうとする、変わらぬ堅固な意志。</p><p class="ref">カテキズム 1807</p></div><div><h3>剛毅（勇気）</h3><p>困難の中での堅固さと、恐れに直面しても善を追い求める一貫性。</p><p class="ref">カテキズム 1808</p></div><div><h3>節制</h3><p>快楽の引力を和らげ、欲求を正しい範囲のうちに保ちます。</p><p class="ref">カテキズム 1809</p></div></div></section>
+<section class="heartsec"><p class="num">神からのたまもの</p><h3 class="grp">三つの対神徳</h3>
+<div class="three"><div><h3>信仰</h3><p>信仰によって、わたしたちは神と、神が啓示されたすべてを信じます。</p><p class="ref">カテキズム 1814</p></div><div><h3>希望</h3><p>希望によって、わたしたちはキリストの約束と聖霊の助けに信頼しつつ、天国を自分の幸福として望みます。</p><p class="ref">カテキズム 1817</p></div><div><h3>愛</h3><p>愛によって、わたしたちは神をすべてに超えて愛し、神への愛ゆえに隣人を自分のように愛します。三つのうち最も大いなるもの（一コリント 13・13）であり、すべての徳の形相です。</p><p class="ref">カテキズム 1822、1827</p></div></div>
+<div class="two" style="margin-top:10px"><div><p class="num">聖霊の七つのたまもの · カテキズム 1831</p><ul class="chips2"><li>上智</li><li>聡明</li><li>賢慮</li><li>剛毅（勇気）</li><li>知識</li><li>孝愛</li><li>主への畏敬</li></ul></div>
+<div><p class="num">聖霊の十二の実 · カテキズム 1832</p><ul class="chips2"><li>愛</li><li>喜び</li><li>平和</li><li>忍耐</li><li>親切</li><li>善意</li><li>寛大</li><li>柔和</li><li>誠実</li><li>謙譲</li><li>自制</li><li>貞潔</li></ul></div></div></section>
+<section class="heartsec"><p class="num">傷</p><h3 class="grp">罪と悪徳</h3>
+<div class="three">
+<div><h3>罪とは何か</h3><p>理性、真理、正しい良心に反する過ち。神と隣人へのまことの愛に欠けることです（カテキズム 1849）。</p></div>
+<div><h3>大罪</h3><p>心の中の愛を破壊します。重大な事柄、十分な認識、意図的な同意の三つが同時にそろうことが必要です（カテキズム 1857–1859）。</p></div>
+<div><h3>小罪</h3><p>愛を破壊はしないが、傷つけます（カテキズム 1862–1863）。どちらもゆるしの秘跡でゆるされます。神のいつくしみより大きな罪はありません。</p></div>
+</div>
+<p class="num" style="margin-top:28px">七つの罪源 · カテキズム 1866</p>
+<p class="aside" style="margin-top:4px">他の罪を生み出すので「罪源」と呼ばれます。繰り返される罪は悪徳へと固まります（カテキズム 1865）。それぞれの隣に、伝統的にそれに対置される徳を添えました。</p>
+<ol class="time"><li><time>I</time><div><b>高慢</b><p>謙遜によっていやされる</p></div></li><li><time>II</time><div><b>貪欲</b><p>寛大によっていやされる</p></div></li><li><time>III</time><div><b>ねたみ</b><p>親切によっていやされる</p></div></li><li><time>IV</time><div><b>憤怒</b><p>忍耐によっていやされる</p></div></li><li><time>V</time><div><b>色欲</b><p>貞潔によっていやされる</p></div></li><li><time>VI</time><div><b>貪食</b><p>節制によっていやされる</p></div></li><li><time>VII</time><div><b>怠惰、あるいはアケディア</b><p>勤勉によっていやされる</p></div></li></ol>
+</section>
+<section class="heartsec"><p class="num">内なる声</p><h3 class="grp">良心</h3>
+<div class="three">
+<div><h3>理性の判断</h3><p>良心は、具体的な行為が善か悪かを見分けます。その尊厳は、各人がそれに従わなければならないことにあります（カテキズム 1776–1782）。</p></div>
+<div><h3>良心は養成されなければならない</h3><p>聖書、祈り、教会の教え、聖霊のたまもの、賢明な助言によって。生涯にわたる務めです（カテキズム 1783–1785）。</p></div>
+<div><h3>白紙委任ではない</h3><p>良心とは、好きなようにしてよいという許可ではなく、真に正しいことを探し求め、それを行う義務です。</p></div>
+</div></section>
+<section class="heartsec"><p class="num">道のり</p><h3 class="grp">掟</h3>
+<p class="lede" style="font-size:19px">イエスは律法全体を二つにまとめられます。心を尽くし、魂を尽くし、思いを尽くして神を愛し、隣人を自分のように愛しなさい。十戒はその愛を具体的に示します（カテキズム 2055）。</p>
+<ol class="time"><li><time>I</time><div><b>わたしはあなたの主なる神である。わたしのほかに神があってはならない。</b></div></li><li><time>II</time><div><b>あなたの神、主の名をみだりに唱えてはならない。</b></div></li><li><time>III</time><div><b>主の日を心にとどめ、これを聖とせよ。</b></div></li><li><time>IV</time><div><b>あなたの父母を敬え。</b></div></li><li><time>V</time><div><b>殺してはならない。</b></div></li><li><time>VI</time><div><b>姦淫してはならない。</b></div></li><li><time>VII</time><div><b>盗んではならない。</b></div></li><li><time>VIII</time><div><b>隣人に関して偽証してはならない。</b></div></li><li><time>IX</time><div><b>隣人の妻を欲してはならない。</b></div></li><li><time>X</time><div><b>隣人の財産を欲してはならない。</b></div></li></ol>
+<p class="ref">カトリックの伝統的な数え方（カテキズム 2051）</p></section>
+<section class="heartsec"><p class="num">実際の行いとなった愛</p><h3 class="grp">あわれみのわざ · カテキズム 2447</h3>
+<div class="two"><div><p class="num">身体的な行い</p><ul class="chips2"><li>飢えている人に食べさせる</li><li>渇いている人に飲ませる</li><li>着るもののない人に着せる</li><li>宿のない人に宿を貸す</li><li>病気の人を見舞う</li><li>牢にいる人を訪ねる</li><li>死者を葬る</li></ul></div><div><p class="num">精神的な行い</p><ul class="chips2"><li>疑いを抱く人に助言する</li><li>知らない人に教える</li><li>罪びとを戒める</li><li>悲しむ人を慰める</li><li>侮辱をゆるす</li><li>煩わしい人を辛抱強く耐え忍ぶ</li><li>生者と死者のために祈る</li></ul></div></div></section>
+<section class="heartsec"><p class="num">道の終わり</p><h3 class="grp">至福直観</h3>
+<div class="three">
+<div><h3>顔と顔とを合わせて</h3><p>「わたしたちは今、鏡におぼろに映ったものを見ている。だがそのときには、顔と顔とを合わせて見ることになる」（一コリント 13・12）。「わたしたちは御子をありのままに見る」（一ヨハネ 3・2）。</p></div>
+<div><h3>たまものであって、わたしたちが築く報酬ではない</h3><p>神ご自身がその神秘を開き、それを受ける力を与えてくださらないかぎり、神をありのままに見ることはできません。教会はこれを至福直観と呼びます（カテキズム 1028）。</p></div>
+<div><h3>天国とは何か</h3><p>至聖なる三位一体、マリア、天使たち、すべての至福者とともにある、いのちと愛の交わり。「人間の最も深い望みの究極の目的であり、成就」です（カテキズム 1024）。</p></div>
+</div>
+<p class="aside">このページにあるすべて、一つひとつの習慣と徳と掟は、その一つの「見ること」へと向かう道です。</p>
+</section>
+<p class="back"><a href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM">カテキズム第三部を読む →</a></p>
+<nav aria-label="次へ" class="pager"><a class="pv" href="#become"><small>前へ</small><b>カトリックになる</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#doctors"><small>次へ</small><b>教会博士</b></a></nav></main><main class="wrap view" data-view="fiveways" id="fiveways">
+<p class="num">第 I 部 · 驚き</p><h2 class="big">聖トマス・アクィナスの五つの道</h2>
+<p class="lede">ドミニコ会の修道士で神学者の聖トマス・アクィナスは、1265年頃に『神学大全』を書き始めました。その短い一項の中で、わたしたちの感覚に明らかなことから神の存在へと論じ進む五つの道を示しています。以下、それぞれの道の結びのことばは彼自身のものです。</p>
+<div class="two"><figure class="fig"><img alt="聖トマス・アクィナスの勝利、ベノッツォ・ゴッツォリ" height="1056" loading="lazy" src="../art/aquinas.jpg" width="960"/><figcaption><b>聖トマス・アクィナスの勝利</b><span>ベノッツォ・ゴッツォリ、1470年頃–75</span><span>パリ、ルーヴル美術館</span></figcaption></figure>
+<div><div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>何を主張しているか</h3><p>神が存在すること。それぞれの道は、異なる言い表しのもとに神に至ります。第一の動者、第一の作用因、必然的な存在、あらゆる完全性の原因、そして自然を導く知性。神が三位一体であること、イエスがその御子であることは、まだ示されません。それは啓示によって知られます。</p></div>
+<div><h3>何に基づいているか</h3><p>アクィナスは概略として示しています。その力は、変化・原因・目的についての彼の説明に依存しており、哲学者たちは今も議論しています。試してみてください。試されるために書かれたのですから。</p></div>
+<div><h3>教会が保つ立場</h3><p>神は、造られたものを通して、理性の自然の光によって確実に知られうること。そして啓示は、これらの真理を誤りなくより容易に知りうるものとし、さらに理性だけでは決して到達できない神秘を明らかにすること（第一バチカン公会議『デイ・フィリウス』）。</p></div>
+</div></div></div>
+<ol class="ways"><li><span class="rn">I</span><small>Prima via · 第一の道</small><b>運動からの道</b><p><span>わたしたちは見る</span>ものは動いている、すなわち変化している。可能態にあるものが現実態へともたらされる。</p><p><span>推論</span>何ものも同じ点で同時に可能態かつ現実態であることはできないので、動かされるものはすべて、すでに現実態にある他のものによって動かされる。自らが動かされるかぎりでのみ動かす動者の系列は、第一のものなしには続きえない。</p><p><span>ゆえに</span>他の何ものによっても動かされない第一の動者。 <i>「そしてこれを、すべての人は神と理解する。」</i></p></li><li><span class="rn">II</span><small>Secunda via · 第二の道</small><b>作用因からの道</b><p><span>わたしたちは見る</span>作用因には秩序がある。第一のもの、中間の原因、そしてその結果。</p><p><span>推論</span>何ものも自分自身の作用因ではありえない。自分より先に存在しなければならなくなるからである。そして第一の原因がなければ、中間の原因も最終の結果もない。</p><p><span>ゆえに</span>第一の作用因。 <i>「これにすべての人は神という名を与える。」</i></p></li><li><span class="rn">III</span><small>Tertia via · 第三の道</small><b>可能と必然からの道</b><p><span>わたしたちは見る</span>ものは生じ、また滅びる。存在することも、存在しないこともありうる。</p><p><span>推論</span>もしすべてがそのようなものなら、ある時には何も存在しなかったはずであり、そうなれば何ものも存在し始めることはできなかった、とアクィナスは論じます。しかし、ものは現に存在している。だから必然的な何かがなければならず、最終的には、その必然性を他から受けていない存在がなければならない。</p><p><span>ゆえに</span>自らのうちに自らの必然性をもつ存在。 <i>「これをすべての人は神と呼ぶ。」</i></p></li><li><span class="rn">IV</span><small>Quarta via · 第四の道</small><b>段階からの道</b><p><span>わたしたちは見る</span>ものには、善さ、真実さ、高貴さに多い少ないがある。</p><p><span>推論</span>「より多い」「より少ない」は、最大のものとの比較で言われる。だから真理と善と存在において最高の何かがあり、ある類において最高のものは、その類に属するすべてのものの原因である。</p><p><span>ゆえに</span>万物の存在、善、その他あらゆる完全性の原因。 <i>「そしてこれをわたしたちは神と呼ぶ。」</i></p></li><li><span class="rn">V</span><small>Quinta via · 第五の道</small><b>統宰からの道</b><p><span>わたしたちは見る</span>認識をもたないものが、いつも、あるいはほとんどいつも同じしかたで、目的のために働いている。</p><p><span>推論</span>知性を欠くものは、矢が射手によって導かれるように、知性ある存在に導かれないかぎり、目的に向かうことができない。</p><p><span>ゆえに</span>すべての自然物をその目的へと導く、知性ある存在。 <i>「そしてこの存在をわたしたちは神と呼ぶ。」</i></p></li></ol>
+<div class="three">
+<div><h3>時間における最初の瞬間のことではない</h3><p>第一の道が扱うのは、動者の秩序です。杖が動くのは、手がそれを動かすからにほかなりません。宇宙に時間的な始まりがあったという論証ではありません。</p></div>
+<div><h3>「すべてのものには原因がある」ではない</h3><p>第二の道が言うのは、何ものも自分自身の作用因ではなく、そのような原因の秩序は第一のものを欠くことができない、ということです。神は鎖のもう一つの環ではありません。</p></div>
+<div><h3>「インテリジェント・デザイン」ではない</h3><p>第五の道の出発点は、自然物の規則的で目的に向かう働きであって、科学が説明できることの隙間ではありません。</p></div>
+</div>
+<p class="back"><a href="https://www.newadvent.org/summa/1002.htm">アクィナス自身のページを読む：『神学大全』第一部 第2問 第3項 →</a></p>
+<section class="heart" id="heart">
+<p class="num">心のために</p><h2>そして、心がとらえられる</h2>
+<p class="lede">論証は、知性を戸口まで連れて行くことができます。しかし、論証によって敷居を越えさせられた人はいません。聖書と聖人たちは別のことを語ります。引き寄せられ、探し求められ、心をかちとられることを。</p>
+<div class="two"><figure class="fig"><img alt="ロス・ベネラブレスの無原罪の御宿り、バルトロメ・エステバン・ムリーリョ" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>ロス・ベネラブレスの無原罪の御宿り</b><span>バルトロメ・エステバン・ムリーリョ、1678年頃</span><span>マドリード、プラド美術館</span></figcaption></figure>
+<ul class="voices">
+<li><q>わたしたちの心は、あなたのうちに憩うまで安らぎを得ません。</q><small>聖アウグスティヌス『告白』第一巻 第一章</small><p>その落ち着かなさは、治すべき欠点ではありません。心が、自分は何のために造られたかを思い出しているのです。</p></li>
+<li><q>愛のきずなで。</q><small>ホセア 11・4</small><p>神は、不忠実な民をどのように引き戻すかを語られます。力によってではなく、いつくしみによって。</p></li>
+<li><q>わたしを刻みつけてください、あなたの心に、印章のように。</q><small>雅歌 8・6</small><p>聖書の愛の詩。何世紀にもわたり、神と魂のきずなとして読まれてきました。</p></li>
+<li><q>あなたがわたしを惑わし、わたしは惑わされるにまかせました。</q><small>エレミヤ 20・7 による</small><p>神に心をかちとられたという、預言者の驚きに満ちた告白。</p></li>
+<li><q>見よ、この心を。</q><small>聖マルガリタ・マリア・アラコクが伝えたことば、1675年</small><p>み心への信心とは、刺し貫かれたイエスのみ心のうちに目に見えるものとなった神の愛への信心です（ピオ十二世『ハウリエティス・アクアス』）。</p></li>
+</ul></div>
+<p class="back"><a href="https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html">『ハウリエティス・アクアス』を読む →</a></p>
+</section>
+<nav aria-label="次へ" class="pager"><span></span><a class="ct" href="#contents">目次</a><a class="nx" href="#worldviews"><small>次へ</small><b>世界観の比較</b></a></nav></main><main class="wrap view" data-view="doctors" id="doctors">
+<p class="num">第 III 部 · 学ぶ</p><h2 class="big">教会博士</h2>
+<p class="lede">二千年の聖人たちの中から、教会は三十八人に「博士」の称号を与えました。それは単に「教師」という意味です。求められるのは三つ。卓越した聖性、永続する深みのある教え、そして教会による正式な宣言です。三十四人が男性、四人が女性。司教や隠修士、信徒の女性、作曲家、そして二十四歳で亡くなった若い修道女もいます。</p>
+<div class="two"><figure class="fig"><img alt="聖体の論議、ラファエロ" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>聖体の論議</b><span>ラファエロ、1509–10</span><span>バチカン市国、署名の間</span></figcaption></figure>
+<div><p class="num">どこから始めるか</p><ul class="voices">
+<li><q>告白</q><small>聖アウグスティヌス</small><p>最初の自叙伝であり、家路を見いだす心の記録として今なお最良のもの。</p></li>
+<li><q>ある霊魂の物語（自叙伝）</q><small>リジューの聖テレーズ</small><p>短く、素朴で、心の武装を解かせる一冊。いちばん読みやすい教会博士です。</p></li>
+<li><q>信心生活入門</q><small>聖フランシスコ・サレジオ</small><p>忙しい人のための実践的な聖性。</p></li>
+<li><q>霊魂の城</q><small>アビラの聖テレサ</small><p>祈りを内側から理解したくなったときに。</p></li>
+<li><q>アポロギア（Apologia Pro Vita Sua）</q><small>聖ジョン・ヘンリー・ニューマン</small><p>その世紀屈指の知性が、どのように推論を重ねて教会へとたどり着いたか。</p></li>
+</ul></div></div>
+<h3 class="grp">東西の教父たち</h3><ul class="docs"><li><b>リヨンの聖イレネオ</b><small>130年頃–202年頃 · 2022年に教会博士 · 一致の博士</small><p>使徒たちから伝えられた信仰と、物質とからだは善いものだという確信をもって、グノーシス主義者に答えました。</p></li><li><b>聖アタナシオ</b><small>296年頃–373 · 1568年に教会博士</small><p>五度の追放を通じて、ほとんどただ一人、御子は完全に神であるという真理のために立ち続けました。</p></li><li><b>シリアの聖エフレム</b><small>306年頃–373 · 1920年に教会博士 · 聖霊の竪琴</small><p>教理が歌われるように、賛歌と詩で神学を教えました。</p></li><li><b>ポワティエの聖ヒラリオ</b><small>310年頃–367 · 1851年に教会博士</small><p>皇帝たちが妥協を迫ったとき、西方でキリストの神性を擁護しました。</p></li><li><b>エルサレムの聖チリロ</b><small>313年頃–386 · 1883年に教会博士</small><p>洗礼志願者への講話は、たどり着いたばかりの人々に信条と秘跡を説き明かします。</p></li><li><b>聖大バジリオ</b><small>330年頃–379 · 1568年に教会博士</small><p>聖霊について著し、東方の修道生活を形づくり、病人と貧しい人のための町を築きました。</p></li><li><b>ナジアンズの聖グレゴリオ</b><small>329年頃–390 · 1568年に教会博士 · 神学者</small><p>三位一体について、最も正確で最も美しいことばを教会に与えました。</p></li><li><b>聖アンブロジオ</b><small>339年頃–397 · 1298年に教会博士</small><p>ミラノの司教、アウグスティヌスの師。皇帝に向かって、皇帝もまた教会の上ではなく教会の内にいるのだと告げました。</p></li><li><b>聖ヨハネ・クリゾストモ</b><small>347年頃–407 · 1568年に教会博士 · 金口</small><p>聖書を一節ずつ説教し、富める者に戸口の貧しい人を決して忘れさせませんでした。</p></li><li><b>聖ヒエロニモ</b><small>347年頃–420 · 1298年に教会博士</small><p>聖書をラテン語に訳しました。聖書を知らないことはキリストを知らないことだ、と彼は考えました。</p></li><li><b>聖アウグスティヌス</b><small>354–430 · 1298年に教会博士 · 恩恵の博士</small><p>安らぎを得ない心、恩恵の優位、二つの国。西方のキリスト教をこれほど形づくった人はいません。</p></li><li><b>アレキサンドリアの聖チリロ</b><small>376年頃–444 · 1883年に教会博士</small><p>キリストの位格の一致と、マリアの「神の母」という称号を擁護しました。</p></li><li><b>聖ペトロ・クリソロゴ</b><small>400年頃–450年頃 · 1729年に教会博士</small><p>短く明快な説教。少ないことばで多くを語る技。</p></li><li><b>聖レオ一世（大教皇）</b><small>400年頃–461 · 1754年に教会博士</small><p>キリストの二つの本性についてのその教えは、カルケドン公会議で歓呼をもって迎えられました。</p></li><li><b>聖グレゴリオ一世（大教皇）</b><small>540年頃–604 · 1298年に教会博士</small><p>修道士にして教皇。その『司牧規則書』は、魂の世話のしかたを幾世代にも教えました。</p></li><li><b>セビリアの聖イシドロ</b><small>560年頃–636 · 1722年に教会博士</small><p>古代世界の学問を、失われないように一つの著作に集めました。</p></li><li><b>聖ベダ（尊者）</b><small>673年頃–735 · 1899年に教会博士</small><p>初期イングランドの修道士、歴史家、聖書注解者。</p></li><li><b>ダマスコの聖ヨハネ</b><small>675年頃–749 · 1890年に教会博士</small><p>聖画像を擁護しました。神が肉をとられたのだから、神は描かれうるのです。</p></li></ul><h3 class="grp">中世の師たち</h3><ul class="docs"><li><b>ナレクの聖グレゴリオ</b><small>951年頃–1003年頃 · 2015年に教会博士</small><p>アルメニアの修道士、詩人。その『哀歌の書』は、深い淵からの一つの長い祈りです。</p></li><li><b>聖ペトロ・ダミアノ</b><small>1007–1072 · 1828年に教会博士</small><p>隠修士にして改革者。ゆるんだ聖職者を聖性へと呼び戻しました。</p></li><li><b>聖アンセルモ</b><small>1033年頃–1109 · 1720年に教会博士</small><p>理解を求める信仰。神の存在について、また神がなぜ人となられたかについて推論しました。</p></li><li><b>クレルヴォーの聖ベルナルド</b><small>1090–1153 · 1830年に教会博士 · 蜜の流れる博士</small><p>キリストの愛と、それに応える魂の愛を、神学の中心に据えました。</p></li><li><b>ビンゲンの聖ヒルデガルト</b><small>1098–1179 · 2012年に教会博士</small><p>女子修道院長、作曲家、博物学者、幻視者。全被造物が神の「緑の力」によって生きているのを見ました。</p></li><li><b>パドバの聖アントニオ</b><small>1195–1231 · 1946年に教会博士 · 福音の博士</small><p>聖書に並外れて精通したフランシスコ会の説教者。</p></li><li><b>聖アルベルト（大アルベルト）</b><small>1200年頃–1280 · 1931年に教会博士 · 全科博士</small><p>科学者にして神学者、アクィナスの師、自然科学の保護者。</p></li><li><b>聖ボナベントゥラ</b><small>1221年頃–1274 · 1588年に教会博士 · 熾天使的博士</small><p>全被造物をはしごとして、精神が神へと至る旅路を描きました。</p></li><li><b>聖トマス・アクィナス</b><small>1225年頃–1274 · 1567年に教会博士 · 天使的博士</small><p>信仰と理性は、どちらも唯一の神から来るのだから、最終的に矛盾しえないことを示しました。</p></li><li><b>シエナの聖カタリナ</b><small>1347–1380 · 1970年に教会博士</small><p>信徒の女性。『対話』を口述し、教皇たちに面と向かって真実を告げました。</p></li></ul><h3 class="grp">改革と刷新</h3><ul class="docs"><li><b>アビラの聖ヨハネ</b><small>1499年頃–1569 · 2012年に教会博士</small><p>スペイン黄金世紀の説教者、霊的指導者であり、その時代の聖人たちの友。</p></li><li><b>アビラの聖テレサ</b><small>1515–1582 · 1970年に教会博士</small><p>『霊魂の城』で、祈りの生活を部屋から部屋へと描き出しました。教会博士とされた最初の女性。</p></li><li><b>聖ペトロ・カニジオ</b><small>1521–1597 · 1925年に教会博士</small><p>カテキズムと学校と礼節をもって宗教改革に応えました。</p></li><li><b>十字架の聖ヨハネ</b><small>1542–1591 · 1926年に教会博士 · 神秘博士</small><p>「暗夜」の詩人。その夜のうちに、神は不在と見えることによって愛を清められます。</p></li><li><b>聖ロベルト・ベラルミノ</b><small>1542–1621 · 1931年に教会博士</small><p>カトリックの教理を、明晰に、そして論敵に対しても公正に説き明かしました。</p></li><li><b>ブリンディジの聖ラウレンチオ</b><small>1559–1619 · 1959年に教会博士 · 使徒的博士</small><p>カプチン会の説教者にして語学の達人。聖書を原語で読みました。</p></li><li><b>聖フランシスコ・サレジオ</b><small>1567–1622 · 1877年に教会博士</small><p>聖性はすべての人のもの、修道院と同じく台所でも仕事場でも、と教えました。</p></li><li><b>聖アルフォンソ・マリア・デ・リゴリ</b><small>1696–1787 · 1871年に教会博士</small><p>倫理神学にいつくしみと良識をもたらしました。聴罪司祭の保護者。</p></li></ul><h3 class="grp">近現代の声</h3><ul class="docs"><li><b>聖ジョン・ヘンリー・ニューマン</b><small>1801–1890 · 2025年に教会博士</small><p>聖公会からの回心者。良心について、教理がどう発展するかについて、大学は何のためにあるかについて著しました。</p></li><li><b>リジューの聖テレーズ</b><small>1873–1897 · 1997年に教会博士</small><p>その「小さき道」：小さなことを大きな愛をもって行い、幼子のように信頼すること。</p></li></ul>
+<p class="back"><a href="https://www.newadvent.org/fathers/">New Advent で教父たちを無料で読む（英語）→</a></p>
+<nav aria-label="次へ" class="pager"><a class="pv" href="#moral"><small>前へ</small><b>善く生きることについてのカテキズム</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#history"><small>次へ</small><b>歴史</b></a></nav></main><main class="wrap view" data-view="thebody" id="thebody">
+<p class="num">第 III 部 · 学ぶ</p><h2 class="big">からだは何のためにあるのか</h2>
+<p class="lede">1979年9月から1984年11月にかけて、聖ヨハネ・パウロ二世は水曜日の一般謁見で129回の短い講話を行いました。それらは全体として、現代の一つの問いに対する教会の最も展開された答えとなっています。わたしたちがからだであり、男と女であり、愛し愛されることを切に望むとは、どういうことなのか。</p>
+<div class="two"><figure class="fig"><img alt="アダムの創造、ミケランジェロ" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>アダムの創造</b><span>ミケランジェロ、1512年頃</span><span>バチカン市国、システィーナ礼拝堂</span></figcaption></figure>
+<ul class="voices"><li><q>「……見えないもの、すなわち霊的なものと神的なものを、見えるものとすることができる。」</q><small>聖ヨハネ・パウロ二世、からだについて。1980年2月20日</small><p>これが中心です。からだは、ほんとうの人格を包む殻でも、使われるための物でもありません。それは見えるものとなった人格であり、愛である神のしるしです。</p></li>
+<li><q>偶像でも敵でもなく</q><small>避けられる二つの誤り</small><p>ある時代はからだをさげすみ、別の時代はからだを崇めます。教会は、からだは善いものであり、傷ついており、栄光へと定められていると言います。</p></li></ul></div>
+<ol class="ways"><li><span class="rn">I</span><b>原初の孤独</b><p>何よりもまず、人間は「何か」ではなく「誰か」として神の前に立ちます。どの動物とも異なり、関係のために造られています。</p></li><li><span class="rn">II</span><b>原初の一致</b><p>男と女は一つの人間性を分かち合い、人格の交わりのために造られています。「一体」とは、いのちの結びつきを表す、からだの結びつきです。</p></li><li><span class="rn">III</span><b>原初の裸</b><p>罪の前、二人は恥じることなく互いを見ていました。どちらも相手を、使うための対象として見ていなかったからです。</p></li><li><span class="rn">IV</span><b>からだの配偶的意味</b><p>からだは生物学以上のものです。男性・女性として、からだは愛への招きを帯びています。人が贈り物となりうることを表す力です。</p></li><li><span class="rn">V</span><b>自己を与えること</b><p>わたしたちは、つかみ取ることや他者を利用することによって自分を見いだすのではありません。自由に、誠実に、自分を与えることによって見いだすのです。</p></li><li><span class="rn">VI</span><b>傷、そしてからだのあがない</b><p>罪は、相手を贈り物として見る力を損ない、利用と所有へと引き寄せます。キリストはからだを捨て去らず、欲求を内側からいやされます。</p></li><li><span class="rn">VII</span><b>復活</b><p>からだの行き着く先は、捨てられることでも、そこから逃れることでもありません。復活させられ、変容させられることです。</p></li><li><span class="rn">VIII</span><b>神の国のための独身</b><p>神のために結婚を手放すことは、からだの意味を否定しません。それは、すべての人が最終的にそのために造られている神との一致を指し示します。</p></li><li><span class="rn">IX</span><b>結婚と、からだの言語</b><p>結婚において、からだは語ります。その行為は「わたしは自分のすべてをあなたに与える」と言っています。問われるのは、からだの語ることが真実かどうかです。</p></li><li><span class="rn">X</span><b>愛といのちは共に</b><p>ヨハネ・パウロ二世は回勅『フマーネ・ヴィテ』をこの光のもとに読みます。夫婦の行為がもつ、愛を与える意味といのちを与える意味は一つに結ばれており、意図的に切り離されるべきではありません。</p></li></ol>
+<div class="three">
+<div><h3>いちばん難しいところ</h3><p>最後の点、すなわち避妊についての教えは、人々が最も苦しみ、あるいは拒むことの多い教えです。裁く前に、彼自身の論の進め方に沿って読まれるに値します。</p></div>
+<div><h3>すべての人のために</h3><p>これは結婚している人だけのものではありません。独身の人、配偶者を亡くした人、司祭、修道者も皆、自分自身を贈り物とするという同じ招きを生きています。</p></div>
+<div><h3>続きは</h3><p><a href="https://youtu.be/cqrD-d_jiw8">Mike Schmitz 神父の速習講座</a>, <a href="https://youtu.be/8BH5kaPFCTw">カトリック信者がからだについて信じていること、信じていないこと</a>、そして <a href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU">ポッドキャスト</a>.</p></div>
+</div>
+
+<nav aria-label="次へ" class="pager"><a class="pv" href="#history"><small>前へ</small><b>歴史</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#hearts"><small>次へ</small><b>聖家族と三つのみ心</b></a></nav></main><main class="wrap view" data-view="wellbeing" id="wellbeing">
+<p class="num">第 IV 部 · 祈り、生きる</p><h2 class="big">健康、心身の健やかさ、そして教会</h2>
+<p class="lede">キリスト教は、からだの信仰です。神は肉をとり、病人をいやし、からだをもって復活されました。だから教会はつねに健康を大切にしてきましたし、病院という制度は、病人に対するキリスト者の世話から育ちました。ここでは、教会が教えていること、そして丁寧な研究が示すことと示さないことを紹介します。</p>
+<div class="two"><figure class="fig"><img alt="牧場の聖母、ラファエロ" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>牧場の聖母</b><span>ラファエロ、1505–06</span><span>ウィーン、美術史美術館</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>からだと魂をもつ一人の人</h3><p>あなたは、からだに閉じ込められた魂ではありません。両方が一つになったものであり、からだも神の似姿の尊厳にあずかっています。</p></div>
+<div><h3>健康は大切にすべきたまもの</h3><p>いのちとからだの健康は貴いたまものです。他者の必要にも目を配りながら、それらを適切に大切にするよう求められています。</p></div>
+<div><h3>しかし偶像ではない</h3><p>カテキズムは、体力や容姿や成績が人生の尺度になってしまう「からだの崇拝」を戒めています。</p></div>
+</div></div>
+<div class="three">
+<div><h3>医療は善いもの</h3><p>治療を求めることは信仰の失敗ではありません。教会は、祈りと実際的なケアの両方をもって病人を世話します。</p></div>
+<div><h3>心理的な助けも同じ</h3><p>心の病は病気であり、その治療は医学に属します。心理療法と祈りは競い合うものではありません。</p></div>
+<div><h3>節制</h3><p>快楽をほどよく保つ徳：食べ物、酒、たばこ、薬、画面。</p></div>
+<div><h3>休息</h3><p>日曜日は掟として定められた休息です。礼拝、家族、友情、喜びのための時間。あなたは機械ではありません。</p></div>
+<div><h3>断食</h3><p>自由のための鍛錬であって、からだを軽んじることでは決してなく、健康を損なうようなしかたで行ってはなりません。</p></div>
+<div><h3>病気のとき</h3><p>病者の塗油は、臨終の人だけでなく、重い病気や高齢のために危険な状態にある人のためのものです。苦しみはそれ自体では善いものではありません。キリストとともに担うとき、無意味である必要はありません。</p></div>
+</div>
+<p class="num" style="margin-top:50px">研究が示すこと</p>
+<ol class="time">
+<li><time>2016</time><div><small>コホート研究 · 女性 74,534 人</small><b>礼拝への参加と長寿</b><p>「看護師健康調査」では、週に一回を超えて宗教的な礼拝に参加していた女性は、まったく参加しない女性に比べ、十六年間の死亡リスクが 33% 低いという結果でした（生活習慣と健康状態を調整後）。 <a href="https://doi.org/10.1001/jamainternmed.2016.1615">JAMA Internal Medicine（PubMed 経由）</a></p></div></li>
+<li><time>2017</time><div><small>コホート研究 · 女性 36,613 人</small><b>個人の実践よりも、共同体</b><p>「黒人女性健康調査」では、礼拝への参加は死亡率の低さと関連していましたが、ひとりで頻繁に祈ることだけでは関連は見られませんでした。属していることが大切なようです。 <a href="https://doi.org/10.1093/aje/kww179">American Journal of Epidemiology（PubMed 経由）</a></p></div></li>
+<li><time>2022</time><div><small>システマティック・レビュー · 586 研究</small><b>健康に関わると認められた要因</b><p>JAMA に掲載されたレビューは、霊的な共同体がより良い健康上の結果と関連しており、霊的ケアは重病者のケアの一部であるべきだと結論づけました。 <a href="https://doi.org/10.1001/jama.2022.11086">JAMA（PubMed 経由）</a></p></div></li>
+<li class="tT"><time>2006</time><div><small>ランダム化試験 · 患者 1,802 人</small><b>祈りは治療法ではない</b><p>執り成しの祈りについての最大規模の試験は、心臓手術の患者を対象に行われ、見知らぬ人に祈ってもらうことは回復に差をもたらさないという結果でした。 <a href="https://doi.org/10.1016/j.ahj.2005.05.028">American Heart Journal（PubMed 経由）</a></p></div></li>
+</ol>
+<div class="three">
+<div><h3>ここは注意して読んでください</h3><p>最初の三つの結果は関連性であり、多くはアメリカのものです。信仰が健康をもたらすと証明するものではありません。より健康な人や、人とのつながりの多い人が、単により多く参加しているだけかもしれません。</p></div>
+<div><h3>信仰は健康法ではない</h3><p>血圧のために神を信じるべきではありません。教会が信仰を差し出すのは、それを真実と確信しているからです。聖人たちの中にも、病気の人、うつに苦しんだ人、短命だった人がいます。</p></div>
+<div><h3>つらい思いをしているなら</h3><p>医師か心の健康の専門家にかかり、信頼できる誰かに話してください。望むなら、司祭にも話してみてください。どちらかがもう一方の代わりになることはありません。</p></div>
+</div>
+
+<nav aria-label="次へ" class="pager"><a class="pv" href="#healed"><small>前へ</small><b>キリストによるいやし</b></a><a class="ct" href="#contents">目次</a><a class="nx" href="#monastery"><small>次へ</small><b>修道院に滞在する</b></a></nav></main>
+<main class="wrap view" data-view="about" id="about">
+<p class="num">細かな但し書き</p><h2 class="big">このサイトについて・プライバシー</h2>
+<p class="lede">Christ Embraced は個人による取り組みで、無償で提供されています。カトリック教会やいずれかの教区の公式ウェブサイトではなく、登録された慈善団体でもありません。</p>
+<div class="three">
+<div><h3>あなたのプライバシー</h3><p>このサイトはクッキーを設定せず、アクセス解析も行わず、フォームもなく、アカウントも求めません。検索欄に入力した内容が端末の外に出ることはありません。</p></div>
+<div><h3>ホスティング</h3><p>ページは GitHub Pages から配信されています。どのウェブホストとも同じく、GitHub は IP アドレスなどの技術的データを記録することがあります。GitHub 自身のプライバシーに関する声明をご覧ください。</p></div>
+<div><h3>他サイトへのリンク</h3><p>映画、アプリ、ポッドキャスト、記事は、他団体のウェブサイトで開きます。それぞれに独自の規約とプライバシーポリシーがあります。ほとんどは英語です。無料のものも、登録や購読が必要なものもあります。</p></div>
+<div><h3>内容の確認方法</h3><p>カトリックの教えに関する記述は、2026年12月に Magisterium AI を用いて教会文書と照合しました。健康に関する研究は PubMed から引用し、各研究へのリンクを付けています。この日本語版は、英語の原文を人工知能の助けを借りて翻訳したもので、日本語を母語とするカトリック信者による校閲はまだ受けていません。誤りにお気づきの際はお知らせください。</p></div>
+<div><h3>このサイトがそうでないもの</h3><p>医療上、心理上、法律上の助言ではなく、医師、セラピスト、司祭、小教区の代わりになるものでもありません。</p></div>
+<div><h3>画像</h3><p>絵画はパブリックドメインの作品で、複製はウィキメディア・コモンズによります。フォントは Cormorant Garamond、Cormorant SC、EB Garamond で、SIL オープンフォントライセンスに基づきます。</p></div>
+</div>
+<p class="back"><a href="https://linkbio.co/Godislove">連絡先：Christ Embraced リンクページ →</a>   <a href="#contents">目次へ戻る</a></p>
+</main>
+<style>
+.num,.k,.bar nav a,.roomnav a,.time small,.wv dt,.ch b,.back,.ask h3,.hero cite,.key i,.k i{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.num,.k,.wv dt,.time small{color:var(--rubric)}
+.time .tW small{background:var(--lapis);color:var(--ink)}.time .tT small{color:var(--ink)}
+.key i,.k i{background:var(--lapis);color:var(--ink);font-size:11px}
+.d,.steps span,.stages span,.three p,.time p,.ch p,.key,.next span{font-size:17px;line-height:1.5}
+figcaption{font-size:15px;border-left:1px solid var(--gold)}figcaption b{font:italic 500 20px/1.25 var(--display)}
+footer p{font-size:15.5px}
+.n,.steps b,.stages b,.three h3,.time b,summary{font-family:var(--display);font-weight:500}
+.n{font-size:25px}.steps b{font-size:clamp(24px,3.2vw,31px)}.stages b{font-size:22px}.three h3{font-size:25px}.time b{font-size:25px}summary{font-size:23px}
+.wv dd{font-size:17.5px}.wv h3{color:var(--ink);font-weight:500;font-size:31px}
+.note,.aside,.door h3,details p{font-family:var(--serif)}.note{font-size:19px}
+.lede{font-size:20px}
+.big::first-letter,.path h2::first-letter,.become h2::first-letter,.room h2::first-letter,.ask h2::first-letter,.coll h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.r,.steps,.doors,.stages,.time,.wvs,.roomnav,.hang,.ways,.three,.prayers,.heart,.two,.docs,.msec,.tocg{clear:both}
+.list .r:first-of-type{margin-top:8px}
+.room figure img,.ask figure img,.hang img,.hero figure img,.fig img{box-shadow:none;border:1px solid var(--gold);padding:6px;background:#fff;outline:1px solid var(--gold);outline-offset:3px}
+.room figure,.ask figure,.hang figure,.hero figure,.fig{padding:4px}
+.doors button{font:500 18px var(--serif)}
+.doors button[aria-selected=true]{background:var(--lapis);border-color:var(--gold);color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
+.steps i,.time time,.stages li::before{color:var(--gold);font-weight:500}
+.bar{border-bottom:1px solid var(--gold)}#q{font:400 17px var(--serif)}
+footer .bless{color:var(--ink)}
+.grp{font:500 30px/1.2 var(--display);margin:46px 0 10px;clear:both}
+.pray2{clear:both;max-width:36em;margin:10px auto 44px;padding:30px 24px 26px;border:3px double var(--gold);background:var(--tint);text-align:center}
+.pray2 ol{list-style:none;margin:14px 0 0;padding:0}.pray2 li{font:italic 400 19px/1.5 var(--serif);margin-bottom:8px}.pray2 li.lead{font:500 26px/1.25 var(--display);font-style:normal;margin-bottom:12px}.pray2 li.inv{font-style:normal}.pray2 li.amen{font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:var(--rubric);margin:10px 0 0}
+.pray2 .ref{margin-top:14px}
+.heartsec{margin-top:56px;padding-top:30px;border-top:1px solid var(--gold);clear:both}.heartsec>.grp{margin-top:6px}
+.ref{margin:6px 0 0;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric)}
+.beat{margin:0;padding:0;list-style:none;border-top:1px solid var(--gold)}.beat li{padding:10px 0;border-bottom:1px solid var(--rule);font:italic 400 18px/1.45 var(--serif)}
+.chips2{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.chips2 li{border:1px solid var(--gold);padding:6px 12px;font:500 18px var(--display);background:#fff}.chips2 li:nth-child(odd){background:var(--lapis)}
+.msec{scroll-margin-top:60px}.msec .note{margin-bottom:10px}
+.toc{padding:60px 0 10px;scroll-margin-top:50px}.toc h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 24px}
+.toc h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.tocg{clear:both;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 40px}
+.tocg h3{font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--rubric);padding-bottom:8px;border-bottom:1px solid var(--gold);margin:14px 0 0}
+.tocg a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;font:500 23px/1.2 var(--display);padding:11px 0;border-bottom:1px solid var(--rule)}
+.tocg h3 i{font-style:normal;color:var(--gold);margin-right:.8em}.tocg p{margin:8px 0 2px;font:italic 400 16px/1.4 var(--serif);color:var(--soft)}.tocl{margin:0 0 6px;max-width:34em}
+.pager{clear:both;display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;margin:56px 0 30px;padding:18px 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--rule)}
+.pager a{text-decoration:none}.pager small{display:block;font:600 11px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--rubric)}
+.pager b{display:block;font:500 clamp(18px,3.4vw,24px)/1.2 var(--display)}.pager a:hover b{font-style:italic}
+.pager .nx{text-align:right}.pager .ct{font:600 11px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+@media (max-width:560px){.pager{grid-template-columns:1fr 1fr}.pager .ct{grid-column:1/-1;grid-row:2;text-align:center}}
+.tocg a::after{content:'\2192';color:var(--gold)}.tocg a:hover{font-style:italic}
+.fig .aside,figure .aside{font-size:16px;margin-top:10px}
+.docs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 34px;border-top:1px solid var(--gold)}
+.docs li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.docs b{display:block;font:500 24px/1.2 var(--display)}
+.docs small{display:block;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric);margin:3px 0 5px}
+.docs p{margin:0;font-size:17px;line-height:1.45;color:var(--soft)}
+.time a,.three a{text-underline-offset:3px}
+.ways{list-style:none;margin:0 0 40px;padding:0;border-top:1px solid var(--gold)}
+.ways li{display:grid;grid-template-columns:clamp(64px,11vw,130px) 1fr;gap:4px 22px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.ways li>*{grid-column:2}.ways .rn{grid-column:1;grid-row:1/span 5;font:500 clamp(46px,7vw,84px)/.9 var(--display);color:var(--gold)}
+.ways small{font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.ways b{font:500 clamp(26px,3.4vw,34px)/1.15 var(--display)}
+.ways p{margin:4px 0 0;max-width:38em}.ways p span{font:600 12px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-right:8px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,80px);align-items:start;margin:30px 0 20px}
+.heart{margin-top:70px;padding-top:50px;border-top:1px solid var(--gold)}
+.heart h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+.heart h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.voices{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.voices li{padding:18px 0;border-bottom:1px solid var(--rule)}
+.voices q{display:block;font:italic 500 clamp(22px,2.8vw,28px)/1.3 var(--display);quotes:none}
+.voices small{display:block;margin-top:4px;font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.voices p{margin:6px 0 0;color:var(--soft);font-size:17px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.fig{max-width:440px}}
+</style>
+<style>
+footer{background:var(--tint);border-top:1px solid var(--gold);padding:60px 0 80px;text-align:center}
+footer .bless{font:400 clamp(34px,6vw,64px)/1.05 var(--display);margin:0 0 18px}
+footer p{margin:0 auto;max-width:36em;font-size:13px;color:var(--soft)}
+</style>
+<footer><div class="wrap">
+<div class="orn"><i></i></div>
+<p class="bless">ありのままでおいでください。<br/>あなたは待たれています。</p>
+<p>Christ Embraced が集めた図書館。リンクは他団体のサイトやアプリに通じており、ほとんどは英語です。無料のものも、購読や小教区コードが必要なものもあります。絵画はパブリックドメインの作品で、複製はウィキメディア・コモンズによります。</p>
+<p style="margin-top:10px">カトリックの教えに関する記述、入信の段階、教会史の年代は、2026年12月に Magisterium AI を用いて教会文書と照合しました。他の伝統自身の信仰についての要約は一般的な説明です。その伝統の教師たちにも尋ねてみてください。</p>
+<p style="margin-top:10px">健康に関する研究は PubMed から引用し、各研究へのリンクを付けています。このサイトのいかなる内容も医療上の助言ではありません。</p>
+<p class="back" style="margin-bottom:0"><a href="#about">このサイトについて・プライバシー</a>   <a href="#contents">目次</a></p>
+</div></footer>
+<script>
+(function(){
+  var q=document.getElementById('q'),none=document.getElementById('none');
+  var rooms=[].slice.call(document.querySelectorAll('.room'));
+  var extras=[].slice.call(document.querySelectorAll('.libhead,.ask,.prayers,.coll,.key'));
+  function run(){
+    var t=q.value.trim().toLowerCase(),any=false;
+    rooms.forEach(function(s){
+      var shown=0;
+      s.querySelectorAll('.r').forEach(function(el){var ok=!t||el.textContent.toLowerCase().indexOf(t)>-1;el.hidden=!ok;if(ok)shown++;});
+      s.hidden=!shown;if(shown)any=true;
+    });
+    extras.forEach(function(e){e.hidden=!!t});
+    none.hidden=any;
+  }
+  q.addEventListener('input',function(){if(cur!=='library'){history.replaceState(null,'','#library');route()}run()});run();
+  document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href').split('#')[0]+location.hash})});
+  var tabs=[].slice.call(document.querySelectorAll('.doors button'));
+  function pick(b){tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.d).hidden=!on})}
+  tabs.forEach(function(b){b.addEventListener('click',function(){pick(b)})});pick(tabs[0]);
+  var cur='home';
+  function route(){
+    var h=location.hash.slice(1),el=h&&document.getElementById(h),root=el&&el.closest('[data-view]');
+    cur=root?root.dataset.view:'home';
+    document.querySelectorAll('[data-view]').forEach(function(e){e.hidden=e.dataset.view!==cur});
+    if(el&&el!==root&&!el.hidden){el.scrollIntoView({behavior:'instant'})}else{scrollTo({top:0,behavior:'instant'})}
+    document.querySelectorAll('.bar nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+(cur==='home'?(h==='contents'?'contents':'start'):cur))});
+  }
+  addEventListener('hashchange',route);route();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

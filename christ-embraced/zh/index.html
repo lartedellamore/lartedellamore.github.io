@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans">
+<head>
+<link href="https://lartedellamore.github.io/christ-embraced/" hreflang="en" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/nl/" hreflang="nl" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/es/" hreflang="es" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/zh/" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/ja/" hreflang="ja" rel="alternate"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Christ Embraced 天主教图书馆</title>
+<meta content="一座免费的天主教图书馆，献给每一位探索信仰的人：从哪里开始、圣多玛斯·阿奎纳的五路论证、教会圣师、参观教堂、成为天主教徒，还有电影、音乐、应用程序等等。" name="description"/>
+<meta content="Christ Embraced" property="og:title"/>
+<meta content="一座为理智、也为心灵而设的天主教图书馆。" property="og:description"/>
+<meta content="https://lartedellamore.github.io/christ-embraced/art/wilton.jpg" property="og:image"/>
+<meta content="website" property="og:type"/>
+<meta content="一座天主教资源图书馆，风格如同现代的泥金手抄本，献给每一位探索信仰的人。内有向天主圣三的祈祷、圣多玛斯·阿奎纳的五路论证、圣家的耶稣圣心、圣母无玷圣心与圣若瑟至洁之心，以及《天主教教理》论德行、恶习与荣福直观。选择你的起点，走三步小路；了解一个人如何成为天主教徒；浏览十一间展厅的链接，每间悬挂一幅著名的圣画；阅读与世界各宗教并列的教会历史年表；并排比较各种世界观。像一本书那样打开。白色羊皮纸，淡蓝底上的金色首字母，明亮的文艺复兴绘画。" name="claude:search"/>
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:italic;font-display:swap;src:url(../fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/eb-garamond-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/eb-garamond-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/eb-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant SC";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/cormorant-sc-latin-600-normal.woff2) format("woff2")}
+/* Plan: a book of hours made modern. White vellum, blue-black ink, gilded initials on pale lapis, rose rubrics, luminous paintings framed in a double gold line. */
+:root{--wall:#fff;--paper:#fff;--ink:#2a3f5f;--soft:#566b88;--rule:#e6dab4;--sage:#e8eef8;--gold:#a8842c;--tint:#fbf8ef;--lapis:#dfe9f6;--rubric:#a5506a;
+--display:"Cormorant Garamond",Georgia,serif;--serif:"EB Garamond",Georgia,serif;--sans:"EB Garamond",Georgia,serif;--label:"Cormorant SC","EB Garamond",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--serif)}
+body::before{content:"";position:fixed;inset:7px;border:1px solid var(--gold);pointer-events:none;z-index:60}
+a{color:inherit}img{max-width:100%;height:auto;display:block}figure{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}h1,h2{color:var(--ink);font-weight:500}
+.view{padding-top:70px;padding-bottom:40px}.big{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}.lede{max-width:36em;font:400 18px/1.6 var(--serif);margin:0 0 28px}
+.emblem{width:150px;height:auto;display:block;margin:0 auto 6px;fill:none;stroke:var(--gold);stroke-width:1.4}
+.num{margin:0;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+figcaption{margin-top:12px;padding-left:12px;border-left:1px solid var(--gold);font-size:12px;line-height:1.5;color:var(--soft)}
+figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink)}figcaption span{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>.d a,.langs a{color:inherit;text-decoration:underline;text-underline-offset:3px}.langs{margin:8px 0 0;font-size:16px;line-height:1.7;color:var(--soft)}</style><style id="langcss">details.lang{background:var(--paper);z-index:9}details.lang:hover{background:var(--paper)}details.lang summary{list-style:none;cursor:pointer}details.lang summary::-webkit-details-marker{display:none}details.lang div{position:absolute;right:-1px;top:100%;margin-top:6px;background:var(--paper);border:1px solid var(--gold);display:grid;min-width:9em}details.lang div a{padding:10px 14px;text-decoration:none;color:var(--ink);white-space:nowrap;letter-spacing:.04em;font:500 17px var(--serif);text-transform:none}details.lang div a:hover{background:var(--lapis)}</style><style>html{--serif:"EB Garamond","Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;--display:"Cormorant Garamond","Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;--label:"Cormorant SC","Songti SC","STSong","Noto Serif CJK SC","SimSun",serif}body *{font-style:normal!important}</style></head>
+<body>
+<style>
+#intro{position:fixed;inset:0;z-index:50;background:#fff;overflow:hidden auto;transition:opacity 1s ease .75s}
+#intro.go{opacity:0;pointer-events:none}
+.gate{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:56px 22px 30px;text-align:center;transition:opacity .5s}
+.burst{position:relative;width:84px;height:84px;margin-bottom:14px}
+.burst svg{position:absolute;left:50%;top:50%;width:2400px;height:2400px;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
+.burst path{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-dasharray:1;animation:draw 1.6s cubic-bezier(.5,0,.2,1) backwards,dim 1.4s ease 2.8s forwards}
+.burst path:nth-child(2){animation-delay:.3s,2.8s}.burst path:nth-child(3){animation-delay:.6s,2.8s}.burst path:nth-child(4){animation-delay:.9s,2.8s}.burst path:nth-child(5){animation-delay:1.2s,2.8s}
+.gate .num{position:relative;animation:rise 1s ease 2.8s backwards}
+.five{position:relative;list-style:none;margin:10px 0 0;padding:0;text-align:left}
+.five li{display:grid;grid-template-columns:2.3em 1fr;font:500 clamp(18px,4.6vw,22px)/1.25 var(--display);padding:4px 0;animation:rise .9s ease backwards}
+.five em{display:block;font:italic 400 .82em/1.3 var(--serif);color:var(--soft)}
+.thisis{position:relative;margin:14px 0 0;font:500 clamp(22px,5.6vw,28px)/1.2 var(--display);color:var(--gold);animation:rise 1.1s ease 6.4s backwards}
+.thisis small{white-space:nowrap;display:block;margin-top:4px;font:600 12px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.five i{font:600 .8em var(--label);font-style:normal;color:var(--gold);letter-spacing:.1em;padding-top:.2em}
+.five li:nth-child(1){animation-delay:3.2s}.five li:nth-child(2){animation-delay:3.8s}.five li:nth-child(3){animation-delay:4.4s}.five li:nth-child(4){animation-delay:5s}.five li:nth-child(5){animation-delay:5.6s}
+.burst .glow{position:absolute;left:50%;top:50%;width:62vmin;height:62vmin;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(244,226,160,.8) 13%,rgba(223,233,246,.5) 38%,rgba(255,255,255,0) 68%);animation:bloom 1.6s cubic-bezier(.2,.7,.2,1) 1.9s backwards,beat 1.5s ease-in-out 3.6s infinite;transition:transform 1.5s cubic-bezier(.6,0,.3,1)}
+.burst .cap{position:relative;display:grid;place-items:center;width:84px;height:84px;font:600 66px/1 var(--display);color:var(--gold);border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis);animation:rise 1s ease 2.3s backwards}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes dim{to{opacity:.28}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes bloom{from{transform:translate(-50%,-50%) scale(0);opacity:0}}
+@keyframes beat{0%,100%{transform:translate(-50%,-50%) scale(1)}12%{transform:translate(-50%,-50%) scale(1.07)}24%{transform:translate(-50%,-50%) scale(1)}36%{transform:translate(-50%,-50%) scale(1.045)}50%{transform:translate(-50%,-50%) scale(1)}}
+.gate .num{position:relative;animation:rise 1s ease 2.7s backwards}
+.prayer{position:relative;list-style:none;margin:16px 0 0;padding:0;max-width:30em}
+.prayer li{font:italic 400 clamp(18px,4.4vw,22px)/1.45 var(--serif);color:var(--ink);margin:0 0 9px;animation:rise 1.1s ease backwards}
+.prayer li:first-child{font:500 clamp(22px,5.6vw,30px)/1.2 var(--display);font-style:normal;margin-bottom:12px}
+.prayer li:last-child{font-style:normal;color:var(--rubric);font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+.prayer li:nth-child(1){animation-delay:3.2s}.prayer li:nth-child(2){animation-delay:4.4s}.prayer li:nth-child(3){animation-delay:5.6s}.prayer li:nth-child(4){animation-delay:6.8s}.prayer li:nth-child(5){animation-delay:8s}.prayer li:nth-child(6){animation-delay:9.2s}.prayer li:nth-child(7){animation-delay:10.2s}
+.aug{position:relative;margin:18px 0 0;max-width:24em;font:italic 400 clamp(18px,4.6vw,23px)/1.4 var(--serif);animation:rise 1.2s ease 7.6s backwards}
+.aug cite{display:block;margin-top:10px;font:600 13px var(--label);letter-spacing:.16em;font-style:normal;text-transform:uppercase;color:var(--rubric)}
+.gate h2{position:relative;font-size:clamp(38px,9.5vw,60px);line-height:1;margin:18px 0 0;animation:rise 1s ease 8.8s backwards}
+#enter{position:relative;margin-top:20px;font:600 14px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:#fff;border:1px solid var(--gold);padding:14px 28px;cursor:pointer;animation:rise 1s ease 9.4s backwards}
+#enter:hover{background:var(--lapis)}
+#skip{position:fixed;z-index:3;top:20px;right:22px;font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);background:none;border:0;cursor:pointer;padding:8px}
+#intro.go .gate,#intro.go #skip{opacity:0}
+@media (max-height:780px){.gate{padding:44px 22px 22px}.burst,.burst .cap{width:60px;height:60px}.burst .cap{font-size:46px}.burst{margin-bottom:10px}.five li{font-size:17px;padding:2px 0}.thisis{margin-top:8px;font-size:21px}.aug{margin-top:12px;font-size:17px}.aug cite{margin-top:6px}.gate h2{font-size:34px;margin-top:12px}#enter{margin-top:14px;padding:12px 24px}}
+@media (min-width:700px) and (min-height:781px) and (max-height:960px){.gate{padding:40px 22px 40px}.five li{font-size:19px;padding:2px 0}.thisis{font-size:24px;margin-top:10px}.aug{font-size:19px;margin-top:12px}.gate h2{font-size:44px;margin-top:12px}#enter{margin-top:14px}}
+body.locked{overflow:hidden}
+</style>
+<div aria-label="欢迎" id="intro" role="dialog">
+<button id="skip" type="button">跳过</button>
+<div class="gate">
+<div aria-hidden="true" class="burst">
+<svg viewbox="-1200 -1200 2400 2400"><path d="M-1200 -260L0 0" pathlength="1"></path><path d="M-760 -1200L0 0" pathlength="1"></path><path d="M0 -1200L0 0" pathlength="1"></path><path d="M760 -1200L0 0" pathlength="1"></path><path d="M1200 -260L0 0" pathlength="1"></path></svg>
+<div class="glow"></div>
+<span class="cap">C</span>
+</div>
+<p class="num">五路论证 · 圣多玛斯·阿奎纳</p>
+<ol class="five"><li><i>I</i><span>万物在变化<em>所以有一位第一推动者，自身不被推动</em></span></li><li><i>II</i><span>万物皆有原因<em>所以有一个第一原因</em></span></li><li><i>III</i><span>万物本可以不存在，却存在着<em>所以有一位必然的存有</em></span></li><li><i>IV</i><span>万物有善，且有的更善<em>所以有一切美善的根源</em></span></li><li><i>V</i><span>万物趋向目的<em>所以有一位引导它们的智慧</em></span></li></ol>
+<p class="thisis">“……这就是我们所称的天主。”<small>《神学大全》第一集，第二题，第三节</small></p>
+<blockquote class="aug">“主，你为你自己造了我们，我们的心得不到安息，直到安息在你怀中。”<cite>圣奥思定，《忏悔录》</cite></blockquote>
+<h2>Christ Embraced</h2>
+<button id="enter" type="button">在惊奇中学习</button>
+</div>
+</div>
+<script>
+(function(){
+  var intro=document.getElementById('intro');
+  if(location.hash.length>1){intro.remove();return}
+  document.body.classList.add('locked');
+  var go=function(){
+    intro.classList.add('go');document.body.classList.remove('locked');
+    setTimeout(function(){intro.remove()},1900);
+  };
+  document.getElementById('enter').addEventListener('click',go);document.getElementById('skip').addEventListener('click',go);
+})();
+</script>
+<style>
+.hero{text-align:center;padding:26px 0 50px}
+.top{display:flex;justify-content:space-between;gap:16px;padding:8px 0 34px;font:600 13px var(--label);letter-spacing:.16em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.top b{font:italic 500 21px var(--display);letter-spacing:0}
+.hero h1{font-size:clamp(54px,13vw,150px);line-height:.95;letter-spacing:-.01em;margin:6px 0 0}
+.hero h1 i{font-style:normal;display:inline-block;color:var(--gold);font-weight:600;padding:.02em .14em 0;margin-right:.06em;border:4px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/10px 10px var(--lapis)}
+.hero blockquote{margin:30px auto 0;max-width:26em;font:italic 400 clamp(19px,2.6vw,24px)/1.5 var(--serif)}
+.hero cite{display:block;margin-top:10px;font-style:normal;color:var(--rubric)}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:34px auto;max-width:340px}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:var(--gold)}
+.orn i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+.hero figure{max-width:820px;margin:0 auto}.hero figcaption{text-align:left}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin:40px 0 60px}
+.next a{display:block;text-decoration:none;border-top:1px solid var(--gold);padding:18px 0}
+.next b{display:block;font:500 clamp(26px,3.6vw,36px)/1.1 var(--display)}.next span{color:var(--soft)}.next a:hover b{font-style:italic}
+@media(max-width:620px){.top .mid{display:none}}
+</style>
+<header class="hero" data-view="home">
+<div class="wrap">
+<div class="top"><b>Christ Embraced</b><span class="mid">为理智，也为心灵</span><a href="#start">从这里开始</a></div>
+<p class="num">一座为所有心存疑问的人而设的天主教图书馆</p>
+<h1><i>C</i>hrist Embraced</h1>
+<blockquote>“亲爱的，我祈求你们心灵的眼睛蒙受光照，认识圣徒们光荣的产业。”<cite>据厄弗所书 1:18</cite></blockquote>
+<div class="orn"><i></i></div>
+<figure><img alt="威尔顿双联画，佚名画师" height="750" src="../art/wilton.jpg" width="960"/><figcaption><b>威尔顿双联画</b><span>佚名画师，约1395–99</span><span>伦敦国家美术馆</span></figcaption></figure>
+</div>
+</header>
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--gold)}
+.bar .wrap{display:flex;gap:20px;align-items:center}
+.bar nav{display:flex;gap:22px;overflow-x:auto;min-width:0;flex:1;scrollbar-width:none;padding:14px 0}
+.bar nav a{white-space:nowrap;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.lang{flex:none;font:600 13px var(--label);letter-spacing:.16em;text-decoration:none;color:var(--ink);border:1px solid var(--gold);padding:5px 9px}.lang:hover{background:var(--lapis)}
+@media(max-width:620px){.bar .wrap{position:relative}.lang{position:absolute;right:16px;top:10px}#q{margin-right:56px}}
+.bar nav a.on{border-bottom:1px solid var(--gold);padding-bottom:4px}
+.bar nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#q{flex:0 0 170px;min-width:0;font:400 15px var(--sans);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--gold);border-radius:0;padding:6px 0}
+#q::placeholder{color:var(--soft)}
+@media(max-width:620px){.bar .wrap{flex-direction:column-reverse;align-items:stretch;gap:0;padding-top:8px}#q{flex:auto}}
+</style>
+<div class="bar"><div class="wrap">
+<nav aria-label="页面"><a href="#contents">目录</a><a href="#start">开始</a><a href="#media">电影 · 音乐 · 应用</a><a href="#library">图书馆</a></nav>
+<details class="lang"><summary lang="zh-Hans" aria-label="Language">中文</summary><div><a href="../" hreflang="en" lang="en">English</a><a href="../nl/" hreflang="nl" lang="nl">Nederlands</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a></div></details>
+<input aria-label="搜索图书馆" id="q" placeholder="搜索图书馆" type="search"/>
+</div></div>
+<style>
+.path,.become{padding:70px 0 30px;scroll-margin-top:60px}
+.become h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+.path h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.doors{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.doors button{font:500 15px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--gold);padding:12px 16px;cursor:pointer;text-align:left}
+.doors button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.door{margin-bottom:34px}.door h3{font:italic 400 clamp(22px,3.4vw,30px)/1.2 var(--serif);margin-bottom:14px}
+.aside{font:italic 400 16px/1.6 var(--serif);color:var(--soft);margin:14px 0 0;max-width:34em}
+.stages{list-style:none;margin:0 0 34px;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--gold)}
+.stages li{counter-increment:st;padding:16px 16px 18px 0;border-bottom:1px solid var(--rule)}
+.stages li::before{content:counter(st,upper-roman);display:block;font:400 26px var(--display);color:var(--gold)}
+.stages b{display:block;font:400 19px/1.25 var(--serif);margin:4px 0}.stages span{font-size:14px;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin:10px 0 24px}
+.three>div{border-top:1px solid var(--gold);padding:16px 0 18px}
+.three h3{font:400 21px/1.25 var(--serif);margin-bottom:6px}.three p{margin:0;font-size:15px;color:var(--soft)}
+.steps a{display:grid;grid-template-columns:clamp(54px,9vw,110px) 1fr;align-items:baseline;gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.steps i{grid-row:span 2;font:400 clamp(40px,6vw,64px)/1 var(--display);font-style:normal;color:var(--gold)}
+.steps b{font:400 clamp(21px,3vw,28px)/1.2 var(--serif)}
+.steps span{color:var(--soft);font-size:15px}
+.steps a:hover b{font-style:italic}
+.key{margin:18px 0 0;font-size:13px;color:var(--soft)}
+.key i,.k i{font-style:normal;background:var(--sage);color:var(--ink);padding:1px 6px;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+</style>
+<main class="wrap" data-view="home">
+<nav aria-label="目录" class="toc" id="contents">
+<p class="num">全书</p><h2>目录</h2>
+<p class="lede tocl">共六部分，按大多数人走过的顺序排列。从哪里开始都可以；每一页的结尾都会指向下一页。</p>
+<div class="tocg">
+<div><h3><i>I</i>惊奇</h3><p>天主存在吗？人又怎能知道？</p><a href="#fiveways">五路论证，与心</a><a href="#worldviews">世界观比较</a><a href="#why">人们常问的问题</a></div>
+<div><h3><i>II</i>起步</h3><p>最初的实际步骤。</p><a href="#start">你从哪里出发？</a><a href="#visiting">参观教堂</a><a href="#become">成为天主教徒</a></div>
+<div><h3><i>III</i>学习</h3><p>教会教导什么，这些教导从何而来。</p><a href="#moral">《教理》论美善的人生</a><a href="#doctors">教会圣师</a><a href="#history">历史</a><a href="#thebody">身体是为了什么</a></div>
+<div><h3><i>IV</i>祈祷与生活</h3><p>信仰作为每日的生活。</p><a href="#pray">祈祷</a><a href="#hearts">圣家与三颗心</a><a href="#healed">在基督内得医治</a><a href="#wellbeing">健康与身心安适</a><a href="#monastery">在隐修院小住</a></div>
+<div><h3><i>V</i>观看与聆听</h3><p>路上的良伴。</p><a href="#films">电影与剧集</a><a href="#music">音乐</a><a href="#apps">应用程序</a><a href="#podcasts">播客</a><a href="#follow">值得关注的人</a></div>
+<div><h3><i>VI</i>图书馆</h3><p>所有资源，一厅一厅地看。</p><a href="#library">全部十一间展厅</a><a href="#scripture">圣经</a><a href="#collection">画作</a></div>
+</div>
+</nav>
+<section class="path" id="start">
+<p class="num">门厅</p>
+<h2>你从哪里出发？</h2>
+<p class="lede">进入教会的路不止一条。选一句最贴近你的话，走三小步。没有人在计数，你随时可以停下来想一想。</p>
+<div aria-label="起点" class="doors" role="tablist">
+<button aria-selected="true" data-d="d1" role="tab">我不确定天主是否存在</button>
+<button data-d="d2" role="tab">我相信某种存在，或信奉别的宗教</button>
+<button data-d="d3" role="tab">我是基督徒，但不是天主教徒</button>
+<button data-d="d4" role="tab">我领过天主教的洗，后来渐渐疏远了</button>
+<button data-d="d5" role="tab">我准备好了。怎样加入？</button>
+</div>
+<div class="door" id="d1"><h3>从问题开始，而不是从答案开始</h3><ol class="steps">
+<li><a href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><i>1</i><b>看一部 Sycamore 短片</b><span>二十分钟，谈幸福、意义，以及天主是否存在。不要求任何承诺。</span></a></li>
+<li><a href="#fiveways"><i>2</i><b>走一遍阿奎纳的五路</b><span>五个从世界通向天主的简短论证，已有八百年历史，至今仍在被讨论。</span></a></li>
+<li><a href="#visiting"><i>3</i><b>走进一座教堂，只是看看</b><span>在弥撒中坐在后排。这里告诉你会看到什么，免得你感到意外。</span></a></li></ol></div>
+<div class="door" id="d2"><h3>带着你已有的真理同来</h3><ol class="steps">
+<li><a href="#worldviews"><i>1</i><b>并排比较各种世界观</b><span>每一种如何看待天主、人、出了什么问题，以及如何得到医治。</span></a></li>
+<li><a href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><i>2</i><b>用平实的话听听基督信仰的宣讲</b><span>Sycamore 讲解耶稣是谁，并不假定你已经认同。</span></a></li>
+<li><a href="https://app.formed.org/app/collections/116436"><i>3</i><b>看见全貌</b><span>The Catholic Faith Explained，Formed 上的视频课程（英语）。</span></a></li></ol>
+<p class="aside">教会绝不摒弃其他宗教中真的、圣的一切。没有人要求你轻看自己的来处。</p></div>
+<div class="door" id="d3"><h3>你已经是基督内的兄弟或姊妹</h3><ol class="steps">
+<li><a href="https://youtu.be/JohiCo_z3Ng"><i>1</i><b>为什么要做天主教徒，而不只是基督徒？</b><span>Brian Holdsworth 回答多数人最先问的这个问题。</span></a></li>
+<li><a href="https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"><i>2</i><b>读一读教会真正的教导</b><span>《教理简编》用教会自己的话回答了大多数疑问。</span></a></li>
+<li><a href="#become"><i>3</i><b>了解“被接纳”包含什么</b><span>你的洗礼不会重行。你宣认信仰，并领受坚振与圣体。</span></a></li></ol></div>
+<div class="door" id="d4"><h3>你仍然是天主教徒，不必从头开始</h3><ol class="steps">
+<li><a href="https://masstimes.org/"><i>1</i><b>这个主日去望弥撒</b><span>找一个离你近的弥撒时间。悄悄进去就好；没有人会问你这些年去了哪里。</span></a></li>
+<li><a href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><i>2</i><b>去办告解</b><span>不论隔了多久。告诉神父你很久没来了，他会帮你一步步完成。</span></a></li>
+<li><a href="https://hallow.app.link/Bh9px8hHl1b"><i>3</i><b>重新建立每天十分钟的祈祷</b><span>之后，如果你从未领过坚振或初领圣体，可以向堂区询问。</span></a></li></ol></div>
+<div class="door" id="d5"><h3>第一步是一次谈话</h3><ol class="steps">
+<li><a href="https://masstimes.org/"><i>1</i><b>找到离你最近的堂区</b><span>打电话或写电子邮件，说：我想成为天主教徒。请找神父或成人慕道班的负责人。</span></a></li>
+<li><a href="https://ascensionpress.com/blogs/articles/how-to-become-catholic-step-by-step"><i>2</i><b>阅读分步指南</b><span>好让你知道接下来几个月是什么样子。</span></a></li>
+<li><a href="#become"><i>3</i><b>看看整条路</b><span>从最初的询问到复活前夕守夜礼，一个阶段一个阶段。</span></a></li></ol></div>
+<nav aria-label="继续" class="pager"><a class="pv" href="#worldviews"><small>上一步</small><b>世界观比较</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#visiting"><small>下一步</small><b>参观教堂</b></a></nav></section>
+<section class="become" id="become">
+<p class="num">道路</p>
+<h2>一个人如何成为天主教徒</h2>
+<p class="lede">教会称之为“基督徒成人入门圣事”（英语简称 OCIA，旧称 RCIA），也就是慕道过程。这是与团体同行的旅程，不是要考试的课程，时间长短会因人而异。</p>
+<ol class="stages">
+<li><b>询问期</b><span>你提出问题，聆听福音，决定是否继续。没有任何承诺。</span></li>
+<li><b>收录礼</b><span>你被接纳为慕道者，也就是准备领洗的人。</span></li>
+<li><b>慕道期</b><span>学习信仰，以圣经祈祷，参与堂区生活。需要多久，就用多久。</span></li>
+<li><b>甄选礼</b><span>通常在四旬期开始时，教会正式甄选你领受复活节的圣事。</span></li>
+<li><b>净化与光照期</b><span>四旬期：祈祷与悔改的时期。三次考核礼是为你所作的祈祷，绝不是考试。</span></li>
+<li><b>复活前夕守夜礼</b><span>在同一夜领受圣洗、坚振和圣体。</span></li>
+<li><b>释奥期</b><span>复活期：在已领受的圣事中继续成长。</span></li>
+</ol>
+<div class="three">
+<div><h3>从未领洗</h3><p>你走完上面七个阶段，领受圣洗、坚振和圣体。</p></div>
+<div><h3>在其他基督教团体领过洗</h3><p>你的洗礼得到承认，绝不重行。经过适合你的准备，你宣认信仰，被接纳进入圆满的共融，并领受坚振与圣体。</p></div>
+<div><h3>领过天主教的洗，却未受过培育或久已疏远</h3><p>你已经是天主教徒。堂区会帮助你准备领受尚未领过的圣事，告解圣事也随时等着你。</p></div>
+</div>
+<div class="three">
+<div><h3>你的第一台弥撒</h3><p>任何人都可以参加。随众人坐、站、跪，或者一直坐着也可以。领圣体时，请留在座位上；有些地方的习惯是双臂交叉于胸前上前，接受祝福。领受圣体，要等到进入圆满的共融之后。</p></div>
+<div><h3>绝无压力</h3><p>教会教导，信仰必须是自由的行动。任何人都不得被强迫皈依。你受到邀请，答案由你决定。</p></div>
+<div><h3>需要付出什么</h3><p>不需要钱。堂区的准备课程是免费的。它需要的是时间、诚实，以及愿意祈祷的心。</p></div>
+</div>
+<nav aria-label="继续" class="pager"><a class="pv" href="#visiting"><small>上一步</small><b>参观教堂</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#moral"><small>下一步</small><b>《教理》论美善的人生</b></a></nav></section>
+</main>
+<main class="wrap view" data-view="library" id="library">
+<div class="libhead"><p class="num">第 VI 部分 · 图书馆</p><h2 class="big">十一间展厅，每间一幅画</h2>
+<p class="lede">每间展厅汇集了深入了解天主教生活某一方面的最佳去处。随意漫步，或在上方搜索。</p>
+<p class="roomnav"><a href="#believe">I 相信</a><a href="#scripture">II 圣经</a><a href="#teaching">III 训导</a><a href="#pray">IV 祈祷</a><a href="#mass">V 弥撒</a><a href="#healing">VI 医治</a><a href="#body">VII 身体</a><a href="#listen">VIII 聆听</a><a href="#watch">IX 观看</a><a href="#read">X 阅读</a><a href="#deeper">XI 深入</a><a href="#collection">画作</a></p></div>
+<style>
+.roomnav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:14px 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--rule)}
+.roomnav a{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}.roomnav a:hover{text-decoration:underline;text-underline-offset:5px}
+.room,.ask{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,84px);padding:80px 0 20px;scroll-margin-top:50px;align-items:start}
+.room figure,.ask figure{position:sticky;top:76px}
+.room figure img,.ask figure img{width:100%;box-shadow:0 26px 44px -30px #b39a5c}
+.room:nth-of-type(even) figure{order:2}
+.room h2,.ask h2{font-size:clamp(36px,5.4vw,64px);line-height:1.02;margin:10px 0 14px}
+.note{margin:0 0 26px;max-width:32em;font:italic 400 17px/1.6 var(--serif);color:var(--soft)}
+.r{display:grid;grid-template-columns:118px 1fr 20px;gap:2px 16px;padding:16px 0;border-top:1px solid var(--rule);text-decoration:none}
+.list .r:last-child{border-bottom:1px solid var(--rule)}
+.k{grid-row:span 2;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding-top:6px;line-height:1.5}
+.k i{display:table;margin-top:6px}
+.n{font:400 21px/1.25 var(--serif)}
+.d{grid-column:2;font-size:14.5px;color:var(--soft)}
+.go{grid-column:3;grid-row:1;align-self:center;transition:transform .2s}
+a.r:hover .n{font-style:italic}a.r:hover .go{transform:translateX(5px)}
+.ask{background:var(--tint);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);margin:60px -24px 0;padding:70px 24px}
+.ask h3{font:600 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:26px 0 0;padding-bottom:8px;border-bottom:1px solid var(--gold)}
+.ask ol{margin:0;padding:0;list-style:none}
+.ask li{padding:12px 0;border-bottom:1px solid #e0cf9c;font:400 16.5px/1.5 var(--serif)}
+.ask li b{font:600 14px var(--sans)}
+.prayers{padding:34px 0 0}
+.prayers>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px;margin-top:10px;border-top:1px solid var(--gold)}
+details{border-bottom:1px solid var(--rule);padding:13px 0}
+summary{cursor:pointer;font:400 20px var(--serif)}
+details p{margin:8px 0 2px;font:italic 400 16px/1.6 var(--serif)}
+@media(max-width:760px){.room,.ask{grid-template-columns:1fr;padding-top:60px}.room figure,.ask figure{position:static;order:0!important;max-width:440px}.r{grid-template-columns:1fr 20px}.k{grid-row:auto;grid-column:1/-1;padding:0}.k i{display:inline;margin:0 0 0 8px}.n{grid-column:1}.d{grid-column:1}.go{grid-column:2;grid-row:2}}
+#none{padding:70px 0;font:italic 400 19px var(--serif);color:var(--soft)}
+</style>
+<p class="key" style="padding-top:50px"><i>新增</i> 原链接页面上没有   <i>广义基督信仰</i> 由其他基督徒制作：取其所长，但不代表天主教的训导</p>
+<section class="room" id="believe">
+<figure><img alt="授予钥匙，彼得罗·佩鲁吉诺" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>授予钥匙</b><span>彼得罗·佩鲁吉诺，约1481–82</span><span>梵蒂冈城，西斯汀小堂</span></figcaption></figure>
+<div class="list"><p class="num">第 I 厅</p><h2>为什么相信，为什么是天主教</h2><p class="note">基督把钥匙交在伯多禄手中。教会明白自己是被赐予的，不是被发明的。</p>
+<a class="r" href="https://www.sycamore.fm/about-sycamore/what-is-sycamore/"><span class="k">系列短片</span><span class="n">Sycamore</span><span class="d">我们怎样才能找到幸福？人生的意义是什么？天主存在吗？祈祷有用吗？</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://app.formed.org/app/collections/116436"><span class="k">视频课程</span><span class="n">The Catholic Faith Explained</span><span class="d">在 Formed 上完整讲解教会信什么、为什么信。许多堂区提供免费使用。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/JohiCo_z3Ng"><span class="k">视频</span><span class="n">为什么要做天主教徒，而不只是基督徒？</span><span class="d">Brian Holdsworth 回答多数人最先问的这个问题。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/vMEgmq356S0"><span class="k">视频</span><span class="n">天主教的教导在圣经的哪里？</span><span class="d">方济会士 Casey Cole 神父谈圣经与天主教信仰。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://ascensionpress.com/blogs/articles/how-to-become-catholic-step-by-step"><span class="k">指南</span><span class="n">如何成为天主教徒</span><span class="d">从你的第一个问题到被接纳入教会，中间会发生什么。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/BB4YR9R74eg"><span class="k">纪录片</span><span class="n">History Proves Catholicism</span><span class="d">Distinguo 制作的长篇纪录片，从早期教父讲到教义的发展。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.instagram.com/fathermikeschmitz"><span class="k">关注</span><span class="n">Mike Schmitz 神父</span><span class="d">一位神父简短、温暖、清晰的讲解，许多初来者都从他开始。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.wordonfire.org"><span class="k">网站<i>新增</i></span><span class="n">Word on Fire</span><span class="d">Robert Barron 主教关于信仰、美与文化的文章、讲道和影片。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="ask" id="why">
+<figure><img alt="切斯泰洛的圣母领报，桑德罗·波提切利" height="904" loading="lazy" src="../art/cestello.jpg" width="960"/><figcaption><b>切斯泰洛的圣母领报</b><span>桑德罗·波提切利，1489–90</span><span>佛罗伦萨，乌菲兹美术馆</span></figcaption></figure>
+<div>
+<p class="num">插页</p><h2>你可曾问过“为什么”？</h2>
+<p class="note">这事怎能成就？玛利亚也向天使提了一个问题。这些问题可以独自细想，也可以带给一位看法不同的朋友。</p>
+<h3>实在与存在</h3><ol>
+<li><b>起源。</b> 如果宇宙有一个开始，这难道不意味着有一个在时空之外的原因吗？</li>
+<li><b>虚无。</b> 没有造物主，“有”怎么能从“无”中而来？</li>
+<li><b>精细调节。</b> 如果宇宙为生命而精细调节，这难道不是有一位设计者的迹象吗？</li></ol>
+<h3>道德与意义</h3><ol>
+<li><b>客观道德。</b> 没有天主，你凭什么说某件事客观上是错的，而不只是个人偏好或社会约定？</li>
+<li><b>目的。</b> 如果没有更高的存在，人的生命凭什么比一块石头或一棵树更有内在价值？</li>
+<li><b>价值。</b> 如果我们只是一堆没有灵魂的原子，为什么我们会有是非之感，或渴望超越的意义？</li></ol>
+<h3>逻辑与意识</h3><ol>
+<li><b>理性。</b> 如果你的大脑只是无计划的进化的产物，你为什么相信自己的推理能发现客观真理？</li>
+<li><b>逻辑。</b> 逻辑法则从何而来？它们为什么是非物质的？</li></ol>
+<h3>为了坦诚的对话</h3><ol>
+<li><b>开放。</b> 要怎样你才会相信天主？你有可能被说服吗？</li>
+<li><b>证据。</b> 你愿意跟随证据，无论它把你带到哪里吗？</li>
+<li><b>定义。</b> 当你说不相信天主时，你所拒绝的天主究竟是怎样的？</li></ol>
+</div>
+</section>
+<section class="room" id="scripture">
+<figure><img alt="圣母领报，列奥纳多·达·芬奇" height="435" loading="lazy" src="../art/leoann.jpg" width="960"/><figcaption><b>圣母领报</b><span>列奥纳多·达·芬奇，约1472–76</span><span>佛罗伦萨，乌菲兹美术馆</span></figcaption></figure>
+<div class="list"><p class="num">第 II 厅</p><h2>圣经</h2><p class="note">天使在玛利亚读经的书桌旁找到了她。天主教圣经共 73 卷，旧约 46 卷，新约 27 卷；从一部福音读起吧，《玛尔谷福音》最短。</p>
+<a class="r" href="https://open.spotify.com/show/4Pppt42NPK2XzKwNIoW7BR"><span class="k">播客</span><span class="n">一年读完圣经</span><span class="d">用 365 集短节目读完并讲解整部圣经。一年中任何一天都可以开始。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bible.usccb.org/daily-bible-reading"><span class="k">每日<i>新增</i></span><span class="n">今日弥撒读经</span><span class="d">今天全世界每一座天主教堂所听的读经。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bible.usccb.org/bible"><span class="k">在线阅读<i>新增</i></span><span class="n">在线圣经</span><span class="d">完整的天主教译本（NABRE，英语），附注释，免费阅读。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://bibleproject.com"><span class="k">动画<i>广义基督信仰</i></span><span class="n">BibleProject</span><span class="d">用动画概览圣经的每一卷和每一个主题。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://get.theapp.co/b170"><span class="k">应用<i>广义基督信仰</i></span><span class="n">Street Light</span><span class="d">用说唱和音乐讲圣经。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ignatianspirituality.com"><span class="k">操练<i>新增</i></span><span class="n">以圣经祈祷</span><span class="d">依纳爵式的方法：慢慢阅读，把自己放进福音的场景里。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="teaching">
+<figure><img alt="圣体争辩，拉斐尔" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>圣体争辩</b><span>拉斐尔，1509–10</span><span>梵蒂冈城，签字厅</span></figcaption></figure>
+<div class="list"><p class="num">第 III 厅</p><h2>教会教导什么</h2><p class="note">天与地聚在一枚小小的白色圣体周围。原始文献，由梵蒂冈免费提供。</p>
+<a class="r" href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM"><span class="k">参考</span><span class="n">天主教教理</span><span class="d">共四卷：信仰的宣认、基督奥迹的庆典、在基督内的生活、基督徒的祈祷。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"><span class="k">参考<i>新增</i></span><span class="n">天主教教理简编</span><span class="d">同样的信仰，以简短的问答写成。一个更平易的起点。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://ascensionpress.com"><span class="k">播客<i>新增</i></span><span class="n">一年读完教理</span><span class="d">Mike Schmitz 神父每天一集，读完整部教理。可在 Ascension 或任何播客应用中找到。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.youcat.org"><span class="k">书与应用<i>新增</i></span><span class="n">YOUCAT</span><span class="d">为青年人写的教理，语言清楚明白。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm"><span class="k">文献<i>新增</i></span><span class="n">梵蒂冈第二届大公会议</span><span class="d">十六份文献：四份宪章、九份法令、三份宣言。可从《教会宪章》和《天主的启示教义宪章》读起。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va"><span class="k">网站<i>新增</i></span><span class="n">圣座</span><span class="d">历任教宗的通谕、讲道和书信全文。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="pray">
+<figure><img alt="圣母领报，安杰利科修士" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>圣母领报</b><span>安杰利科修士，约1440–45</span><span>佛罗伦萨，圣马尔谷修院</span></figcaption></figure>
+<div class="list"><p class="num">第 IV 厅</p><h2>祈祷与敬礼</h2><p class="note">万福，充满恩宠者。第一句“万福玛利亚”，是天使在一间安静的房间里说出的。从小处开始，持之以恒。</p>
+<a class="r" href="https://hallow.app.link/Bh9px8hHl1b"><span class="k">应用</span><span class="n">Hallow</span><span class="d">引导式祈祷、玫瑰经、助眠默想和每日福音反省。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://link.ascension-app.com/JLwnGim42Ab"><span class="k">应用</span><span class="n">Ascension</span><span class="d">圣经与教理并排对照，配有讲解它们的播客。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#monastery"><span class="k">页面</span><span class="n">在隐修院小住</span><span class="d">作为客人，度过几天静默与祈祷的日子。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.usccb.org/how-to-pray-the-rosary"><span class="k">怎样做<i>新增</i></span><span class="n">诵念玫瑰经</span><span class="d">每一段经文和全部四组奥迹，一步一步来。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ignatianspirituality.com/ignatian-prayer/the-examen/"><span class="k">操练<i>新增</i></span><span class="n">每日省察</span><span class="d">圣依纳爵的晚间祈祷：今天，天主在我生活的哪里？</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://universalis.com"><span class="k">每日<i>新增</i></span><span class="n">时辰礼仪（日课）</span><span class="d">教会自己的每日祈祷，以圣咏为主，早晚诵念。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://pray-as-you-go.org"><span class="k">音频<i>新增</i></span><span class="n">Pray As You Go</span><span class="d">每天约十二分钟的祈祷，配有音乐和圣经，由耶稣会制作。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.thedivinemercy.org"><span class="k">敬礼<i>新增</i></span><span class="n">慈悲敬礼</span><span class="d">借圣傅天娜传下的慈悲串经和讯息：耶稣，我信赖你。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.franciscanmedia.org/saint-of-the-day/"><span class="k">每日<i>新增</i></span><span class="n">每日圣人</span><span class="d">每天清晨认识一位天上的朋友。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section aria-label="最初的祈祷" class="prayers">
+<p class="num">四篇要记在心里的经文</p>
+<div>
+<details><summary>圣号经</summary><p>因父、及子、及圣神之名。阿们。</p></details>
+<details><summary>天主经</summary><p>我们的天父，愿你的名受显扬；愿你的国来临；愿你的旨意奉行在人间，如同在天上。求你今天赏给我们日用的食粮；求你宽恕我们的罪过，如同我们宽恕别人一样；不要让我们陷于诱惑，但救我们免于凶恶。阿们。</p></details>
+<details><summary>圣母经</summary><p>万福玛利亚，你充满圣宠，主与你同在。你在妇女中受赞颂，你的亲子耶稣同受赞颂。天主圣母玛利亚，求你现在和我们临终时，为我们罪人祈求天主。阿们。</p></details>
+<details><summary>圣三光荣经</summary><p>愿光荣归于父、及子、及圣神。起初如何，今日亦然，直到永远。阿们。</p></details>
+</div>
+</section>
+<section class="room" id="mass">
+<figure><img alt="最后的晚餐，列奥纳多·达·芬奇" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>最后的晚餐</b><span>列奥纳多·达·芬奇，约1495–98</span><span>米兰，恩宠圣母堂</span></figcaption></figure>
+<div class="list"><p class="num">第 V 厅</p><h2>弥撒与圣事</h2><p class="note">你们要这样做，来纪念我。达·芬奇画在饭厅墙上的那一幕，在每一座祭台上发生着。天主教生活的核心要亲身去活。</p>
+<a class="r" href="https://masstimes.org/"><span class="k">查询</span><span class="n">查找弥撒</span><span class="d">世界各地离你最近的教堂的弥撒与告解时间。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#visiting"><span class="k">页面</span><span class="n">参观教堂</span><span class="d">第一次来会看到什么，每样东西是什么意思。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><span class="k">圣事<i>新增</i></span><span class="n">告解</span><span class="d">什么是和好圣事，怎样去办，包括在多年之后。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM"><span class="k">教理<i>新增</i></span><span class="n">七件圣事</span><span class="d">圣洗、坚振、圣体、忏悔（也称和好）、病人傅油、圣秩、婚姻。见第二卷。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="healing">
+<figure><img alt="草地上的圣母，拉斐尔" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>草地上的圣母</b><span>拉斐尔，1505–06</span><span>维也纳，艺术史博物馆</span></figcaption></figure>
+<div class="list"><p class="num">第 VI 厅</p><h2>医治</h2><p class="note">一位母亲看顾着玩耍的孩子。献给受伤之处；信仰与良好的专业照护相辅相成。</p>
+<a class="r" href="https://youtu.be/euOy4JuzC3Y"><span class="k">视频</span><span class="n">在耶稣的注视中得医治</span><span class="d">在寻求医治吗？Mike Schmitz 神父和 Miriam James Heidland 修女谈如何让基督按你本来的样子注视你。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="#healed"><span class="k">页面</span><span class="n">在基督内得医治</span><span class="d">教会关于医治的教导，以及它坦诚说明的限度。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="body">
+<figure><img alt="创造亚当，米开朗基罗" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>创造亚当</b><span>米开朗基罗，约1512</span><span>梵蒂冈城，西斯汀小堂</span></figcaption></figure>
+<div class="list"><p class="num">第 VII 厅</p><h2>身体神学</h2><p class="note">因一触而成形：身体是天主所愿意、所爱的。圣若望保禄二世论爱、身体，以及为人的意义。</p>
+<a class="r" href="#thebody"><span class="k">页面</span><span class="n">身体是为了什么</span><span class="d">用十个要点讲明这一教导。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/cqrD-d_jiw8"><span class="k">视频</span><span class="n">身体神学速成课</span><span class="d">Mike Schmitz 神父，第一讲：从起初开始。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/8BH5kaPFCTw"><span class="k">视频</span><span class="n">天主教徒对身体相信什么、不相信什么</span><span class="d">身体为什么重要，为什么绝不只是一个躯壳。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU"><span class="k">播客</span><span class="n">身体神学播客</span><span class="d">一集一集，慢慢展开这一教导。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="listen">
+<figure><img alt="谢主曲圣母，桑德罗·波提切利" height="960" loading="lazy" src="../art/magnificat.jpg" width="960"/><figcaption><b>谢主曲圣母</b><span>桑德罗·波提切利，约1483</span><span>佛罗伦萨，乌菲兹美术馆</span></figcaption></figure>
+<div class="list"><p class="num">第 VIII 厅</p><h2>聆听</h2><p class="note">玛利亚写下她的歌：我的灵魂颂扬上主。适合通勤路上、厨房里和安静的时刻。</p>
+<a class="r" href="https://open.spotify.com/show/4audpwYFJYOGvS5fdXU0Kn"><span class="k">播客</span><span class="n">Catholic Classics</span><span class="d">朗读伟大的灵修著作，并附讲解。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/playlist/6ArbX1KUm3ecS5PNJbC7Qj"><span class="k">歌单</span><span class="n">天主教音乐</span><span class="d">Spotify 上用于祈祷和赞美的天主教音乐歌单。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://open.spotify.com/playlist/3CZtfPXQ3ZZLlKCVvfFG5Y"><span class="k">歌单<i>广义基督信仰</i></span><span class="n">当代基督教音乐</span><span class="d">来自整个基督信仰世界的现代敬拜歌曲。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<section class="room" id="watch">
+<figure><img alt="耶稣显圣容，拉斐尔" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>耶稣显圣容</b><span>拉斐尔，1516–20</span><span>梵蒂冈城，梵蒂冈画廊</span></figcaption></figure>
+<div class="list"><p class="num">第 IX 厅</p><h2>观看</h2><p class="note">他们看见了他的光荣。用故事承载信仰的电影。</p>
+<div class="r"><span class="k">电影，1943年<i>租看或在线观看</i></span><span class="n">圣女之歌（The Song of Bernadette）</span><span class="d">露德的少女看见了圣母，并始终不肯否认。</span></div>
+<div class="r"><span class="k">电影，2004年<i>租看或在线观看</i></span><span class="n">耶稣受难记</span><span class="d">耶稣生命的最后十二小时。画面极为写实。</span></div>
+<div class="r"><span class="k">电影，2020年<i>租看或在线观看</i></span><span class="n">花地玛（Fatima）</span><span class="d">三个牧童与 1917 年在葡萄牙的显现。</span></div>
+<div class="r"><span class="k">电影，2025年<i>租看或在线观看</i></span><span class="n">Carlo Acutis: Roadmap to Reality</span><span class="d">第一位千禧一代的圣人，他对圣体的爱，以及一条穿越数字时代的路。</span></div><a class="r" href="https://www.miracolieucaristici.org/cn/Liste/list.html"><span class="k">展览</span><span class="n">世界圣体奇迹</span><span class="d">圣卡洛·阿库蒂斯创办的展览，一个奇迹接一个奇迹，一个国家接一个国家。</span><span aria-hidden="true" class="go">→</span></a><div class="r"><span class="k">其他语言</span><span class="d"><a href="https://www.miracolieucaristici.org/nd/Liste/list.html" lang="nl" hreflang="nl">Nederlands</a> · <a href="https://www.miracolieucaristici.org/es/Liste/list.html" lang="es" hreflang="es">Español</a> · <a href="https://www.miracolieucaristici.org/fr/Liste/list.html" lang="fr" hreflang="fr">Français</a> · <a href="https://www.miracolieucaristici.org/de/Liste/list.html" lang="de" hreflang="de">Deutsch</a> · <a href="https://www.miracolieucaristici.org/it/Liste/list.html" lang="it" hreflang="it">Italiano</a> · <a href="https://www.miracolieucaristici.org/pr/Liste/list.html" lang="pt" hreflang="pt">Português</a> · <a href="https://www.miracolieucaristici.org/pl/Liste/list.html" lang="pl" hreflang="pl">Polski</a> · <a href="https://www.miracolieucaristici.org/cn/Liste/list.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> · <a href="https://www.miracolieucaristici.org/gp/Liste/list.html" lang="ja" hreflang="ja">日本語</a> · <a href="https://www.miracolieucaristici.org/ar/Liste/list.html" lang="ar" hreflang="ar">العربية</a></span></div><a class="r" href="https://watch.thechosen.tv/"><span class="k">剧集<i>广义基督信仰</i></span><span class="n">The Chosen（拣选）</span><span class="d">从蒙召者的眼中看耶稣的一生。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/qJXmdY4lVR0"><span class="k">电影，2019年</span><span class="n">隐秘的生活（A Hidden Life）</span><span class="d">真福弗朗茨·耶格施泰特，拒绝向希特勒宣誓效忠的奥地利农夫。官方预告片。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/LhIfV67Fnc8"><span class="k">电影，1965年</span><span class="n">音乐之声</span><span class="d">圣召、家庭与勇气，故事的中心是一座修道院。在 YouTube 电影上。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/j2KDj7qxnds"><span class="k">电影，2014年<i>广义基督信仰</i></span><span class="n">上帝未死（God's Not Dead）</span><span class="d">一名学生在哲学课上为自己对天主的信仰辩护。官方预告片。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://youtu.be/eQm6xJ9W-aM"><span class="k">电影，2017年<i>广义基督信仰</i></span><span class="n">重审基督（The Case for Christ）</span><span class="d">一位持怀疑态度的记者着手要推翻耶稣的复活。</span><span aria-hidden="true" class="go">→</span></a>
+<div class="r"><span class="k">电影，2019年<i>租看或在线观看</i></span><span class="n">感谢上帝（By the Grace of God）</span><span class="d">一部法国剧情片，讲述里昂的神职人员性侵幸存者寻求正义。沉重，在入门片单里并不常见。</span></div>
+</div>
+</section>
+<section class="room" id="read">
+<figure><img alt="圣母领报，安杰利科修士" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>圣母领报</b><span>安杰利科修士，约1426</span><span>马德里，普拉多博物馆</span></figcaption></figure>
+<div class="list"><p class="num">第 X 厅</p><h2>阅读</h2><p class="note">书摊开在她的膝上。第一年的十本书，由易到难。</p>
+<div class="r"><span class="k">Scott Hahn 与 Kimberly Hahn<i>新增</i></span><span class="n">甜蜜的归家（Rome Sweet Home）</span><span class="d">一个皈依的故事，读来像朋友写来的信。</span></div>
+<div class="r"><span class="k">里修的圣女小德兰<i>新增</i></span><span class="n">灵心小史</span><span class="d">信赖与爱的神婴小道。</span></div>
+<div class="r"><span class="k">C.S. 路易斯<i>新增</i></span><span class="n">返璞归真</span><span class="d">一位圣公会信徒为所有基督徒共有的信仰所作的论述。</span></div>
+<div class="r"><span class="k">Scott Hahn（斯科特·哈恩）<i>新增</i></span><span class="n">羔羊的晚餐（The Lamb's Supper）</span><span class="d">把弥撒看作地上的天堂。</span></div>
+<div class="r"><span class="k">圣奥思定<i>新增</i></span><span class="n">忏悔录</span><span class="d">那颗不安的心，由他自己道来。</span></div>
+<div class="r"><span class="k">圣方济各·沙雷氏<i>新增</i></span><span class="n">入德之门（成圣捷径）</span><span class="d">给过平凡生活的人的成圣之道。</span></div>
+<div class="r"><span class="k">多默·耿稗思<i>新增</i></span><span class="n">师主篇</span><span class="d">章节短小，可以一次读一章。</span></div>
+<div class="r"><span class="k">G.K. 切斯特顿<i>新增</i></span><span class="n">回到正统</span><span class="d">喜乐、充满悖论、令人振奋。</span></div>
+<div class="r"><span class="k">本笃十六世<i>新增</i></span><span class="n">纳匝肋人耶稣</span><span class="d">一位教宗为主耶稣所绘的肖像。</span></div>
+<div class="r"><span class="k">圣若望保禄二世<i>新增</i></span><span class="n">男和女——天主造了他们</span><span class="d">身体神学的源头。</span></div>
+</div>
+</section>
+<section class="room" id="deeper">
+<figure><img alt="根特祭坛画，胡伯特·凡·艾克与扬·凡·艾克" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>根特祭坛画</b><span>胡伯特·凡·艾克与扬·凡·艾克，1432</span><span>根特，圣巴夫主教座堂</span></figcaption></figure>
+<div class="list"><p class="num">第 XI 厅</p><h2>提问与深入</h2><p class="note">十二块画板环绕着一只羔羊。当问题变得更具体的时候。</p>
+<a class="r" href="https://www.catholic.com"><span class="k">答问<i>新增</i></span><span class="n">Catholic Answers</span><span class="d">对各种质疑和真诚提问的数千条清晰解答。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.newadvent.org"><span class="k">图书馆<i>新增</i></span><span class="n">New Advent</span><span class="d">教父著作、圣多玛斯·阿奎纳的《神学大全》和《天主教百科全书》。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.magisterium.com"><span class="k">工具<i>新增</i></span><span class="n">Magisterium AI</span><span class="d">提出问题，得到取自教会文献并附出处的回答。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.vaticannews.va/en.html"><span class="k">新闻<i>新增</i></span><span class="n">梵蒂冈新闻网</span><span class="d">教宗与普世教会，日日更新。</span><span aria-hidden="true" class="go">→</span></a>
+<a class="r" href="https://www.ewtn.com"><span class="k">媒体<i>新增</i></span><span class="n">EWTN</span><span class="d">天主教电视和广播，每日直播弥撒。</span><span aria-hidden="true" class="go">→</span></a>
+</div>
+</section>
+<p hidden="" id="none">没有找到匹配的内容。试试更简单的词，例如玫瑰经、圣经或电影。</p>
+<style>
+.coll{padding:100px 0 40px;scroll-margin-top:40px}
+.coll h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 30px}
+.hang{columns:3 260px;column-gap:34px}
+.hang figure{break-inside:avoid;margin-bottom:38px}
+</style>
+<section class="coll" id="collection">
+<p class="num">这些墙上的画</p>
+<h2>藏画</h2>
+<div class="hang"><figure><img alt="威尔顿双联画，佚名画师" height="750" loading="lazy" src="../art/wilton.jpg" width="960"/><figcaption><b>威尔顿双联画</b><span>佚名画师，约1395–99</span><span>伦敦国家美术馆</span></figcaption></figure><figure><img alt="授予钥匙，彼得罗·佩鲁吉诺" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>授予钥匙</b><span>彼得罗·佩鲁吉诺，约1481–82</span><span>梵蒂冈城，西斯汀小堂</span></figcaption></figure><figure><img alt="切斯泰洛的圣母领报，桑德罗·波提切利" height="904" loading="lazy" src="../art/cestello.jpg" width="960"/><figcaption><b>切斯泰洛的圣母领报</b><span>桑德罗·波提切利，1489–90</span><span>佛罗伦萨，乌菲兹美术馆</span></figcaption></figure><figure><img alt="圣母领报，列奥纳多·达·芬奇" height="435" loading="lazy" src="../art/leoann.jpg" width="960"/><figcaption><b>圣母领报</b><span>列奥纳多·达·芬奇，约1472–76</span><span>佛罗伦萨，乌菲兹美术馆</span></figcaption></figure><figure><img alt="圣体争辩，拉斐尔" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>圣体争辩</b><span>拉斐尔，1509–10</span><span>梵蒂冈城，签字厅</span></figcaption></figure><figure><img alt="圣母领报，安杰利科修士" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>圣母领报</b><span>安杰利科修士，约1440–45</span><span>佛罗伦萨，圣马尔谷修院</span></figcaption></figure><figure><img alt="最后的晚餐，列奥纳多·达·芬奇" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>最后的晚餐</b><span>列奥纳多·达·芬奇，约1495–98</span><span>米兰，恩宠圣母堂</span></figcaption></figure><figure><img alt="草地上的圣母，拉斐尔" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>草地上的圣母</b><span>拉斐尔，1505–06</span><span>维也纳，艺术史博物馆</span></figcaption></figure><figure><img alt="创造亚当，米开朗基罗" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>创造亚当</b><span>米开朗基罗，约1512</span><span>梵蒂冈城，西斯汀小堂</span></figcaption></figure><figure><img alt="谢主曲圣母，桑德罗·波提切利" height="960" loading="lazy" src="../art/magnificat.jpg" width="960"/><figcaption><b>谢主曲圣母</b><span>桑德罗·波提切利，约1483</span><span>佛罗伦萨，乌菲兹美术馆</span></figcaption></figure><figure><img alt="耶稣显圣容，拉斐尔" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>耶稣显圣容</b><span>拉斐尔，1516–20</span><span>梵蒂冈城，梵蒂冈画廊</span></figcaption></figure><figure><img alt="圣母领报，安杰利科修士" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>圣母领报</b><span>安杰利科修士，约1426</span><span>马德里，普拉多博物馆</span></figcaption></figure><figure><img alt="根特祭坛画，胡伯特·凡·艾克与扬·凡·艾克" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>根特祭坛画</b><span>胡伯特·凡·艾克与扬·凡·艾克，1432</span><span>根特，圣巴夫主教座堂</span></figcaption></figure><figure><img alt="圣多玛斯·阿奎纳的凯旋，贝诺佐·戈佐利" height="1056" loading="lazy" src="../art/aquinas.jpg" width="960"/><figcaption><b>圣多玛斯·阿奎纳的凯旋</b><span>贝诺佐·戈佐利，约1470–75</span><span>巴黎，卢浮宫</span></figcaption></figure><figure><img alt="西斯汀圣母，拉斐尔" height="1316" loading="lazy" src="../art/sistine.jpg" width="960"/><figcaption><b>西斯汀圣母</b><span>拉斐尔，1512–13</span><span>德累斯顿，历代大师画廊</span></figcaption></figure><figure><img alt="可敬者的圣母无染原罪，巴托洛梅·埃斯特万·牟利罗" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>可敬者的圣母无染原罪</b><span>巴托洛梅·埃斯特万·牟利罗，约1678</span><span>马德里，普拉多博物馆</span></figcaption></figure></div>
+</section>
+<nav aria-label="继续" class="pager"><a class="pv" href="#media"><small>上一步</small><b>电影、音乐与应用</b></a><a class="ct" href="#contents">目录</a><span></span></nav></main>
+<style>
+.time{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.time li{display:grid;grid-template-columns:clamp(96px,16vw,180px) 1fr;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.time time{font:400 clamp(19px,2.6vw,26px)/1.2 var(--display);color:var(--gold)}
+.time small{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.time .tW small{background:var(--sage);padding:1px 6px;color:var(--ink)}.time .tT small{border-bottom:1px solid var(--ink);color:var(--ink)}
+.time b{display:block;font:400 21px/1.25 var(--serif);margin:3px 0}.time p{margin:0;font-size:15px;color:var(--soft);max-width:40em}
+.wvs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px 34px;margin-bottom:40px}
+.wv{border-top:1px solid var(--gold);padding-top:14px}
+.wv:first-child{background:var(--tint);padding:14px 16px;border:1px solid var(--gold)}
+.wv h3{font:400 27px/1.15 var(--display);color:var(--gold);margin-bottom:10px}
+.wv dl{margin:0}.wv dt{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+.wv dd{margin:2px 0 0;font:400 15.5px/1.5 var(--serif)}
+.ch{margin-top:14px;padding-top:10px;border-top:1px solid var(--rule)}.ch p{margin:0 0 8px;font-size:14px;color:var(--soft)}.ch b{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.back{margin:30px 0;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+</style>
+<main class="wrap view" data-view="history" id="history">
+<p class="num">第 III 部分 · 学习</p><h2 class="big">两千年，以及在此之前</h2>
+<p class="lede">教会并非出现在一个空白的世界里。这份年表把她的历史放在各大宗教和世界观旁边，也包括天主教徒并不引以为荣的篇章。日期经过选择，许多只是约数。</p>
+<ol class="time"><li class="tW"><time>约公元前 1800 年</time><div><small>世界宗教</small><b>亚巴郎</b><p>按传统，天主召叫亚巴郎，并与他立约。犹太人、基督徒和穆斯林都追溯到他。</p></div></li><li class="tW"><time>约公元前 1500 年</time><div><small>世界宗教</small><b>吠陀</b><p>印度教最古老的经典在印度成形。印度教没有单一的创始人，历经许多世纪发展而成。</p></div></li><li class="tW"><time>约公元前 1250 年</time><div><small>世界宗教</small><b>梅瑟与西乃山</b><p>按传统，出离埃及和颁布法律。这是奠定犹太教的事件。</p></div></li><li class="tW"><time>年代有争议</time><div><small>世界宗教</small><b>查拉图斯特拉（琐罗亚斯德）</b><p>琐罗亚斯德教的波斯先知。学者对他的年代看法不一，约在公元前 1500 年至前 600 年之间。</p></div></li><li class="tW"><time>公元前 6–5 世纪</time><div><small>世界宗教</small><b>导师辈出的世纪</b><p>中国的孔子（公元前 551–前 479 年）；传统上被视为道家之源的老子；印度的大雄与耆那教；以及约公元前 5 世纪的悉达多·乔达摩，即佛陀。</p></div></li><li class="tC"><time>约公元前 6–4 年</time><div><small>教会</small><b>耶稣诞生</b><p>在白冷，大黑落德在位时。基督徒宣认他是降生成人的天主。</p></div></li><li class="tC"><time>约公元 30–33 年</time><div><small>教会</small><b>十字架、复活、五旬节</b><p>耶稣在般雀比拉多执政时被钉十字架，第三日复活。五十天后，圣神降临在宗徒们身上，教会开始了她的使命。</p></div></li><li class="tC"><time>约 50–100 年</time><div><small>教会</small><b>新约成书</b><p>先是保禄的书信，然后是福音和其余各卷。</p></div></li><li class="tC"><time>约 64–67 年</time><div><small>教会</small><b>伯多禄和保禄在罗马去世</b><p>二人都在尼禄时期殉道。确切年份不详。</p></div></li><li class="tC"><time>313</time><div><small>教会</small><b>米兰诏书</b><p>君士坦丁和李锡尼给予基督徒宽容。它并没有使基督信仰成为帝国的国教。</p></div></li><li class="tC"><time>325</time><div><small>教会</small><b>尼西亚大公会议</b><p>第一届大公会议宣认基督是真天主，“与父同性同体”。</p></div></li><li class="tC"><time>381</time><div><small>教会</small><b>君士坦丁堡大公会议</b><p>宣认圣神的天主性，并完成了至今仍在弥撒中诵念的信经。</p></div></li><li class="tC"><time>393 · 397</time><div><small>教会</small><b>圣经书目得以列明</b><p>希波和迦太基的会议列出了被接纳为圣经的各卷，类似的书目也与 382 年的一次罗马会议有关。圣热罗尼莫把它们译成拉丁文。</p></div></li><li class="tC"><time>431 · 451</time><div><small>教会</small><b>厄弗所与加采东</b><p>玛利亚被称为天主之母；基督被宣认为一个位格，具有天主性和人性两个性体。</p></div></li><li class="tC"><time>约 530 年</time><div><small>教会</small><b>圣本笃会规</b><p>隐修院成为欧洲的学校、农场和图书馆。</p></div></li><li class="tW"><time>622</time><div><small>世界宗教</small><b>伊斯兰教</b><p>穆罕默德（约 570–632 年）离开麦加前往麦地那，伊斯兰历由此纪年。</p></div></li><li class="tT"><time>1054</time><div><small>艰难的篇章</small><b>东西方分离</b><p>罗马与君士坦丁堡决裂的惯用年份。实际上分离是数百年间逐渐形成的。1965 年，教宗保禄六世与宗主教雅典纳哥拉撤销了相互的绝罚；圆满的共融尚未恢复。</p></div></li><li class="tT"><time>1095–1291</time><div><small>艰难的篇章</small><b>十字军</b><p>前往圣地的几次大规模武装远征，从乌尔班二世的号召到阿克城陷落。动机混杂，做法常常残暴；对犹太人、穆斯林和东方基督徒而言，是一份痛苦的遗产。</p></div></li><li class="tC"><time>约 1209 年 · 1216 年</time><div><small>教会</small><b>方济各与道明</b><p>方济各的兄弟团体得到教宗的口头批准；宣道会（道明会）获得认可。他们一同以贫穷和宣讲更新了教会。</p></div></li><li class="tC"><time>1265–74</time><div><small>教会</small><b>《神学大全》</b><p>圣多玛斯·阿奎纳把信仰与理性一并阐述。他去世时此书尚未完成。</p></div></li><li class="tW"><time>1469</time><div><small>世界宗教</small><b>锡克教</b><p>古鲁那纳克生于旁遮普，教导对唯一神的虔敬。</p></div></li><li class="tT"><time>1517</time><div><small>艰难的篇章</small><b>宗教改革</b><p>马丁·路德的抗议开启了分裂，产生了新教各团体。英国与罗马的决裂在 1534 年正式确立。</p></div></li><li class="tC"><time>1545–63</time><div><small>教会</small><b>特利腾大公会议</b><p>阐明关于圣经、恩宠和圣事的教义，并改革神职界。</p></div></li><li class="tT"><time>1633</time><div><small>艰难的篇章</small><b>伽利略</b><p>伽利略因教导地球在运动而被判罪。1992 年，圣若望保禄二世承认该案的处理有严重错误，尤其是未能把科学问题与信仰问题区分开来。</p></div></li><li class="tW"><time>18–19 世纪</time><div><small>世界宗教</small><b>启蒙运动与现代无神论</b><p>理性被置于启示的对立面；费尔巴哈、马克思、尼采等思想家主张天主是人的投射。</p></div></li><li class="tW"><time>1863</time><div><small>世界宗教</small><b>巴哈伊信仰</b><p>巴哈欧拉在巴格达宣告他的使命。</p></div></li><li class="tC"><time>1869–70</time><div><small>教会</small><b>梵蒂冈第一届大公会议</b><p>教导信仰与理性，并定断教宗不能错误；这只限于有关信仰与道德的隆重定断，并不是教宗所说的一切。1870 年中止。</p></div></li><li class="tC"><time>1962–65</time><div><small>教会</small><b>梵蒂冈第二届大公会议</b><p>天主教会所承认的第 21 届大公会议。十六份文献，论及教会、圣经、礼仪、宗教自由和其他宗教。</p></div></li><li class="tC"><time>1992</time><div><small>教会</small><b>天主教教理</b><p>圣若望保禄二世颁布四个世纪以来第一部普世教理。</p></div></li><li class="tT"><time>2000</time><div><small>艰难的篇章</small><b>宽恕日</b><p>在禧年的 3 月 12 日，圣若望保禄二世代表教会，为她的子女在历史上所犯的罪，公开祈求天主的宽恕。</p></div></li><li class="tT"><time>2002 年至今</time><div><small>艰难的篇章</small><b>性侵危机</b><p>神职人员对未成年人的性侵，以及对这些事的掩盖，在世界各地被揭露。这是一道深重的伤口，至今仍在面对之中。</p></div></li><li class="tC"><time>2025</time><div><small>教会</small><b>教宗良十四世</b><p>2025 年 5 月 8 日当选，今日圣伯多禄的继承人。</p></div></li></ol>
+
+<nav aria-label="继续" class="pager"><a class="pv" href="#doctors"><small>上一步</small><b>教会圣师</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#thebody"><small>下一步</small><b>身体是为了什么</b></a></nav></main><main class="wrap view" data-view="worldviews" id="worldviews">
+<p class="num">第 I 部分 · 惊奇</p><h2 class="big">各种世界观有何不同</h2>
+<p class="lede">每一种世界观，无论是否宗教性的，都在回答同样的六个问题：终极的实在是什么，人是什么，出了什么问题，如何得到纠正，死后如何，以及耶稣是谁。下面对每个传统的概述，力求让它自己的信徒也能认可。每一个传统都比一张卡片所能呈现的更为多样，所以也请读一读他们自己的话。</p>
+<div class="wvs"><article class="wv"><h3>天主教</h3><dl><dt>天主或终极实在</dt><dd>三位一体的唯一天主：圣父、圣子、圣神。一位就是爱的造物主。</dd><dt>人</dt><dd>按天主的肖像受造，有肉身也有灵魂，为与天主共融而受造。</dd><dt>出了什么问题</dt><dd>罪：这共融的破裂，我们无法独力修复。</dd><dt>补救之道</dt><dd>恩宠。天主在耶稣内成了人，死而复活；人以信德和圣事领受这恩宠，并在爱中活出来。</dd><dt>死后</dt><dd>审判；天堂，有些人在进入天堂的路上要经过炼净，或地狱；肉身的复活。</dd><dt>耶稣</dt><dd>真天主，真人，唯一的救主。</dd></dl><div class="ch"><p><b>本页所用的尺度</b>其他各条先按它们自己的说法来描述，再从教会对它们的教导来看。</p></div></article><article class="wv"><h3>东正教</h3><dl><dt>天主或终极实在</dt><dd>天主圣三，如尼西亚信经所述。</dd><dt>人</dt><dd>按天主的肖像受造，蒙召分享天主的生命（神化）。</dd><dt>出了什么问题</dt><dd>罪与死亡。</dd><dt>补救之道</dt><dd>基督的死亡与复活，在圣事（神圣奥迹）和祈祷中活出来。</dd><dt>死后</dt><dd>审判，天堂或地狱，肉身的复活。</dd><dt>耶稣</dt><dd>真天主，真人，救主。</dd></dl><div class="ch"><p><b>教会所肯定的</b>宗徒传承、司祭职和真实的圣事，尤其是圣体圣事；关系极为密切。</p><p><b>不同之处</b>罗马主教的角色。圆满的共融约自 1054 年起破裂，正借着祈祷与对话寻求恢复。</p></div></article><article class="wv"><h3>基督新教</h3><dl><dt>天主或终极实在</dt><dd>天主圣三，如尼西亚信经所述。</dd><dt>人</dt><dd>按天主的肖像受造，堕落了，却蒙爱。</dd><dt>出了什么问题</dt><dd>罪使我们与天主隔绝。</dd><dt>补救之道</dt><dd>基督的死亡与复活，因信而领受；圣经是最终的权威。这是一个非常庞大的教会大家庭。</dd><dt>死后</dt><dd>天堂或地狱；肉身的复活。</dd><dt>耶稣</dt><dd>真天主，真人，救主。</dd></dl><div class="ch"><p><b>教会所肯定的</b>洗礼使他们与基督结合。圣经、信德、望德、爱德和圣神的恩赐确实临在。</p><p><b>不同之处</b>权威与教会，圣事的数目和意义，圣秩圣事，以及圣体圣事的圆满。</p></div></article><article class="wv"><h3>犹太教</h3><dl><dt>天主或终极实在</dt><dd>唯一的天主，万有的造物主，与以色列立了盟约。</dd><dt>人</dt><dd>按天主的肖像受造，自由而负有责任。</dd><dt>出了什么问题</dt><dd>背离天主和他的诫命。</dd><dt>补救之道</dt><dd>忠于妥拉（法律）、悔改、祈祷，以及正义与慈悲的行为。</dd><dt>死后</dt><dd>看法不一；许多人肯定来世和死人的复活。</dd><dt>耶稣</dt><dd>不是默西亚，也没有天主性。</dd></dl><div class="ch"><p><b>教会所肯定的</b>教会经由犹太民族接受了旧约。天主对以色列的恩赐和召叫是决不撤回的。教会摒弃反犹太主义。</p><p><b>不同之处</b>教会宣认耶稣是默西亚，天主的计划在他内达到圆满。</p></div></article><article class="wv"><h3>伊斯兰教</h3><dl><dt>天主或终极实在</dt><dd>唯一的神（安拉），绝对唯一，仁慈而全能。</dd><dt>人</dt><dd>神在大地上的仆人与代治者，生来没有承袭的罪。</dd><dt>出了什么问题</dt><dd>忘记神并违抗他。</dd><dt>补救之道</dt><dd>顺服于神：五功，以及启示给穆罕默德的《古兰经》的引导。</dd><dt>死后</dt><dd>审判；天园或火狱。</dd><dt>耶稣</dt><dd>尔撒，一位伟大的先知，由童贞玛利亚所生；不是神的儿子，并且按多数人的看法没有被钉十字架。</dd></dl><div class="ch"><p><b>教会所肯定的</b>敬拜唯一的造物主，尊敬耶稣和玛利亚，期待审判，祈祷、施舍和斋戒。</p><p><b>不同之处</b>耶稣是天主子，独一无二的救主；天主是三位一体。</p></div></article><article class="wv"><h3>印度教</h3><dl><dt>天主或终极实在</dt><dd>极为多样。一个终极实在（梵），以多种形式受敬拜；有些传统专一敬奉一位有位格的神。</dd><dt>人</dt><dd>永恒的自我（阿特曼），经历许多世的生命。</dd><dt>出了什么问题</dt><dd>对自己真实本性的无知；业把我们束缚在轮回之中。</dd><dt>补救之道</dt><dd>知识、虔信和无私行动之道，通向解脱（moksha）。</dd><dt>死后</dt><dd>转世，直到解脱。</dd><dt>耶稣</dt><dd>常被尊为圣洁的导师，或神性的一种显现。</dd></dl><div class="ch"><p><b>教会所肯定的</b>它对神圣奥秘的默观，以及借苦行、冥想和充满爱的虔信寻求解脱。</p><p><b>不同之处</b>基督是道路、真理、生命，而不是若干启示中的一个。</p></div></article><article class="wv"><h3>佛教</h3><dl><dt>天主或终极实在</dt><dd>不以创造神为中心；这个问题被搁置。各传统有所不同。</dd><dt>人</dt><dd>没有恒常的自我；只是一连串变化着的状态。</dd><dt>出了什么问题</dt><dd>苦，由贪爱和执着而生。</dd><dt>补救之道</dt><dd>八正道，通向觉悟（涅槃）。</dd><dt>死后</dt><dd>转世，直到涅槃。</dd><dt>耶稣</dt><dd>被许多人尊为有智慧的导师；在教义中没有角色。</dd></dl><div class="ch"><p><b>教会所肯定的</b>它认识到这个变化的世界无法满足我们，并认真追求解脱。</p><p><b>不同之处</b>救恩是一位有位格的天主的恩赐，在基督内赐下。</p></div></article><article class="wv"><h3>锡克教</h3><dl><dt>天主或终极实在</dt><dd>唯一的神，无形而永恒。</dd><dt>人</dt><dd>能够与神结合。</dd><dt>出了什么问题</dt><dd>自我中心，它使我们看不见神。</dd><dt>补救之道</dt><dd>铭记神的名、诚实劳动、分享与服务，遵循诸位古鲁的教导。</dd><dt>死后</dt><dd>转世，直到与神结合。</dd><dt>耶稣</dt><dd>受到尊重；在教义中没有角色。</dd></dl><div class="ch"><p><b>教会所肯定的</b>对唯一神的虔敬和对他人慷慨的服务。</p><p><b>不同之处</b>天主已借着他的儿子耶稣基督说了决定性的话。</p></div></article><article class="wv"><h3>无神论与世俗人文主义</h3><dl><dt>天主或终极实在</dt><dd>没有神。自然就是一切。</dd><dt>人</dt><dd>进化的产物；尊严建立在理性和同理心之上。</dd><dt>出了什么问题</dt><dd>无知、苦难和不公。</dd><dt>补救之道</dt><dd>科学、理性和人类的团结。</dd><dt>死后</dt><dd>死亡是人的终结。</dd><dt>耶稣</dt><dd>一位历史人物；对许多人来说，是一位道德导师。</dd></dl><div class="ch"><p><b>教会所肯定的</b>教会认真看待无神论，并承认它可能出于对人类自由的渴望，或出于信徒的过失。</p><p><b>不同之处</b>对天主的渴望铭刻在人心之中；没有天主，人的尊严就失去了根基。</p></div></article><article class="wv"><h3>不可知论</h3><dl><dt>天主或终极实在</dt><dd>天主是否存在是未知的，也许不可知。</dd><dt>人</dt><dd>看法不一。</dd><dt>出了什么问题</dt><dd>看法不一。</dd><dt>补救之道</dt><dd>诚实地悬置判断；在没有确定性的情况下好好生活。</dd><dt>死后</dt><dd>未知。</dd><dt>耶稣</dt><dd>看法不一。</dd></dl><div class="ch"><p><b>教会所肯定的</b>不肯假装知道的人的那份诚实。</p><p><b>不同之处</b>每个人都蒙召继续寻求真理，而天主是可以被认识的；寻求不应止于耸耸肩。</p></div></article><article class="wv"><h3>有灵性而无宗教</h3><dl><dt>天主或终极实在</dt><dd>各不相同：一种宇宙能量、宇宙本身，或内在的神性。</dd><dt>人</dt><dd>一个走在个人旅程上的灵性存在。</dd><dt>出了什么问题</dt><dd>与真实的自我或与整体失去连结。</dd><dt>补救之道</dt><dd>自我发现、冥想，以及从许多传统中挑选的修习。</dd><dt>死后</dt><dd>常是轮回转世或回归本源。</dd><dt>耶稣</dt><dd>众多开悟导师中的一位。</dd></dl><div class="ch"><p><b>教会所肯定的</b>对意义、静默和超越的真实渴求。</p><p><b>不同之处</b>天主是有位格的，他已发言，并且来到我们这里；与其说我们找到他，不如说我们被他找到。</p></div></article></div>
+<div class="three"><div><h3>教会对这一切的立场</h3><p>她绝不摒弃其他宗教中真的、圣的一切，同时她宣讲基督是真理的圆满。两者并存。</p></div>
+<div><h3>从未认识基督的人</h3><p>那些非因自己的过错而不认识基督或他的教会，却诚心寻求天主并随从良心的人，可以得救，而且总是借着基督。</p></div>
+<div><h3>自由</h3><p>每个人都有宗教自由的权利，也有寻求真理的义务。被强迫的信仰不是信仰。</p></div></div>
+
+<nav aria-label="继续" class="pager"><a class="pv" href="#fiveways"><small>上一步</small><b>五路论证，与心</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#start"><small>下一步</small><b>你从哪里出发？</b></a></nav></main><main class="wrap view" data-view="media" id="media">
+<p class="num">第 V 部分 · 观看与聆听</p><h2 class="big">电影、音乐、应用与声音</h2>
+<p class="lede">可以放进你的手机、屏幕和耳机里的一切，汇集在一处。</p>
+<p class="roomnav"><a href="#apps">应用程序</a><a href="#films">电影与剧集</a><a href="#music">音乐</a><a href="#podcasts">播客</a><a href="#follow">值得关注的人</a></p>
+<section class="msec" id="apps"><h3 class="grp">应用程序</h3><p class="note">从一个开始。祈祷用 Hallow，读经用 Ascension。</p><div class="list"><a class="r" href="https://hallow.app.link/Bh9px8hHl1b"><span class="k">祈祷</span><span class="n">Hallow</span><span class="d">引导式祈祷、玫瑰经、助眠默想和每日福音反省。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://link.ascension-app.com/JLwnGim42Ab"><span class="k">圣经与教理</span><span class="n">Ascension</span><span class="d">圣经与教理并排对照，配有讲解它们的播客。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://app.formed.org/app/collections/116436"><span class="k">电影与课程</span><span class="n">Formed</span><span class="d">随点随看的天主教电影、讲座和课程。许多堂区提供免费使用。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://pray-as-you-go.org"><span class="k">每日祈祷<i>新增</i></span><span class="n">Pray As You Go</span><span class="d">每天约十二分钟的音乐、圣经和静默，由耶稣会制作。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://universalis.com"><span class="k">时辰礼仪（日课）<i>新增</i></span><span class="n">Universalis</span><span class="d">把教会的每日祈祷和弥撒读经放进你的手机。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youcat.org"><span class="k">教理<i>新增</i></span><span class="n">YOUCAT</span><span class="d">为青年人讲解信仰，附每日应用。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.magisterium.com"><span class="k">问题<i>新增</i></span><span class="n">Magisterium AI</span><span class="d">取自教会文献并附出处的回答。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://get.theapp.co/b170"><span class="k">圣经<i>广义基督信仰</i></span><span class="n">Street Light</span><span class="d">用说唱和音乐讲圣经。</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="films"><h3 class="grp">电影与剧集</h3><p class="note">标有“租看或在线观看”的电影，请在你常用的平台上查找；本站只链接官方来源。</p><div class="list"><div class="r"><span class="k">电影，1943年<i>租看或在线观看</i></span><span class="n">圣女之歌（The Song of Bernadette）</span><span class="d">露德的少女看见了圣母，并始终不肯否认。</span></div><div class="r"><span class="k">电影，2004年<i>租看或在线观看</i></span><span class="n">耶稣受难记</span><span class="d">耶稣生命的最后十二小时。画面极为写实。</span></div><div class="r"><span class="k">电影，2020年<i>租看或在线观看</i></span><span class="n">花地玛（Fatima）</span><span class="d">三个牧童与 1917 年在葡萄牙的显现。</span></div><div class="r"><span class="k">电影，2025年<i>租看或在线观看</i></span><span class="n">Carlo Acutis: Roadmap to Reality</span><span class="d">第一位千禧一代的圣人，他对圣体的爱，以及一条穿越数字时代的路。</span></div><a class="r" href="https://www.miracolieucaristici.org/cn/Liste/list.html"><span class="k">展览</span><span class="n">世界圣体奇迹</span><span class="d">圣卡洛·阿库蒂斯创办的展览，一个奇迹接一个奇迹，一个国家接一个国家。</span><span aria-hidden="true" class="go">→</span></a><div class="r"><span class="k">其他语言</span><span class="d"><a href="https://www.miracolieucaristici.org/nd/Liste/list.html" lang="nl" hreflang="nl">Nederlands</a> · <a href="https://www.miracolieucaristici.org/es/Liste/list.html" lang="es" hreflang="es">Español</a> · <a href="https://www.miracolieucaristici.org/fr/Liste/list.html" lang="fr" hreflang="fr">Français</a> · <a href="https://www.miracolieucaristici.org/de/Liste/list.html" lang="de" hreflang="de">Deutsch</a> · <a href="https://www.miracolieucaristici.org/it/Liste/list.html" lang="it" hreflang="it">Italiano</a> · <a href="https://www.miracolieucaristici.org/pr/Liste/list.html" lang="pt" hreflang="pt">Português</a> · <a href="https://www.miracolieucaristici.org/pl/Liste/list.html" lang="pl" hreflang="pl">Polski</a> · <a href="https://www.miracolieucaristici.org/cn/Liste/list.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> · <a href="https://www.miracolieucaristici.org/gp/Liste/list.html" lang="ja" hreflang="ja">日本語</a> · <a href="https://www.miracolieucaristici.org/ar/Liste/list.html" lang="ar" hreflang="ar">العربية</a></span></div><a class="r" href="https://watch.thechosen.tv/"><span class="k">剧集<i>广义基督信仰</i></span><span class="n">The Chosen（拣选）</span><span class="d">从蒙召者的眼中看耶稣的一生。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/qJXmdY4lVR0"><span class="k">电影，2019年</span><span class="n">隐秘的生活（A Hidden Life）</span><span class="d">真福弗朗茨·耶格施泰特，拒绝向希特勒宣誓效忠的奥地利农夫。官方预告片。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/LhIfV67Fnc8"><span class="k">电影，1965年</span><span class="n">音乐之声</span><span class="d">圣召、家庭与勇气，故事的中心是一座修道院。在 YouTube 电影上。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/j2KDj7qxnds"><span class="k">电影，2014年<i>广义基督信仰</i></span><span class="n">上帝未死（God's Not Dead）</span><span class="d">一名学生在哲学课上为自己对天主的信仰辩护。官方预告片。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://youtu.be/eQm6xJ9W-aM"><span class="k">电影，2017年<i>广义基督信仰</i></span><span class="n">重审基督（The Case for Christ）</span><span class="d">一位持怀疑态度的记者着手要推翻耶稣的复活。</span><span aria-hidden="true" class="go">→</span></a><div class="r"><span class="k">电影，2019年<i>租看或在线观看</i></span><span class="n">感谢上帝（By the Grace of God）</span><span class="d">一部法国剧情片，讲述里昂的神职人员性侵幸存者寻求正义。沉重，在入门片单里并不常见。</span></div></div></section>
+<section class="msec" id="music"><h3 class="grp">音乐</h3><p class="note">Christ Embraced 的两个歌单。</p><div class="list"><a class="r" href="https://open.spotify.com/playlist/6ArbX1KUm3ecS5PNJbC7Qj"><span class="k">歌单</span><span class="n">天主教音乐</span><span class="d">Spotify 上用于祈祷和赞美的天主教音乐歌单。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/playlist/3CZtfPXQ3ZZLlKCVvfFG5Y"><span class="k">歌单<i>广义基督信仰</i></span><span class="n">当代基督教音乐</span><span class="d">来自整个基督信仰世界的现代敬拜歌曲。</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="podcasts"><h3 class="grp">播客</h3><p class="note">适合通勤路上、厨房里和安静的时刻。</p><div class="list"><a class="r" href="https://open.spotify.com/show/4Pppt42NPK2XzKwNIoW7BR"><span class="k">每日</span><span class="n">一年读完圣经</span><span class="d">Mike Schmitz 神父用 365 集短节目带你读完整部圣经。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://ascensionpress.com"><span class="k">每日<i>新增</i></span><span class="n">一年读完教理</span><span class="d">整部教理，朗读并讲解。可在 Ascension 或任何播客应用中找到。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/show/4audpwYFJYOGvS5fdXU0Kn"><span class="k">书籍</span><span class="n">Catholic Classics</span><span class="d">朗读伟大的灵修著作，并附讲解。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU"><span class="k">爱与身体</span><span class="n">身体神学播客</span><span class="d">一集一集，慢慢展开这一教导。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.abidingtogetherpodcast.com"><span class="k">医治<i>新增</i></span><span class="n">Abiding Together</span><span class="d">Miriam James Heidland 修女、Michelle Benzinger 和 Heather Khym 谈医治以及与天主的友谊。</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<section class="msec" id="follow"><h3 class="grp">值得关注的人</h3><p class="note">网上值得你留意的导师。列在这里，并不表示认同每个人说过的每一句话；任何屏幕都代替不了堂区。</p><div class="list"><a class="r" href="https://www.youtube.com/@AscensionPresents"><span class="k">神父 · YouTube</span><span class="n">Mike Schmitz 神父</span><span class="d">温暖、明快、清晰。在 Ascension Presents 频道和 Instagram 上。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BishopBarron"><span class="k">主教 · YouTube<i>新增</i></span><span class="n">Robert Barron 主教</span><span class="d">Word on Fire 创办人谈信仰、哲学、电影与文化。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BreakingInTheHabit"><span class="k">会士 · YouTube<i>新增</i></span><span class="n">Casey Cole 神父（方济会）</span><span class="d">Breaking In The Habit：一位方济会士用幽默讲解天主教生活。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@BrianHoldsworth"><span class="k">平信徒 · YouTube<i>新增</i></span><span class="n">Brian Holdsworth</span><span class="d">一位皈依者细腻地讲述他为什么相信。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@ThomisticInstitute"><span class="k">道明会 · YouTube<i>新增</i></span><span class="n">The Thomistic Institute</span><span class="d">Aquinas 101：关于圣多玛斯的动画短课，包括五路论证。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.youtube.com/@pintswithaquinas"><span class="k">平信徒 · YouTube<i>新增</i></span><span class="n">Matt Fradd</span><span class="d">Pints With Aquinas：关于神学和基督徒生活的长篇对谈。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.instagram.com/father_david_michael"><span class="k">神父 · Instagram<i>新增</i></span><span class="n">David Michael Moses 神父</span><span class="d">一位年轻的德克萨斯本堂神父，展示司铎平常的生活。</span><span aria-hidden="true" class="go">→</span></a><a class="r" href="https://www.abidingtogetherpodcast.com"><span class="k">修女 · 播客<i>新增</i></span><span class="n">Miriam James Heidland 修女（SOLT）</span><span class="d">就医治这一主题演讲和写作；Abiding Together 的主持人之一。</span><span aria-hidden="true" class="go">→</span></a></div></section>
+<nav aria-label="继续" class="pager"><a class="pv" href="#monastery"><small>上一步</small><b>在隐修院小住</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#library"><small>下一步</small><b>图书馆</b></a></nav></main><main class="wrap view" data-view="healed" id="healed">
+<p class="num">第 IV 部分 · 祈祷与生活</p><h2 class="big">在基督内得医治</h2>
+<p class="lede">人通常不是只凭论证来到信仰面前的。他们带着某样东西而来：哀伤、羞愧、别人留下的伤口、自己做过而无法挽回的事。福音显示，耶稣把许多时间正是花在这样的人身上。</p>
+<div class="two"><figure class="fig"><img alt="耶稣显圣容，拉斐尔" height="1447" loading="lazy" src="../art/transfiguration.jpg" width="960"/><figcaption><b>耶稣显圣容</b><span>拉斐尔，1516–20</span><span>梵蒂冈城，梵蒂冈画廊</span></figcaption><p class="aside">看画的下半部：一位父亲带来了受苦的儿子，没有人帮得上忙。上面是光荣，下面是需要，而基督下到这需要之中。</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>基督医治整个人</h3><p>他治好病人，为苦难而动心。他的医治也比身体更深：从罪中得自由，与天主的友谊得以恢复。</p></div>
+<div><h3>两件治疗的圣事</h3><p>教会指出两件。在告解中，基督宽恕并使人和好。在病人傅油中，他坚强重病的人。</p></div>
+<div><h3>领受宽恕，给予宽恕</h3><p>被宽恕，并慢慢学会宽恕，能医治别的一切都触及不到的地方。这是一条路，很少是一瞬间的事。</p></div>
+</div></div>
+<div class="three">
+<div><h3>为医治祈祷</h3><p>教会鼓励这样做，为自己也为别人，怀着信赖，把结果交在天主手中。</p></div>
+<div><h3>医治没有保证</h3><p>即使恳切的祈祷，也不总能带来痊愈。《教理》说得很清楚，连圣保禄自己也没有被治好。</p></div>
+<div><h3>病没有好，不是信德软弱</h3><p>任何人都不该对你说，你还在受苦是因为你信得不够。教会不这样教导。</p></div>
+<div><h3>医药和心理治疗仍然需要</h3><p>祈祷不能代替治疗。去看医生；去看心理治疗师。恩宠与平常的照护一同工作，从不与之对立。</p></div>
+<div><h3>苦难可以承载意义</h3><p>苦难本身不是好事。与十字架上的基督结合，它不必白白浪费，还能化为对他人的爱。</p></div>
+<div><h3>你不必独自面对</h3><p>一位神父、一位神师、一位可信赖的朋友、一个堂区。在基督内的医治，几乎总是借着人发生的。</p></div>
+</div>
+<p class="num" style="margin-top:44px">从哪里开始</p>
+<ol class="steps">
+<li><a href="https://youtu.be/euOy4JuzC3Y"><i>1</i><b>在耶稣的注视中得医治</b><span>Mike Schmitz 神父和 Miriam James Heidland 修女谈如何让基督按你本来的样子注视你。</span></a></li>
+<li><a href="https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance"><i>2</i><b>去办告解</b><span>如果你是天主教徒。如果还不是，你仍然可以请一位神父只是谈一谈。</span></a></li>
+<li><a href="https://www.abidingtogetherpodcast.com"><i>3</i><b>Abiding Together</b><span>一个关于医治和与天主友谊的播客，由 Miriam 修女、Michelle Benzinger 和 Heather Khym 主持。</span></a></li>
+</ol>
+
+<nav aria-label="继续" class="pager"><a class="pv" href="#hearts"><small>上一步</small><b>圣家与三颗心</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#wellbeing"><small>下一步</small><b>健康与身心安适</b></a></nav></main><main class="wrap view" data-view="visiting" id="visiting">
+<p class="num">第 II 部分 · 起步</p><h2 class="big">参观教堂</h2>
+<p class="lede">你不必是天主教徒，不必相信什么，也不必知道该做什么。教堂向所有人开放。对来访者唯一的要求是安静和尊重；本页其余的内容都只是说明，免得有什么让你措手不及。</p>
+<div class="two"><figure class="fig"><img alt="授予钥匙，彼得罗·佩鲁吉诺" height="579" loading="lazy" src="../art/keys.jpg" width="960"/><figcaption><b>授予钥匙</b><span>彼得罗·佩鲁吉诺，约1481–82</span><span>梵蒂冈城，西斯汀小堂</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>去之前</h3><p>查好弥撒时间，提前十分钟到，把手机调成静音。穿着就像去参加一件对主人很重要的事：整洁、端庄就够了。</p></div>
+<div><h3>坐在哪里</h3><p>哪里都行。后排就很好。没有人会问你是谁，也没有人会介意。</p></div>
+<div><h3>对你的期待</h3><p>安静，低声说话。你可以跟着别人做，也可以一直坐着。永远不要做一个并非出于真心的信仰动作。</p></div>
+</div></div>
+<p class="num" style="margin-top:40px">你会看到什么，它是什么意思</p>
+<ol class="time">
+<li><time>圣水池</time><div><small>在门口</small><b>圣水与十字圣号</b><p>天主教徒用手指蘸圣水，在自己身上划十字，纪念自己的洗礼。来访者可以这样做，也可以不做。</p></div></li>
+<li><time>圣体灯</time><div><small>祭台附近</small><b>向圣体龛单膝跪拜</b><p>一盏红灯点在一个金色柜子旁边，那是圣体龛，里面供奉着圣体。天主教徒单膝跪下，朝拜临在那里的基督。你可以鞠躬，也可以什么都不做。</p></div></li>
+<li><time>站立</time><div><small>弥撒中</small><b>站、坐、跪</b><p>开始时、读福音和念信经时大家站立，读经和讲道时坐下，在最核心的祷词时跪下。愿意的话可以跟着做，也可以一直坐着。</p></div></li>
+<li><time>平安</time><div><small>领圣体前</small><b>平安礼</b><p>大家转向身边的人，点头或握手，说“愿主的平安与你同在”。点头回应就足够了。</p></div></li>
+<li><time>领圣体</time><div><small>弥撒的核心</small><b>如果你不是天主教徒，请留在座位上</b><p>领圣体表示与天主教会圆满共融，所以来访者不领受。请留在座位上；有些地方的习惯是双臂交叉于胸前上前，接受祝福。没有人会觉得奇怪。</p></div></li>
+<li><time>奉献篮</time><div><small>藏画</small><b>奉献出于自愿</b><p>不必尴尬，把它往下传就好。</p></div></li>
+</ol>
+<div class="three">
+<div><h3>在弥撒以外的时间参观</h3><p>进来，坐下，看看，点一支蜡烛。如果正在举行礼仪，请待在边上；拍照前先问一声。</p></div>
+<div><h3>不适用于你的规定</h3><p>主日的义务和领圣体前一小时的斋戒，约束的是天主教徒。来访者两样都不必遵守。</p></div>
+<div><h3>之后</h3><p>如果你想聊聊，可以在门口告诉神父这是你第一次来。他会很高兴你来了。</p></div>
+</div>
+<p class="back"><a href="https://masstimes.org/">查找你附近的弥撒 →</a></p>
+<nav aria-label="继续" class="pager"><a class="pv" href="#start"><small>上一步</small><b>你从哪里出发？</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#become"><small>下一步</small><b>成为天主教徒</b></a></nav></main><main class="wrap view" data-view="monastery" id="monastery">
+<p class="num">第 IV 部分 · 祈祷与生活</p><h2 class="big">在隐修院小住</h2>
+<p class="lede">十五个世纪以来，隐修院一直为陌生人留着房间。《圣本笃会规》要求隐修士接待每一位客人如同接待基督。许多修院至今如此，在其中住上几天，对祈祷的领会可能胜过读一书架的书。</p>
+<div class="two"><figure class="fig"><img alt="圣母领报，安杰利科修士" height="665" loading="lazy" src="../art/annunciation.jpg" width="960"/><figcaption><b>圣母领报</b><span>安杰利科修士，约1440–45</span><span>佛罗伦萨，圣马尔谷修院</span></figcaption><p class="aside">安杰利科修士把这幅画画在自己修院的楼梯顶端，弟兄们回各自的斗室时都会从它面前经过。</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>谁可以来</h3><p>许多隐修院欢迎任何信仰或没有信仰的客人，但每座修院各有规定。请写信询问。</p></div>
+<div><h3>如何安排</h3><p>找一座设有客舍的隐修院，写信给负责接待的修士，并尽早预订。第一次住两三晚比较合适。</p></div>
+<div><h3>需要付出什么</h3><p>通常对食宿有一个不高的建议捐款额。预订时请询问。</p></div>
+</div></div>
+<p class="num" style="margin-top:40px">隐修院一天的样子</p>
+<ol class="time"><li><time>夜祷（Vigils）</time><div><small>夜间或黎明前</small><p>世界沉睡时的圣咏和读经。也称诵读日课（Matins）。</p></div></li><li><time>晨祷（Lauds）</time><div><small>破晓</small><p>清晨的赞美。</p></div></li><li><time>午前祷（Terce）</time><div><small>上午</small><p>工作中的短暂停顿。</p></div></li><li><time>午时祷（Sext）</time><div><small>正午</small><p>第六时辰的祈祷。</p></div></li><li><time>午后祷（None）</time><div><small>下午</small><p>第九时辰的祈祷。</p></div></li><li><time>晚祷（Vespers）</time><div><small>傍晚</small><p>傍晚的祈祷，常是最美、最值得参加的一次。</p></div></li><li><time>寝前祷（Compline）</time><div><small>就寝前</small><p>夜间的祈祷，之后便开始“大静默”。</p></div></li></ol>
+<p class="aside">名称是固定的；具体钟点各修院不同。客人通常可以自由决定参加多少次。</p>
+<div class="three">
+<div><h3>静默</h3><p>大多数客人最难忘的礼物。用餐可能是静默的，寝前祷之后整座修院安静到天明。把手机留在包里吧。</p></div>
+<div><h3>Ora et labora（祈祷与工作）</h3><p>祈祷与工作：本笃会的一天，给二者各自有序的时间。有些修院会邀请客人到菜园或厨房帮忙。</p></div>
+<div><h3>Lectio divina（圣言诵读）</h3><p>缓慢地、以祈祷的心阅读圣经：读几行，停在一个词上，让它化为祈祷。</p></div>
+<div><h3>带什么</h3><p>一本圣经，一个笔记本，清晨去小堂时穿的保暖衣物，此外不用带什么。</p></div>
+<div><h3>对自己可以有怎样的预期</h3><p>第一天坐立不安是正常的。到了第二天，那种节奏就会开始带着你走。</p></div>
+<div><h3>可以交谈的人</h3><p>只要你提出，多数客舍都能安排你与一位修士或修女谈话。</p></div>
+</div>
+<p class="back"><a href="https://universalis.com">在家用 Universalis 诵念日课 →</a></p>
+<nav aria-label="继续" class="pager"><a class="pv" href="#wellbeing"><small>上一步</small><b>健康与身心安适</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#media"><small>下一步</small><b>电影、音乐与应用</b></a></nav></main><main class="wrap view" data-view="hearts" id="hearts">
+<p class="num">第 IV 部分 · 祈祷与生活</p><h2 class="big">圣家与三颗心</h2>
+<p class="lede">在圣经里，心是人的中心：我们在那里思想、抉择和爱。所以，当天主教徒说耶稣圣心、圣母圣心和若瑟之心时，指的是天主选择降生其中的那个家庭的内在生命。</p>
+<div class="pray2"><p class="num">向至圣圣三的祈祷</p><ol>
+<li class="lead">至圣圣三，圣父、圣子、圣神，</li>
+<li>求你为我们照亮你爱的奥迹，这爱在纳匝肋圣家中成为可见的。</li>
+<li>求你向我们显示耶稣圣心，为爱我们而燃烧；</li>
+<li>显示圣母无玷圣心，她把这一切默存心中，反复思量；</li>
+<li>显示至洁的若瑟之心，他是她正义而忠信的净配。</li>
+<li class="inv">耶稣圣心，我们信赖你。</li>
+<li class="inv">圣母无玷圣心，为我等祈。</li>
+<li class="inv">至洁的圣若瑟，为我等祈。</li>
+<li class="inv">耶稣、玛利亚、若瑟，我们把心和灵魂献给你们。</li>
+<li class="amen">阿们</li></ol>
+<p class="ref">为本站而写；结尾几句是教会传统的呼求短诵</p></div>
+<div class="two"><figure class="fig"><img alt="草地上的圣母，拉斐尔" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>草地上的圣母</b><span>拉斐尔，1505–06</span><span>维也纳，艺术史博物馆</span></figcaption><p class="aside">玛利亚与婴孩耶稣和年幼的洗者若翰，在一片开阔、阳光明媚的风景中。</p></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>隐秘的生活</h3><p>降生成人的天主在纳匝肋过了大约三十年平凡的家庭生活：工作、祈祷、听从玛利亚和若瑟。教会在这隐秘的生活中看到每个家庭的学校。</p></div>
+<div><h3>家庭教会</h3><p>《教理》称基督徒的家为家庭教会，是学习并分享信仰、祈祷和爱的第一个地方（《天主教教理》1655–1658）。</p></div>
+<div><h3>瞻礼</h3><p>圣家节在圣诞节后的主日庆祝；若圣诞节适逢主日，则在 12 月 30 日。</p></div>
+</div></div>
+<section class="heartsec"><p class="num">I · 受朝拜</p><h3 class="grp">耶稣圣心</h3>
+<div class="two"><figure class="fig"><img alt="最后的晚餐，列奥纳多·达·芬奇" height="541" loading="lazy" src="../art/supper.jpg" width="960"/><figcaption><b>最后的晚餐</b><span>列奥纳多·达·芬奇，约1495–98</span><span>米兰，恩宠圣母堂</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>它的意思</h3><p>圣心就是耶稣自己，他以人的心和天主的爱来爱我们。他被刺透的心是这爱的标记（《天主教教理》478）。因为它是天主子的心，所以受朝拜。</p></div>
+<div><h3>帕赖勒莫尼亚</h3><p>1673 至 1675 年间，法国修女圣玛加利大·亚拉高报告说，基督在显现中向她显示了自己的心。这些显现没有增添新的教义；它们邀请人以爱回应。</p></div>
+<div><h3>如何活出来</h3><p>信赖、感恩、补赎，以及每月首星期五领圣体的敬礼。这是一种爱的方式，绝不是可以机械地赚取的保证。</p></div>
+<div><h3>何时</h3><p>耶稣圣心节在五旬节后第二主日之后的星期五。</p></div>
+</div></div>
+<p class="back"><a href="https://www.vatican.va/content/francesco/en/encyclicals/documents/20241024-enciclica-dilexit-nos.html">阅读教宗方济各《他爱了我们》（Dilexit Nos，2024）→</a><a href="https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html">比约十二世《你们要汲水》（Haurietis Aquas，1956）</a></p>
+</section>
+<section class="heartsec"><p class="num">II · 受敬礼</p><h3 class="grp">圣母无玷圣心</h3>
+<div class="two"><figure class="fig"><img alt="可敬者的圣母无染原罪，巴托洛梅·埃斯特万·牟利罗" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>可敬者的圣母无染原罪</b><span>巴托洛梅·埃斯特万·牟利罗，约1678</span><span>马德里，普拉多博物馆</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>植根于福音</h3><p>圣路加三次描写玛利亚把事情存在心中：耶稣诞生时（路加 2:19），西默盎预言一把利剑要刺透她的心灵时（2:35），以及在圣殿找到耶稣之后（2:51）。</p></div>
+<div><h3>它的意思</h3><p>她的心是她的信德、她对天主和对她圣子的爱，以及她作为母亲分担他使命的标记。她是第一位门徒，绝不是第二位救主。</p></div>
+<div><h3>花地玛（Fatima）</h3><p>1917 年花地玛显现之后，这一敬礼广为传播。1942 年，比约十二世把教会和全人类奉献给圣母无玷圣心。</p></div>
+<div><h3>何时</h3><p>圣母无玷圣心纪念日在耶稣圣心节的次日：两个庆日紧紧相连。</p></div>
+</div></div>
+</section>
+<section class="heartsec"><p class="num">III · 受敬礼</p><h3 class="grp">若瑟至洁之心</h3>
+<div class="two"><figure class="fig"><img alt="圣母领报，安杰利科修士" height="764" loading="lazy" src="../art/pradoann.jpg" width="960"/><figcaption><b>圣母领报</b><span>安杰利科修士，约1426</span><span>马德里，普拉多博物馆</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>一个坦诚的说明</h3><p>对圣若瑟之心的敬礼是一种私人敬礼。它没有庆日，圣座也没有把它批准为一项独立的敬礼。教会确实敬礼的是若瑟本人，在他的祷文中称他为至洁的；3 月 19 日是他的节日，5 月 1 日则纪念他为劳工主保。</p></div>
+<div><h3>父亲的心</h3><p>圣若望保禄二世称他为救主的守护者：他的父职是真实的，活在保护、劳作和对天主的服从之中（《救主的守护者》劝谕，1989）。</p></div>
+<div><h3>贞洁而富有创意</h3><p>教宗方济各把若瑟的贞洁描述为不占有的爱，把他富有创意的勇气描述为他保护耶稣和玛利亚时那种务实的应变之才（《以父亲的心》，2020）。</p></div>
+<div><h3>教会的主保</h3><p>真福比约九世于 1870 年 12 月 8 日宣布他为普世教会的主保。</p></div>
+</div></div>
+<p class="back"><a href="https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html">阅读《以父亲的心》（Patris Corde）→</a><a href="https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_15081989_redemptoris-custos.html">《救主的守护者》（Redemptoris Custos）</a></p>
+</section>
+<div class="three">
+<div><h3>朝拜与敬礼</h3><p>只有天主受朝拜。圣心受朝拜，因为它是天主圣子的心；玛利亚和若瑟则作为圣人受敬礼。把两颗或三颗心并提，是出于爱的敬礼习惯，绝不是说它们处在同一层次。</p></div>
+<div><h3>它为什么吸引人</h3><p>心，是任何人都懂的。远在一个人能跟上一个论证之前，他就能认出爱、忠信和家。</p></div>
+<div><h3>第一步</h3><p>把本页开头的祈祷慢慢念一遍，每天一次，持续一周，留意哪一句留在了你心里。</p></div>
+</div>
+
+<nav aria-label="继续" class="pager"><a class="pv" href="#thebody"><small>上一步</small><b>身体是为了什么</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#healed"><small>下一步</small><b>在基督内得医治</b></a></nav></main><main class="wrap view" data-view="moral" id="moral">
+<p class="num">第 III 部分 · 学习</p><h2 class="big">《教理》论美善的人生</h2>
+<p class="lede">《教理》第三卷回答最古老的问题：我该怎样生活，我为什么而活？它的回答首先不是一张规条清单。它以幸福的许诺开始，以面见天主结束。</p>
+<div class="two"><figure class="fig"><img alt="根特祭坛画，胡伯特·凡·艾克与扬·凡·艾克" height="702" loading="lazy" src="../art/lamb.jpg" width="960"/><figcaption><b>根特祭坛画</b><span>胡伯特·凡·艾克与扬·凡·艾克，1432</span><span>根特，圣巴夫主教座堂</span></figcaption><p class="aside">各样的圣人涌向羔羊：一幅描绘道德生活去向的图画。</p></figure>
+<div><p class="num">目标</p><h3 class="grp" style="margin-top:6px">为真福而受造</h3>
+<p class="lede" style="font-size:19px">真福八端位于耶稣宣讲的核心，描绘了天主铭刻在每个人心中的幸福（《天主教教理》1716–1729）。</p>
+<ol class="beat"><li>神贫的人是有福的，因为天国是他们的。</li><li>温良的人是有福的，因为他们要承受土地。</li><li>哀恸的人是有福的，因为他们要受安慰。</li><li>饥渴慕义的人是有福的，因为他们要得饱饫。</li><li>怜悯人的人是有福的，因为他们要受怜悯。</li><li>心里洁净的人是有福的，因为他们要看见天主。</li><li>缔造和平的人是有福的，因为他们要称为天主的子女。</li><li>为义而受迫害的人是有福的，因为天国是他们的。</li></ol>
+<p class="ref">玛窦福音 5:3–10</p></div></div>
+<section class="heartsec"><p class="num">我们如何改变</p><h3 class="grp">习惯：隐藏的引擎</h3>
+<div class="three">
+<div><h3>什么是德行</h3><p>“一种习惯性的、坚定的行善倾向。”它使人不仅做出善行，还能献出最好的自己（《天主教教理》1803）。</p></div>
+<div><h3>习惯如何形成</h3><p>圣多玛斯·阿奎纳称习性（habitus）为一种第二天性，由反复的行为建立起来。每一个选择都让下一个更容易一点，无论向善还是向恶。</p></div>
+<div><h3>努力与恩宠</h3><p>人性的德行借教育、有意的行为和恒心而获得，并由天主的恩宠净化和提升（《天主教教理》1810–1811）。</p></div>
+</div></section>
+<section class="heartsec"><p class="num">枢纽</p><h3 class="grp">四枢德</h3>
+<div class="three"><div><h3>智德</h3><p>实践中的正直理性：在具体处境中看清真正的善，并选择达到它的正当方法。诸德的御者。</p><p class="ref">《天主教教理》1806</p></div><div><h3>义德</h3><p>恒久而坚定的意志，把应得的归给天主和近人。</p><p class="ref">《天主教教理》1807</p></div><div><h3>刚毅（勇德）</h3><p>在困难中坚定，在追求善时恒心，即使面对恐惧。</p><p class="ref">《天主教教理》1808</p></div><div><h3>节德</h3><p>节制快乐的吸引，使欲望保持在正当的范围之内。</p><p class="ref">《天主教教理》1809</p></div></div></section>
+<section class="heartsec"><p class="num">天主的恩赐</p><h3 class="grp">三超德</h3>
+<div class="three"><div><h3>信德</h3><p>因着信德，我们相信天主和他所启示的一切。</p><p class="ref">《天主教教理》1814</p></div><div><h3>望德</h3><p>因着望德，我们渴望天国作为我们的幸福，信赖基督的许诺和圣神的助佑。</p><p class="ref">《天主教教理》1817</p></div><div><h3>爱德</h3><p>因着爱德，我们爱天主在万有之上，并为爱天主而爱人如己。三者中最大的（格前 13:13），也是一切德行的形式。</p><p class="ref">《天主教教理》1822，1827</p></div></div>
+<div class="two" style="margin-top:10px"><div><p class="num">圣神七恩 · 《天主教教理》1831</p><ul class="chips2"><li>上智</li><li>聪敏</li><li>超见</li><li>刚毅（勇德）</li><li>明达</li><li>孝爱</li><li>敬畏天主</li></ul></div>
+<div><p class="num">圣神的十二种果实 · 《天主教教理》1832</p><ul class="chips2"><li>爱德</li><li>喜乐</li><li>平安</li><li>忍耐</li><li>良善</li><li>善心</li><li>慷慨（宽仁）</li><li>温和</li><li>忠信</li><li>端庄</li><li>节制</li><li>贞洁</li></ul></div></div></section>
+<section class="heartsec"><p class="num">创伤</p><h3 class="grp">罪与恶习</h3>
+<div class="three">
+<div><h3>什么是罪</h3><p>违反理性、真理和正直良心的过犯：对天主和近人缺乏真正的爱（《天主教教理》1849）。</p></div>
+<div><h3>大罪（死罪）</h3><p>摧毁人心中的爱德。须三个条件同时具备：严重的事项、完全的认识、故意的同意（《天主教教理》1857–1859）。</p></div>
+<div><h3>小罪</h3><p>损伤爱德而不摧毁它（《天主教教理》1862–1863）。两者都在告解中得到赦免；没有任何罪大过天主的慈悲。</p></div>
+</div>
+<p class="num" style="margin-top:28px">七罪宗 · 《天主教教理》1866</p>
+<p class="aside" style="margin-top:4px">称为“罪宗”，因为它们生出其他的罪。反复犯罪会固化成恶习（《天主教教理》1865）。每一项旁边，是传统上与之相对的德行。</p>
+<ol class="time"><li><time>I</time><div><b>骄傲</b><p>以谦逊医治</p></div></li><li><time>II</time><div><b>悭吝</b><p>以慷慨医治</p></div></li><li><time>III</time><div><b>嫉妒</b><p>以仁爱医治</p></div></li><li><time>IV</time><div><b>忿怒</b><p>以忍耐医治</p></div></li><li><time>V</time><div><b>迷色</b><p>以贞洁医治</p></div></li><li><time>VI</time><div><b>贪饕</b><p>以节制医治</p></div></li><li><time>VII</time><div><b>懒惰，或灵性怠惰</b><p>以勤奋医治</p></div></li></ol>
+</section>
+<section class="heartsec"><p class="num">内在的声音</p><h3 class="grp">良心</h3>
+<div class="three">
+<div><h3>理性的判断</h3><p>良心辨认一个具体行为是善是恶。它的尊严在于每个人都必须随从它（《天主教教理》1776–1782）。</p></div>
+<div><h3>良心必须受培育</h3><p>借圣经、祈祷、教会的训导、圣神的恩赐和明智的劝告。这是一生的功课（《天主教教理》1783–1785）。</p></div>
+<div><h3>不是一张空白支票</h3><p>良心不是随心所欲的许可，而是寻求真正正当之事并付诸实行的义务。</p></div>
+</div></section>
+<section class="heartsec"><p class="num">道路</p><h3 class="grp">诫命</h3>
+<p class="lede" style="font-size:19px">耶稣把全部法律归结为两条：全心、全灵、全意爱天主，并且爱人如己。十诫把这爱具体说明（《天主教教理》2055）。</p>
+<ol class="time"><li><time>I</time><div><b>我是上主你的天主：除我以外，你不可有别的神。</b></div></li><li><time>II</time><div><b>不可妄呼上主你天主的名。</b></div></li><li><time>III</time><div><b>当记念并圣化主日。</b></div></li><li><time>IV</time><div><b>孝敬你的父亲和你的母亲。</b></div></li><li><time>V</time><div><b>不可杀人。</b></div></li><li><time>VI</time><div><b>不可奸淫。</b></div></li><li><time>VII</time><div><b>不可偷盗。</b></div></li><li><time>VIII</time><div><b>不可作假见证害你的近人。</b></div></li><li><time>IX</time><div><b>不可贪恋你近人的妻子。</b></div></li><li><time>X</time><div><b>不可贪图你近人的财物。</b></div></li></ol>
+<p class="ref">天主教传统的编号（《天主教教理》2051）</p></section>
+<section class="heartsec"><p class="num">化为行动的爱</p><h3 class="grp">哀矜善工 · 《天主教教理》2447</h3>
+<div class="two"><div><p class="num">形哀矜</p><ul class="chips2"><li>给饥饿的人饭吃</li><li>给口渴的人水喝</li><li>给赤身的人衣穿</li><li>收留无家可归的人</li><li>探望病人</li><li>探望被囚的人</li><li>埋葬亡者</li></ul></div><div><p class="num">神哀矜</p><ul class="chips2"><li>解人疑惑</li><li>教导无知的人</li><li>劝戒罪人</li><li>安慰忧苦的人</li><li>宽恕冒犯</li><li>忍耐他人的过错</li><li>为生者和亡者祈祷</li></ul></div></div></section>
+<section class="heartsec"><p class="num">路的尽头</p><h3 class="grp">荣福直观</h3>
+<div class="three">
+<div><h3>面对面</h3><p>“我们现在是借着镜子观看，模糊不清，到那时，就要面对面的观看了”（格前 13:12）。“我们要看见他实在怎样”（若一 3:2）。</p></div>
+<div><h3>是恩赐，不是我们挣来的奖赏</h3><p>除非天主亲自向人敞开他的奥秘，并赐人以此能力，否则人不能看见他的本来面目。教会称之为荣福直观（《天主教教理》1028）。</p></div>
+<div><h3>天堂是什么</h3><p>与天主圣三、玛利亚、天使和所有真福者的生命和爱的共融：“人最深的期盼的终向和圆满实现”（《天主教教理》1024）。</p></div>
+</div>
+<p class="aside">本页上的一切，每一个习惯、德行和诫命，都是通向那唯一一见的路。</p>
+</section>
+<p class="back"><a href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM">阅读《教理》第三卷 →</a></p>
+<nav aria-label="继续" class="pager"><a class="pv" href="#become"><small>上一步</small><b>成为天主教徒</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#doctors"><small>下一步</small><b>教会圣师</b></a></nav></main><main class="wrap view" data-view="fiveways" id="fiveways">
+<p class="num">第 I 部分 · 惊奇</p><h2 class="big">圣多玛斯·阿奎纳的五路论证</h2>
+<p class="lede">圣多玛斯·阿奎纳是道明会士和神学家，约在 1265 年开始写《神学大全》。在其中一个简短的条目里，他提出五条路，从我们感官所见的明显事实论证到天主的存在。下面每条路的结语都是他自己的话。</p>
+<div class="two"><figure class="fig"><img alt="圣多玛斯·阿奎纳的凯旋，贝诺佐·戈佐利" height="1056" loading="lazy" src="../art/aquinas.jpg" width="960"/><figcaption><b>圣多玛斯·阿奎纳的凯旋</b><span>贝诺佐·戈佐利，约1470–75</span><span>巴黎，卢浮宫</span></figcaption></figure>
+<div><div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>它们主张什么</h3><p>天主存在。每条路以不同的描述到达他：第一推动者、第一成因、必然的存有、一切美善的原因、指引自然的智慧。它们还没有说明天主是三位一体，或耶稣是他的儿子。那是借启示才知道的。</p></div>
+<div><h3>它们以什么为基础</h3><p>阿奎纳只给出纲要。它们的力量取决于他对变化、原因和目的的解释，哲学家至今仍在争论。去检验它们吧；它们写出来就是要让人检验的。</p></div>
+<div><h3>教会的立场</h3><p>人借着理性的自然之光，能从受造物确实地认识天主；而启示既使这些真理更容易被无误地认识，又揭示了单凭理性永远达不到的奥秘（梵蒂冈第一届大公会议，《天主之子》教义宪章）。</p></div>
+</div></div></div>
+<ol class="ways"><li><span class="rn">I</span><small>Prima via · 第一路</small><b>从运动出发的路</b><p><span>我们看见</span>事物在运动，也就是在变化：处于潜能的被带入现实。</p><p><span>推论</span>没有东西能在同一方面既是潜能又是现实，所以凡被推动的，都是被另一个已处于现实的东西所推动。一连串只因被推动才推动他物的推动者，不能没有一个第一个。</p><p><span>所以</span>一位第一推动者，不被任何他物所推动； <i>“而这就是众人所理解的天主。”</i></p></li><li><span class="rn">II</span><small>Secunda via · 第二路</small><b>从成因出发的路</b><p><span>我们看见</span>我们发现成因有一个次序：第一因、中间因，以及它们的结果。</p><p><span>推论</span>没有东西能是自己的成因，否则它就得先于自己。如果没有第一因，就不会有中间因，也不会有最后的结果。</p><p><span>所以</span>一个第一成因， <i>“众人都称之为天主。”</i></p></li><li><span class="rn">III</span><small>Tertia via · 第三路</small><b>从可能与必然出发的路</b><p><span>我们看见</span>事物有生有灭；它们可以存在，也可以不存在。</p><p><span>推论</span>阿奎纳论证说，如果一切都是这样，那么曾有一个时候什么都不存在，那样就永远不会有任何东西开始存在。但事物确实存在。所以必定有某种必然的东西，而且最终有一位其必然性不由他者所致的存有。</p><p><span>所以</span>一位自身具有其必然性的存有。 <i>“这就是众人所说的天主。”</i></p></li><li><span class="rn">IV</span><small>Quarta via · 第四路</small><b>从等级出发的路</b><p><span>我们看见</span>事物有或多或少的善、真和高贵。</p><p><span>推论</span>“多”和“少”是相对于“最”而说的。所以有某种在真、善和存有上至高的东西；而一类之中至高者，是该类中一切的原因。</p><p><span>所以</span>万物之存有、美善及其他一切完美的原因； <i>“而这，我们称之为天主。”</i></p></li><li><span class="rn">V</span><small>Quinta via · 第五路</small><b>从治理出发的路</b><p><span>我们看见</span>没有认识能力的事物为一个目的而行动，总是或几乎总是以同样的方式。</p><p><span>推论</span>缺乏智慧的东西不能趋向目的，除非受一位有智慧者的指引，就像箭受射手的指引。</p><p><span>所以</span>一位有智慧的存有，一切自然物都由他指引趋向其目的； <i>“而这位存有，我们称之为天主。”</i></p></li></ol>
+<div class="three">
+<div><h3>不是说时间上的第一刻</h3><p>第一路讲的是推动者的次序：手杖之所以动，只因为手在推动它。它并不是论证宇宙在时间上有一个开端。</p></div>
+<div><h3>不是说“一切都有原因”</h3><p>第二路说的是没有东西是自己的成因，而这样的成因次序不能没有第一个。天主不是链条上的又一环。</p></div>
+<div><h3>不是“智能设计论”</h3><p>第五路的出发点是自然物有规律、朝向目的的活动，而不是科学尚不能解释的空白。</p></div>
+</div>
+<p class="back"><a href="https://www.newadvent.org/summa/1002.htm">阅读阿奎纳的原文：《神学大全》第一集，第 2 题，第 3 节 →</a></p>
+<section class="heart" id="heart">
+<p class="num">为心灵</p><h2>然后，心被俘获了</h2>
+<p class="lede">论证可以把理智带到门口。却从没有人是被论证推过门槛的。圣经和圣人们讲的是另一回事：被吸引、被寻找、被赢得。</p>
+<div class="two"><figure class="fig"><img alt="可敬者的圣母无染原罪，巴托洛梅·埃斯特万·牟利罗" height="1408" loading="lazy" src="../art/immaculate.jpg" width="960"/><figcaption><b>可敬者的圣母无染原罪</b><span>巴托洛梅·埃斯特万·牟利罗，约1678</span><span>马德里，普拉多博物馆</span></figcaption></figure>
+<ul class="voices">
+<li><q>我们的心得不到安息，直到安息在你怀中。</q><small>圣奥思定，《忏悔录》卷一，1</small><p>这份不安不是需要治好的毛病。那是心在想起它为何而受造。</p></li>
+<li><q>用爱的绳索。</q><small>欧瑟亚 11:4</small><p>天主描述他怎样把不忠的子民牵引回来：不靠强力，而靠慈爱。</p></li>
+<li><q>请将我有如印玺，放在你的心上。</q><small>雅歌 8:6</small><p>圣经中的爱情诗，许多世纪以来被读作天主与灵魂之间的结合。</p></li>
+<li><q>你引诱了我，我也让自己受了引诱。</q><small>据耶肋米亚 20:7</small><p>先知惊愕地承认：天主赢得了他。</p></li>
+<li><q>请看这颗心。</q><small>圣玛加利大·亚拉高所转述的话，1675 年</small><p>对圣心的敬礼，就是对天主之爱的敬礼，这爱在耶稣被刺透的心中成为可见的（比约十二世，《你们要汲水》）。</p></li>
+</ul></div>
+<p class="back"><a href="https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html">阅读《你们要汲水》（Haurietis Aquas）→</a></p>
+</section>
+<nav aria-label="继续" class="pager"><span></span><a class="ct" href="#contents">目录</a><a class="nx" href="#worldviews"><small>下一步</small><b>世界观比较</b></a></nav></main><main class="wrap view" data-view="doctors" id="doctors">
+<p class="num">第 III 部分 · 学习</p><h2 class="big">教会圣师</h2>
+<p class="lede">两千年的圣人当中，教会把“圣师”的称号授予了三十八位；这个词的意思就是导师。条件有三：卓越的圣德、具有恒久深度的教导，以及教会的正式宣布。其中三十四位是男性，四位是女性；有主教和隐修士，一位平信徒女性，一位作曲家，还有一位二十四岁去世的年轻修女。</p>
+<div class="two"><figure class="fig"><img alt="圣体争辩，拉斐尔" height="692" loading="lazy" src="../art/disputa.jpg" width="960"/><figcaption><b>圣体争辩</b><span>拉斐尔，1509–10</span><span>梵蒂冈城，签字厅</span></figcaption></figure>
+<div><p class="num">从哪里开始</p><ul class="voices">
+<li><q>忏悔录</q><small>圣奥思定</small><p>第一部自传，至今仍是一颗心找到回家之路的最好记述。</p></li>
+<li><q>灵心小史</q><small>里修的圣女小德兰</small><p>简短、朴素、令人卸下心防。最容易读的一位圣师。</p></li>
+<li><q>入德之门（成圣捷径）</q><small>圣方济各·沙雷氏</small><p>给忙碌的人的实用成圣之道。</p></li>
+<li><q>灵心城堡</q><small>亚维拉的圣女大德兰</small><p>当你想从内里明白祈祷的时候。</p></li>
+<li><q>为自己一生辩护（Apologia Pro Vita Sua）</q><small>圣若望·亨利·纽曼</small><p>他那个世纪最出色的头脑之一，如何一步步推理进入教会。</p></li>
+</ul></div></div>
+<h3 class="grp">东西方教父</h3><ul class="docs"><li><b>里昂的圣依勒内</b><small>约130–约202 · 2022年册封圣师 · 合一圣师</small><p>以宗徒传下来的信仰回应诺斯底派，并深信物质和身体是好的。</p></li><li><b>圣亚大纳削</b><small>约296–373 · 1568年册封圣师</small><p>历经五次流放，几乎独自一人，坚持圣子是完全的天主这一真理。</p></li><li><b>叙利亚的圣厄弗冷</b><small>约306–373 · 1920年册封圣师 · 圣神的竖琴</small><p>用圣诗和诗歌教授神学，使教义可以唱出来。</p></li><li><b>普瓦捷的圣依拉略</b><small>约310–367 · 1851年册封圣师</small><p>当皇帝们施压要求妥协时，在西方捍卫基督的天主性。</p></li><li><b>耶路撒冷的圣济利禄</b><small>约313–386 · 1883年册封圣师</small><p>他给慕道者的讲授，向初来的人讲解信经和圣事。</p></li><li><b>圣大巴西略</b><small>约330–379 · 1568年册封圣师</small><p>著述论圣神，塑造了东方的隐修生活，并为病人和穷人建了一座城。</p></li><li><b>纳齐盎的圣额我略</b><small>约329–390 · 1568年册封圣师 · 神学家</small><p>给了教会论述天主圣三最精确、也最优美的语言。</p></li><li><b>圣盎博罗削</b><small>约339–397 · 1298年册封圣师</small><p>米兰主教，奥思定的老师；他告诉一位皇帝：皇帝也在教会之内，而不在教会之上。</p></li><li><b>金口圣若望</b><small>约347–407 · 1568年册封圣师 · 金口</small><p>逐节宣讲圣经，从不让富人忘记门口的穷人。</p></li><li><b>圣热罗尼莫</b><small>约347–420 · 1298年册封圣师</small><p>把圣经译成拉丁文。他认为，不认识圣经，就是不认识基督。</p></li><li><b>圣奥思定</b><small>354–430 · 1298年册封圣师 · 恩宠圣师</small><p>不安的心、恩宠的优先、两座城：没有人比他更深地塑造了西方的基督信仰。</p></li><li><b>亚历山大的圣济利禄</b><small>约376–444 · 1883年册封圣师</small><p>捍卫基督位格的合一，以及玛利亚“天主之母”的称号。</p></li><li><b>金言圣伯多禄</b><small>约400–约450 · 1729年册封圣师</small><p>简短清晰的讲道：以少言说多义的艺术。</p></li><li><b>圣大良</b><small>约400–461 · 1754年册封圣师</small><p>他关于基督两性的教导在加采东大公会议上受到欢呼。</p></li><li><b>圣大额我略</b><small>约540–604 · 1298年册封圣师</small><p>隐修士和教宗；他的《牧灵规范》教导了一代又一代人如何照顾人灵。</p></li><li><b>塞维利亚的圣依西多禄</b><small>约560–636 · 1722年册封圣师</small><p>把古代世界的学问汇集成一部著作，使之不致失传。</p></li><li><b>可敬者圣伯达</b><small>约673–735 · 1899年册封圣师</small><p>英格兰早期的隐修士、历史学家和圣经注释家。</p></li><li><b>大马士革的圣若望</b><small>约675–749 · 1890年册封圣师</small><p>捍卫圣像：因为天主取了肉身，他就可以被描绘。</p></li></ul><h3 class="grp">中世纪的大师</h3><ul class="docs"><li><b>纳雷克的圣额我略</b><small>约951–约1003 · 2015年册封圣师</small><p>亚美尼亚隐修士和诗人，他的《哀歌集》是一篇发自深渊的长祷。</p></li><li><b>圣伯多禄·达弥盎</b><small>1007–1072 · 1828年册封圣师</small><p>隐修士和改革者，呼唤松懈的神职人员回归圣德。</p></li><li><b>圣安瑟莫</b><small>约1033–1109 · 1720年册封圣师</small><p>信仰寻求理解：他推论天主的存在，以及天主为何成了人。</p></li><li><b>明谷的圣伯尔纳多</b><small>1090–1153 · 1830年册封圣师 · 甘饴圣师</small><p>使基督的爱，以及灵魂回应的爱，成为神学的核心。</p></li><li><b>宾根的圣希尔德加</b><small>1098–1179 · 2012年册封圣师</small><p>女修院院长、作曲家、博物学家和神视者，她看见整个受造界因天主的“青翠生机”而充满生命。</p></li><li><b>帕多瓦的圣安多尼</b><small>1195–1231 · 1946年册封圣师 · 福音圣师</small><p>一位方济会宣道者，对圣经有非凡的掌握。</p></li><li><b>圣大雅博</b><small>约1200–1280 · 1931年册封圣师 · 万能圣师</small><p>科学家和神学家，阿奎纳的老师，自然科学的主保。</p></li><li><b>圣文德</b><small>约1221–1274 · 1588年册封圣师 · 色辣芬圣师</small><p>描述了心灵进入天主的旅程，以整个受造界为阶梯。</p></li><li><b>圣多玛斯·阿奎纳</b><small>约1225–1274 · 1567年册封圣师 · 天使圣师</small><p>指出信仰与理性终究不会矛盾，因为二者都来自同一位天主。</p></li><li><b>锡耶纳的圣加大利纳</b><small>1347–1380 · 1970年册封圣师</small><p>一位平信徒女性，口述了她的《对话》，并当面向教宗们说出真话。</p></li></ul><h3 class="grp">改革与更新</h3><ul class="docs"><li><b>亚维拉的圣若望</b><small>约1499–1569 · 2012年册封圣师</small><p>西班牙黄金时代的宣道者和灵修导师，也是那个时代圣人们的朋友。</p></li><li><b>亚维拉的圣女大德兰</b><small>1515–1582 · 1970年册封圣师</small><p>在《灵心城堡》中一间一间地描绘了祈祷生活。第一位被宣布为圣师的女性。</p></li><li><b>圣伯多禄·加尼修</b><small>1521–1597 · 1925年册封圣师</small><p>以教理书、学校和礼貌回应宗教改革。</p></li><li><b>圣十字若望</b><small>1542–1591 · 1926年册封圣师 · 神秘圣师</small><p>“黑夜”的诗人；在那黑夜里，天主借着仿佛的缺席来净化爱。</p></li><li><b>圣罗伯·白敏</b><small>1542–1621 · 1931年册封圣师</small><p>清晰地阐述天主教教义，并公正地对待他的对手。</p></li><li><b>布林迪西的圣老楞佐</b><small>1559–1619 · 1959年册封圣师 · 宗徒圣师</small><p>嘉布遣会宣道者和语言学家，以原文阅读圣经。</p></li><li><b>圣方济各·沙雷氏</b><small>1567–1622 · 1877年册封圣师</small><p>教导成圣是为每一个人的，在厨房和作坊里，如同在隐修院里一样。</p></li><li><b>圣亚丰索</b><small>1696–1787 · 1871年册封圣师</small><p>把慈悲和良好的判断带入伦理神学；听告解司铎的主保。</p></li></ul><h3 class="grp">近现代的声音</h3><ul class="docs"><li><b>圣若望·亨利·纽曼</b><small>1801–1890 · 2025年册封圣师</small><p>从圣公会皈依，著述论及良心、教义如何发展，以及大学的宗旨。</p></li><li><b>里修的圣女小德兰</b><small>1873–1897 · 1997年册封圣师</small><p>她的神婴小道：以大爱做小事，像孩子一样信赖。</p></li></ul>
+<p class="back"><a href="https://www.newadvent.org/fathers/">在 New Advent 免费阅读教父著作（英语）→</a></p>
+<nav aria-label="继续" class="pager"><a class="pv" href="#moral"><small>上一步</small><b>《教理》论美善的人生</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#history"><small>下一步</small><b>历史</b></a></nav></main><main class="wrap view" data-view="thebody" id="thebody">
+<p class="num">第 III 部分 · 学习</p><h2 class="big">身体是为了什么</h2>
+<p class="lede">1979 年 9 月至 1984 年 11 月间，圣若望保禄二世在周三公开接见活动中作了 129 次简短的讲话。它们合在一起，构成教会对一个现代问题最充分的回答：我们是身体，有男有女，并且渴望爱与被爱，这意味着什么？</p>
+<div class="two"><figure class="fig"><img alt="创造亚当，米开朗基罗" height="436" loading="lazy" src="../art/adam.jpg" width="960"/><figcaption><b>创造亚当</b><span>米开朗基罗，约1512</span><span>梵蒂冈城，西斯汀小堂</span></figcaption></figure>
+<ul class="voices"><li><q>“……能够使不可见的成为可见的：属灵的和属神的。”</q><small>圣若望保禄二世论身体，1980 年 2 月 20 日</small><p>这是核心。身体不是包裹着“真正的人”的外壳，也不是供人使用的东西。身体是成为可见的人，也是那位就是爱的天主的标记。</p></li>
+<li><q>既非偶像，也非敌人</q><small>它避开的两种错误</small><p>一个时代轻视身体；另一个时代崇拜身体。教会说，身体是好的，是受了伤的，并且注定要进入光荣。</p></li></ul></div>
+<ol class="ways"><li><span class="rn">I</span><b>原初的孤独</b><p>首先，人作为“某一位”而不是“某物”站在天主面前：与一切动物不同，并为关系而受造。</p></li><li><span class="rn">II</span><b>原初的合一</b><p>男人和女人共有同一个人性，并为位格的共融而受造。“成为一体”是身体的结合，它表达生命的结合。</p></li><li><span class="rn">III</span><b>原初的赤身</b><p>在罪以前，他们彼此相看而不感到羞耻，因为谁也不把对方看作供使用的对象。</p></li><li><span class="rn">IV</span><b>身体的配偶性意义</b><p>身体不只是生物学。作为男性和女性，它带着爱的召叫：能够表达出一个人可以成为礼物。</p></li><li><span class="rn">V</span><b>自我的交付</b><p>我们不是靠攫取或利用他人来找到自己。我们是借着自由而真诚地交付自己来找到自己。</p></li><li><span class="rn">VI</span><b>创伤，与身体的救赎</b><p>罪损害了我们把对方看作礼物的能力，把我们拉向利用和占有。基督没有抛弃身体；他从内里医治欲望。</p></li><li><span class="rn">VII</span><b>复活</b><p>身体的归宿既不是被丢弃，也不是被逃离，而是被复活并改变形象。</p></li><li><span class="rn">VIII</span><b>为天国而独身</b><p>为天主放弃婚姻，并不否定身体的意义。它指向与天主的结合，而每个人最终都是为这结合而受造的。</p></li><li><span class="rn">IX</span><b>婚姻与身体的语言</b><p>在婚姻中，身体在说话。它的行为在说“我把自己完全给你”，问题在于身体所说的是否真实。</p></li><li><span class="rn">X</span><b>爱与生命不可分</b><p>若望保禄二世从这个角度解读《人类生命》通谕：夫妻行为中结合与生育这两层意义是一体的，不应被故意分开。</p></li></ol>
+<div class="three">
+<div><h3>最难的部分</h3><p>最后一点，关于避孕，是人们最常感到挣扎或拒绝的教导。在评判之前，值得先按他自己的推理去读。</p></div>
+<div><h3>为每一个人</h3><p>它不只是为已婚的人。单身者、丧偶者、司铎和修会会士，都活出同一个召叫：把自己作为礼物交付出去。</p></div>
+<div><h3>继续看</h3><p><a href="https://youtu.be/cqrD-d_jiw8">Mike Schmitz 神父的速成课</a>, <a href="https://youtu.be/8BH5kaPFCTw">天主教徒对身体相信什么、不相信什么</a>，以及 <a href="https://open.spotify.com/show/5ZmTeH0qFjeZbhwgO7U1YU">播客</a>.</p></div>
+</div>
+
+<nav aria-label="继续" class="pager"><a class="pv" href="#history"><small>上一步</small><b>历史</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#hearts"><small>下一步</small><b>圣家与三颗心</b></a></nav></main><main class="wrap view" data-view="wellbeing" id="wellbeing">
+<p class="num">第 IV 部分 · 祈祷与生活</p><h2 class="big">健康、身心安适与教会</h2>
+<p class="lede">基督信仰是关乎身体的信仰：天主取了肉身，治好了病人，并以肉身复活。所以教会一向关心健康，医院这一机构也是从基督徒对病人的照顾中发展出来的。这里是她的教导，以及严谨的研究显示了什么、没有显示什么。</p>
+<div class="two"><figure class="fig"><img alt="草地上的圣母，拉斐尔" height="1229" loading="lazy" src="../art/meadow.jpg" width="960"/><figcaption><b>草地上的圣母</b><span>拉斐尔，1505–06</span><span>维也纳，艺术史博物馆</span></figcaption></figure>
+<div class="three" style="grid-template-columns:1fr;margin:0">
+<div><h3>一个人，有肉身也有灵魂</h3><p>你不是困在身体里的灵魂。你二者兼是，合而为一；身体也分享天主肖像的尊严。</p></div>
+<div><h3>健康是要照看的恩赐</h3><p>生命和身体的健康是宝贵的恩赐。我们受托合理地照顾它们，同时顾及他人的需要。</p></div>
+<div><h3>但不是偶像</h3><p>《教理》告诫人不要崇拜身体，不要让体能、外貌或表现成为衡量人生的标准。</p></div>
+</div></div>
+<div class="three">
+<div><h3>医药是好的</h3><p>寻求治疗不是信德的失败。教会以祈祷和实际的照护照顾病人，两者并行。</p></div>
+<div><h3>心理上的帮助也是好的</h3><p>心理的疾病也是疾病，它的治疗属于医学。心理治疗与祈祷不是对手。</p></div>
+<div><h3>节德</h3><p>使快乐保持适度的德行：饮食、酒、烟草、药物、屏幕。</p></div>
+<div><h3>休息</h3><p>主日是诫命所定的休息：是敬礼、家庭、友谊和喜乐的时间。你不是一台机器。</p></div>
+<div><h3>守斋</h3><p>一种自由的操练，绝不是轻视身体，也绝不可以用损害健康的方式去做。</p></div>
+<div><h3>当你生病时</h3><p>病人傅油圣事是为因重病或年老而有危险的人，不只是为临终的人。苦难本身不是好事；与基督一同承担，它不必是无意义的。</p></div>
+</div>
+<p class="num" style="margin-top:50px">研究显示了什么</p>
+<ol class="time">
+<li><time>2016</time><div><small>队列研究 · 74,534 名女性</small><b>参加宗教聚会与更长的寿命</b><p>在“护士健康研究”中，每周参加宗教聚会超过一次的女性，在十六年间的死亡风险比从不参加者低 33%，这是在调整了生活方式和健康状况之后的结果。 <a href="https://doi.org/10.1001/jamainternmed.2016.1615">《JAMA 内科学》，经 PubMed</a></p></div></li>
+<li><time>2017</time><div><small>队列研究 · 36,613 名女性</small><b>团体，胜于私人的操练</b><p>在“黑人女性健康研究”中，参加宗教聚会与较低的死亡率有关，但单是经常私下祈祷则没有这种关联。归属感似乎很重要。 <a href="https://doi.org/10.1093/aje/kww179">《美国流行病学杂志》，经 PubMed</a></p></div></li>
+<li><time>2022</time><div><small>系统综述 · 586 项研究</small><b>一个公认的健康因素</b><p>《JAMA》上的一篇综述得出结论：灵性团体与较好的健康结果相关，而灵性关怀应当成为重症患者照护的一部分。 <a href="https://doi.org/10.1001/jama.2022.11086">《JAMA》，经 PubMed</a></p></div></li>
+<li class="tT"><time>2006</time><div><small>随机试验 · 1,802 名患者</small><b>祈祷不是一种治疗手段</b><p>规模最大的代祷试验以心脏手术患者为对象，结果发现，由陌生人为其祈祷对康复没有影响。 <a href="https://doi.org/10.1016/j.ahj.2005.05.028">《美国心脏杂志》，经 PubMed</a></p></div></li>
+</ol>
+<div class="three">
+<div><h3>请仔细阅读这一段</h3><p>前三项结果是相关性，而且多数来自美国。它们不能证明信仰带来健康；也可能只是更健康或社会联系更多的人更常参加聚会。</p></div>
+<div><h3>信仰不是养生方案</h3><p>没有人应该为了血压而信天主。教会宣讲信仰，是因为她认定这信仰是真的；圣人当中也有生病的、抑郁的和短寿的。</p></div>
+<div><h3>如果你正在挣扎</h3><p>请去看医生或心理健康专业人员，并告诉一个你信任的人。愿意的话，也可以和神父谈谈。二者不能互相代替。</p></div>
+</div>
+
+<nav aria-label="继续" class="pager"><a class="pv" href="#healed"><small>上一步</small><b>在基督内得医治</b></a><a class="ct" href="#contents">目录</a><a class="nx" href="#monastery"><small>下一步</small><b>在隐修院小住</b></a></nav></main>
+<main class="wrap view" data-view="about" id="about">
+<p class="num">细则</p><h2 class="big">关于本站与隐私</h2>
+<p class="lede">Christ Embraced 是一项个人发起的工作，免费提供。它不是天主教会或任何教区的官方网站，也不是注册的慈善机构。</p>
+<div class="three">
+<div><h3>你的隐私</h3><p>本站不设置 cookie，不使用统计分析，没有表单，也不要求注册账号。你在搜索框里输入的内容不会离开你的设备。</p></div>
+<div><h3>托管</h3><p>页面由 GitHub Pages 提供。和任何网站托管服务一样，GitHub 可能记录你的 IP 地址等技术数据；请参阅 GitHub 自己的隐私声明。</p></div>
+<div><h3>通往其他网站的链接</h3><p>电影、应用、播客和文章会在其他机构的网站上打开，它们有各自的条款和隐私政策。这些资源大多是英语的。有些免费，有些需要订阅。</p></div>
+<div><h3>内容是如何核对的</h3><p>有关天主教训导的陈述，于 2026 年 12 月借助 Magisterium AI 对照教会文献作了核对。健康研究引自 PubMed，并附每项研究的链接。本中文版由英文原文借助人工智能翻译而成，尚未经母语为中文的天主教徒审校；如发现错误，请告诉我们。</p></div>
+<div><h3>本站不是什么</h3><p>它不是医疗、心理或法律建议，也不能代替医生、心理治疗师、神父或堂区。</p></div>
+<div><h3>图片</h3><p>画作均为公有领域作品，复制图来自维基共享资源。字体为 Cormorant Garamond、Cormorant SC 和 EB Garamond，采用 SIL 开放字体许可。</p></div>
+</div>
+<p class="back"><a href="https://linkbio.co/Godislove">联系：Christ Embraced 链接页 →</a>   <a href="#contents">返回目录</a></p>
+</main>
+<style>
+.num,.k,.bar nav a,.roomnav a,.time small,.wv dt,.ch b,.back,.ask h3,.hero cite,.key i,.k i{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.num,.k,.wv dt,.time small{color:var(--rubric)}
+.time .tW small{background:var(--lapis);color:var(--ink)}.time .tT small{color:var(--ink)}
+.key i,.k i{background:var(--lapis);color:var(--ink);font-size:11px}
+.d,.steps span,.stages span,.three p,.time p,.ch p,.key,.next span{font-size:17px;line-height:1.5}
+figcaption{font-size:15px;border-left:1px solid var(--gold)}figcaption b{font:italic 500 20px/1.25 var(--display)}
+footer p{font-size:15.5px}
+.n,.steps b,.stages b,.three h3,.time b,summary{font-family:var(--display);font-weight:500}
+.n{font-size:25px}.steps b{font-size:clamp(24px,3.2vw,31px)}.stages b{font-size:22px}.three h3{font-size:25px}.time b{font-size:25px}summary{font-size:23px}
+.wv dd{font-size:17.5px}.wv h3{color:var(--ink);font-weight:500;font-size:31px}
+.note,.aside,.door h3,details p{font-family:var(--serif)}.note{font-size:19px}
+.lede{font-size:20px}
+.big::first-letter,.path h2::first-letter,.become h2::first-letter,.room h2::first-letter,.ask h2::first-letter,.coll h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.r,.steps,.doors,.stages,.time,.wvs,.roomnav,.hang,.ways,.three,.prayers,.heart,.two,.docs,.msec,.tocg{clear:both}
+.list .r:first-of-type{margin-top:8px}
+.room figure img,.ask figure img,.hang img,.hero figure img,.fig img{box-shadow:none;border:1px solid var(--gold);padding:6px;background:#fff;outline:1px solid var(--gold);outline-offset:3px}
+.room figure,.ask figure,.hang figure,.hero figure,.fig{padding:4px}
+.doors button{font:500 18px var(--serif)}
+.doors button[aria-selected=true]{background:var(--lapis);border-color:var(--gold);color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
+.steps i,.time time,.stages li::before{color:var(--gold);font-weight:500}
+.bar{border-bottom:1px solid var(--gold)}#q{font:400 17px var(--serif)}
+footer .bless{color:var(--ink)}
+.grp{font:500 30px/1.2 var(--display);margin:46px 0 10px;clear:both}
+.pray2{clear:both;max-width:36em;margin:10px auto 44px;padding:30px 24px 26px;border:3px double var(--gold);background:var(--tint);text-align:center}
+.pray2 ol{list-style:none;margin:14px 0 0;padding:0}.pray2 li{font:italic 400 19px/1.5 var(--serif);margin-bottom:8px}.pray2 li.lead{font:500 26px/1.25 var(--display);font-style:normal;margin-bottom:12px}.pray2 li.inv{font-style:normal}.pray2 li.amen{font:600 14px var(--label);letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:var(--rubric);margin:10px 0 0}
+.pray2 .ref{margin-top:14px}
+.heartsec{margin-top:56px;padding-top:30px;border-top:1px solid var(--gold);clear:both}.heartsec>.grp{margin-top:6px}
+.ref{margin:6px 0 0;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric)}
+.beat{margin:0;padding:0;list-style:none;border-top:1px solid var(--gold)}.beat li{padding:10px 0;border-bottom:1px solid var(--rule);font:italic 400 18px/1.45 var(--serif)}
+.chips2{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.chips2 li{border:1px solid var(--gold);padding:6px 12px;font:500 18px var(--display);background:#fff}.chips2 li:nth-child(odd){background:var(--lapis)}
+.msec{scroll-margin-top:60px}.msec .note{margin-bottom:10px}
+.toc{padding:60px 0 10px;scroll-margin-top:50px}.toc h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 24px}
+.toc h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.tocg{clear:both;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 40px}
+.tocg h3{font:600 13px var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--rubric);padding-bottom:8px;border-bottom:1px solid var(--gold);margin:14px 0 0}
+.tocg a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;font:500 23px/1.2 var(--display);padding:11px 0;border-bottom:1px solid var(--rule)}
+.tocg h3 i{font-style:normal;color:var(--gold);margin-right:.8em}.tocg p{margin:8px 0 2px;font:italic 400 16px/1.4 var(--serif);color:var(--soft)}.tocl{margin:0 0 6px;max-width:34em}
+.pager{clear:both;display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;margin:56px 0 30px;padding:18px 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--rule)}
+.pager a{text-decoration:none}.pager small{display:block;font:600 11px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--rubric)}
+.pager b{display:block;font:500 clamp(18px,3.4vw,24px)/1.2 var(--display)}.pager a:hover b{font-style:italic}
+.pager .nx{text-align:right}.pager .ct{font:600 11px var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+@media (max-width:560px){.pager{grid-template-columns:1fr 1fr}.pager .ct{grid-column:1/-1;grid-row:2;text-align:center}}
+.tocg a::after{content:'\2192';color:var(--gold)}.tocg a:hover{font-style:italic}
+.fig .aside,figure .aside{font-size:16px;margin-top:10px}
+.docs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 34px;border-top:1px solid var(--gold)}
+.docs li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.docs b{display:block;font:500 24px/1.2 var(--display)}
+.docs small{display:block;font:600 12px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--rubric);margin:3px 0 5px}
+.docs p{margin:0;font-size:17px;line-height:1.45;color:var(--soft)}
+.time a,.three a{text-underline-offset:3px}
+.ways{list-style:none;margin:0 0 40px;padding:0;border-top:1px solid var(--gold)}
+.ways li{display:grid;grid-template-columns:clamp(64px,11vw,130px) 1fr;gap:4px 22px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.ways li>*{grid-column:2}.ways .rn{grid-column:1;grid-row:1/span 5;font:500 clamp(46px,7vw,84px)/.9 var(--display);color:var(--gold)}
+.ways small{font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.ways b{font:500 clamp(26px,3.4vw,34px)/1.15 var(--display)}
+.ways p{margin:4px 0 0;max-width:38em}.ways p span{font:600 12px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-right:8px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,80px);align-items:start;margin:30px 0 20px}
+.heart{margin-top:70px;padding-top:50px;border-top:1px solid var(--gold)}
+.heart h2{font-size:clamp(40px,7vw,76px);line-height:1;margin:10px 0 14px}
+.heart h2::first-letter{float:left;font:600 2.15em/.84 var(--display);color:var(--gold);padding:.14em .2em .08em;margin:.05em .16em .04em 0;border:3px double var(--gold);background:radial-gradient(circle,#c9a85a 1px,transparent 1.3px) 0 0/9px 9px var(--lapis)}
+.voices{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.voices li{padding:18px 0;border-bottom:1px solid var(--rule)}
+.voices q{display:block;font:italic 500 clamp(22px,2.8vw,28px)/1.3 var(--display);quotes:none}
+.voices small{display:block;margin-top:4px;font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.voices p{margin:6px 0 0;color:var(--soft);font-size:17px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.fig{max-width:440px}}
+</style>
+<style>
+footer{background:var(--tint);border-top:1px solid var(--gold);padding:60px 0 80px;text-align:center}
+footer .bless{font:400 clamp(34px,6vw,64px)/1.05 var(--display);margin:0 0 18px}
+footer p{margin:0 auto;max-width:36em;font-size:13px;color:var(--soft)}
+</style>
+<footer><div class="wrap">
+<div class="orn"><i></i></div>
+<p class="bless">照你本来的样子来吧。<br/>有人在等你。</p>
+<p>由 Christ Embraced 汇集的图书馆。链接通往其他机构的网站和应用，大多是英语的；有些免费，有些需要订阅或堂区代码。画作均为公有领域作品；复制图来自维基共享资源。</p>
+<p style="margin-top:10px">有关天主教训导的陈述、入门圣事的步骤和教会历史的年代，于 2026 年 12 月借助 Magisterium AI 对照教会文献作了核对。对其他传统自身信仰的概述只是一般性描述；也请向他们自己的导师请教。</p>
+<p style="margin-top:10px">健康研究引自 PubMed，并附每项研究的链接。本站任何内容都不是医疗建议。</p>
+<p class="back" style="margin-bottom:0"><a href="#about">关于本站与隐私</a>   <a href="#contents">目录</a></p>
+</div></footer>
+<script>
+(function(){
+  var q=document.getElementById('q'),none=document.getElementById('none');
+  var rooms=[].slice.call(document.querySelectorAll('.room'));
+  var extras=[].slice.call(document.querySelectorAll('.libhead,.ask,.prayers,.coll,.key'));
+  function run(){
+    var t=q.value.trim().toLowerCase(),any=false;
+    rooms.forEach(function(s){
+      var shown=0;
+      s.querySelectorAll('.r').forEach(function(el){var ok=!t||el.textContent.toLowerCase().indexOf(t)>-1;el.hidden=!ok;if(ok)shown++;});
+      s.hidden=!shown;if(shown)any=true;
+    });
+    extras.forEach(function(e){e.hidden=!!t});
+    none.hidden=any;
+  }
+  q.addEventListener('input',function(){if(cur!=='library'){history.replaceState(null,'','#library');route()}run()});run();
+  document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href').split('#')[0]+location.hash})});
+  var tabs=[].slice.call(document.querySelectorAll('.doors button'));
+  function pick(b){tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.d).hidden=!on})}
+  tabs.forEach(function(b){b.addEventListener('click',function(){pick(b)})});pick(tabs[0]);
+  var cur='home';
+  function route(){
+    var h=location.hash.slice(1),el=h&&document.getElementById(h),root=el&&el.closest('[data-view]');
+    cur=root?root.dataset.view:'home';
+    document.querySelectorAll('[data-view]').forEach(function(e){e.hidden=e.dataset.view!==cur});
+    if(el&&el!==root&&!el.hidden){el.scrollIntoView({behavior:'instant'})}else{scrollTo({top:0,behavior:'instant'})}
+    document.querySelectorAll('.bar nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+(cur==='home'?(h==='contents'?'contents':'start'):cur))});
+  }
+  addEventListener('hashchange',route);route();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

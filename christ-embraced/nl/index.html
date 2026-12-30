@@ -2,11 +2,14 @@
 
 <html lang="nl">
 <head>
+<link href="https://lartedellamore.github.io/christ-embraced/" hreflang="en" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/nl/" hreflang="nl" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/es/" hreflang="es" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/zh/" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://lartedellamore.github.io/christ-embraced/ja/" hreflang="ja" rel="alternate"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Christ Embraced katholieke bibliotheek</title>
-<link href="https://lartedellamore.github.io/christ-embraced/" hreflang="en" rel="alternate"/>
-<link href="https://lartedellamore.github.io/christ-embraced/nl/" hreflang="nl" rel="alternate"/>
 <meta content="Een gratis katholieke bibliotheek voor iedereen die het geloof verkent: waar te beginnen, de vijf wegen van Thomas van Aquino, de Kerkleraren, een kerk bezoeken, katholiek worden, films, muziek, apps en meer." name="description"/>
 <meta content="Christ Embraced" property="og:title"/>
 <meta content="Een katholieke bibliotheek voor het verstand en voor het hart." property="og:description"/>
@@ -40,7 +43,7 @@ figcaption b{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--ink
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<style>.d a,.langs a{color:inherit;text-decoration:underline;text-underline-offset:3px}.langs{margin:8px 0 0;font-size:16px;line-height:1.7;color:var(--soft)}</style></head>
+<style>.d a,.langs a{color:inherit;text-decoration:underline;text-underline-offset:3px}.langs{margin:8px 0 0;font-size:16px;line-height:1.7;color:var(--soft)}</style><style id="langcss">details.lang{background:var(--paper);z-index:9}details.lang:hover{background:var(--paper)}details.lang summary{list-style:none;cursor:pointer}details.lang summary::-webkit-details-marker{display:none}details.lang div{position:absolute;right:-1px;top:100%;margin-top:6px;background:var(--paper);border:1px solid var(--gold);display:grid;min-width:9em}details.lang div a{padding:10px 14px;text-decoration:none;color:var(--ink);white-space:nowrap;letter-spacing:.04em;font:500 17px var(--serif);text-transform:none}details.lang div a:hover{background:var(--lapis)}</style></head>
 <body>
 <style>
 #intro{position:fixed;inset:0;z-index:50;background:#fff;overflow:hidden auto;transition:opacity 1s ease .75s}
@@ -153,7 +156,7 @@ body.locked{overflow:hidden}
 </style>
 <div class="bar"><div class="wrap">
 <nav aria-label="Pagina's"><a href="#contents">Inhoud</a><a href="#start">Start</a><a href="#media">Films · Muziek · Apps</a><a href="#library">Bibliotheek</a></nav>
-<a class="lang" href="../" hreflang="en" lang="en" title="English">EN</a>
+<details class="lang"><summary lang="nl" aria-label="Language">NL</summary><div><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a></div></details>
 <input aria-label="Zoek in de bibliotheek" id="q" placeholder="Zoek in de bibliotheek" type="search"/>
 </div></div>
 <style>
@@ -857,7 +860,7 @@ footer p{margin:0 auto;max-width:36em;font-size:13px;color:var(--soft)}
     none.hidden=any;
   }
   q.addEventListener('input',function(){if(cur!=='library'){history.replaceState(null,'','#library');route()}run()});run();
-  document.querySelectorAll('a.lang').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href').split('#')[0]+location.hash})});
+  document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href').split('#')[0]+location.hash})});
   var tabs=[].slice.call(document.querySelectorAll('.doors button'));
   function pick(b){tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.d).hidden=!on})}
   tabs.forEach(function(b){b.addEventListener('click',function(){pick(b)})});pick(tabs[0]);

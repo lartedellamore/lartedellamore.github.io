@@ -1,0 +1,356 @@
+0|Christ Embraced, biblioteca católica
+1|Una biblioteca católica gratuita para quien explora la fe: por dónde empezar, las cinco vías de santo Tomás de Aquino, los Doctores de la Iglesia, visitar una iglesia, hacerse católico, películas, música, aplicaciones y más.
+3|Una biblioteca católica para la mente y para el corazón.
+4|Una biblioteca de recursos católicos con aspecto de manuscrito iluminado moderno, para quien explora la fe. Incluye una oración a la Santísima Trinidad, las cinco vías de santo Tomás de Aquino, los Corazones sagrado, inmaculado y castísimo de la Sagrada Familia, y el Catecismo sobre la virtud, el vicio y la visión beatífica. Elige tu punto de partida para un camino de tres pasos, mira cómo alguien se hace católico, recorre once salas de enlaces, cada una con una célebre pintura sacra, lee una cronología de la historia de la Iglesia junto a las religiones del mundo y compara las visiones del mundo. Se abre como un libro. Vitela blanca, iniciales doradas sobre azul pálido, luminosas pinturas del Renacimiento.
+5|Bienvenida
+6|Saltar
+7|Cinco vías · Santo Tomás de Aquino
+8|Las cosas cambian
+9|luego hay un primer motor, que nadie mueve
+10|Las cosas tienen causa
+11|luego hay una causa primera
+12|Las cosas podrían no ser, y sin embargo son
+13|luego hay un ser que es necesario
+14|Las cosas son buenas, y unas más que otras
+15|luego hay una fuente de toda bondad
+16|Las cosas tienden a un fin
+17|luego hay una inteligencia que las guía
+18|«…y a esto llamamos Dios.»
+19|Suma Teológica I, 2, 3
+20|«Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti.»
+21|San Agustín, Confesiones
+22|Aprender con asombro
+23|Para la mente y para el corazón
+24|Empieza aquí
+25|Una biblioteca católica para todo el que se pregunta
+27|«Queridos, pido que se iluminen los ojos de vuestro corazón, para que conozcáis la gloriosa herencia de los santos.»
+28|Según Efesios 1,18
+30|El Díptico de Wilton
+33|Páginas
+34|Índice
+35|Inicio
+36|Películas · Música · Apps
+37|Biblioteca
+40|Buscar en la biblioteca
+41|El libro entero
+42|Seis partes, en el orden en que la mayoría las recorre. Empieza por donde quieras; cada página termina señalando la siguiente.
+43|Asombro
+44|¿Existe Dios, y cómo podría saberlo alguien?
+45|Las cinco vías, y el corazón
+46|Las visiones del mundo comparadas
+47|Preguntas que la gente se hace
+48|Empezar
+49|Los primeros pasos prácticos.
+50|¿Desde dónde empiezas?
+51|Visitar una iglesia
+52|Hacerse católico
+53|Aprender
+54|Lo que la Iglesia enseña, y de dónde viene.
+55|El Catecismo sobre la vida buena
+56|Los Doctores de la Iglesia
+57|Historia
+58|Para qué es el cuerpo
+59|Orar y vivir
+60|La fe como vida diaria.
+61|Oración
+62|La Sagrada Familia y los tres Corazones
+63|Sanación en Cristo
+64|Salud y bienestar
+65|Alojarse en un monasterio
+66|Ver y escuchar
+67|Buena compañía para el camino.
+68|Películas y series
+69|Música
+70|Aplicaciones
+71|Pódcast
+72|A quién seguir
+73|La biblioteca
+74|Todos los recursos, sala por sala.
+75|Las once salas
+76|Escritura
+77|Las pinturas
+78|El vestíbulo
+79|No hay un único camino para entrar en la Iglesia. Elige la frase que más se te parezca y da tres pequeños pasos. Nadie lleva la cuenta, y puedes pararte a pensar cuando quieras.
+80|Puntos de partida
+81|No estoy seguro de que Dios exista
+82|Creo en algo, o sigo otra religión
+83|Soy cristiano, pero no católico
+84|Me bautizaron católico y me alejé
+85|Estoy listo. ¿Cómo entro?
+86|Empieza por las preguntas, no por las respuestas
+87|Mira una película de Sycamore
+88|Veinte minutos sobre la felicidad, el sentido y si Dios existe. Sin compromiso alguno.
+89|Recorre las cinco vías de santo Tomás
+90|Cinco breves argumentos que van del mundo a Dios, con ocho siglos de antigüedad y todavía discutidos.
+91|Visita una iglesia y simplemente mira
+92|Siéntate al fondo en una Misa. Aquí verás qué esperar, para que nada te sorprenda.
+93|Trae contigo lo que es verdadero
+94|Compara las visiones del mundo
+95|Lo que cada una dice sobre Dios, la persona humana, lo que está mal y cómo se sana.
+96|Escucha el anuncio cristiano con palabras sencillas
+97|Sycamore explica quién es Jesús sin dar por hecho que ya estás de acuerdo.
+98|Mira el cuadro completo
+99|The Catholic Faith Explained, un curso en vídeo en Formed (en inglés).
+100|La Iglesia no rechaza nada de lo que en otras religiones hay de verdadero y santo. No se te pide despreciar el lugar de donde vienes.
+101|Ya eres hermano o hermana en Cristo
+102|¿Por qué ser católico y no simplemente cristiano?
+103|La respuesta de Brian Holdsworth a la pregunta que casi todos hacen primero.
+104|Lee lo que la Iglesia enseña de verdad
+105|El Compendio responde a la mayoría de las objeciones con las palabras de la propia Iglesia.
+106|Mira en qué consiste la recepción
+107|Tu bautismo no se repite. Haces una profesión de fe y recibes la Confirmación y la Eucaristía.
+108|Sigues siendo católico. No empiezas de cero
+109|Ve a Misa este domingo
+110|Busca un horario cerca de ti. Entra en silencio; nadie te preguntará dónde has estado.
+111|Ve a confesarte
+112|Por mucho tiempo que haya pasado. Dile al sacerdote que hace tiempo y él te ayudará.
+113|Recupera diez minutos de oración diaria
+114|Después pregunta en la parroquia por la Confirmación o la Primera Comunión si nunca las recibiste.
+115|El primer paso es una conversación
+116|Busca tu parroquia más cercana
+117|Llama o escribe y di: quisiera hacerme católico. Pregunta por el sacerdote o por quien coordina la iniciación cristiana de adultos.
+118|Lee la guía paso a paso
+119|Para que sepas cómo serán los meses que vienen.
+120|Mira todo el camino
+121|Desde la primera pregunta hasta la Vigilia Pascual, etapa por etapa.
+122|Continuar
+123|Anterior
+124|Siguiente
+125|El camino
+126|Cómo se hace uno católico
+127|La Iglesia lo llama Ritual de la Iniciación Cristiana de Adultos (RICA). Es un camino con una comunidad, no un curso con examen, y su duración se adapta a ti.
+128|Primer acercamiento
+129|Haces preguntas, escuchas el Evangelio y decides si quieres seguir. Sin compromiso.
+130|Rito de entrada en el catecumenado
+131|Se te acoge como catecúmeno, alguien que se prepara para el bautismo.
+132|Catecumenado
+133|Aprender la fe, orar con la Escritura, compartir la vida de la parroquia. El tiempo que pida un crecimiento real.
+134|Rito de la elección
+135|Normalmente al comienzo de la Cuaresma, la Iglesia te elige formalmente para los sacramentos de Pascua.
+136|Purificación e iluminación
+137|Cuaresma: tiempo de oración y conversión. Los tres escrutinios son oraciones sobre ti, nunca exámenes.
+138|La Vigilia Pascual
+139|Bautismo, Confirmación y Eucaristía en una sola noche.
+140|Mistagogia
+141|El tiempo pascual: crecer en los sacramentos que has recibido.
+142|Nunca bautizado
+143|Sigues las siete etapas de arriba y recibes el Bautismo, la Confirmación y la Eucaristía.
+144|Bautizado en otra comunidad cristiana
+145|Tu bautismo se reconoce y nunca se repite. Tras una preparación a tu medida, haces una profesión de fe y eres recibido en la plena comunión, con la Confirmación y la Eucaristía.
+146|Bautizado católico, sin formación o alejado mucho tiempo
+147|Ya eres católico. La parroquia te ayuda a prepararte para los sacramentos que no hayas recibido, y la Confesión te espera.
+148|Tu primera Misa
+149|Cualquiera puede asistir. Siéntate, ponte de pie y arrodíllate con los demás, o simplemente quédate sentado. En la Comunión, quédate en tu sitio o, donde sea costumbre, acércate con los brazos cruzados para recibir una bendición. Recibir la Eucaristía llega con la plena comunión.
+150|Sin presión, nunca
+151|La Iglesia enseña que la fe debe ser un acto libre. Nadie puede ser presionado para convertirse. Se te invita, y la respuesta es tuya.
+152|Lo que cuesta
+153|Nada. La preparación en una parroquia es gratuita. Lo que pide es tiempo, sinceridad y disposición a orar.
+155|Once salas, una pintura en cada una
+156|Cada sala reúne los mejores lugares para profundizar en una parte de la vida católica. Pasea, o busca arriba.
+168|Añadido
+169|no estaba en la página de enlaces original
+170|Cristiano en sentido amplio
+171|hecho por otros cristianos: bueno por lo que hace bien, y no una declaración de la doctrina católica
+173|La entrega de las llaves
+175|Capilla Sixtina, Ciudad del Vaticano
+177|Por qué creer, por qué católico
+178|Cristo pone las llaves en manos de Pedro. La Iglesia se entiende a sí misma como algo recibido, no inventado.
+179|Serie de películas
+181|¿Cómo encontrar la felicidad? ¿Cuál es el sentido de la vida? ¿Existe Dios? ¿Sirve de algo rezar?
+182|Curso en vídeo
+184|Un recorrido completo por lo que la Iglesia cree y por qué, en Formed. Muchas parroquias dan acceso gratuito.
+185|Vídeo
+186|Brian Holdsworth responde a la pregunta que casi todos hacen primero.
+187|¿Dónde están las enseñanzas católicas en la Biblia?
+188|Fr. Casey Cole, fraile franciscano, sobre la Escritura y la fe católica.
+189|Guía
+190|Cómo hacerse católico
+191|Lo que ocurre entre tu primera pregunta y tu recepción en la Iglesia.
+192|Documental
+194|Un largometraje documental de Distinguo, de los primeros Padres de la Iglesia al desarrollo de la doctrina.
+195|Seguir
+197|Enseñanza breve, cálida y clara de un sacerdote con quien muchos recién llegados empiezan.
+198|Sitio web
+200|Artículos, homilías y películas del obispo Robert Barron sobre fe, belleza y cultura.
+202|La Anunciación de Cestello
+204|Uffizi, Florencia
+205|Interludio
+206|¿Alguna vez te has preguntado por qué?
+207|¿Cómo será eso? También María hizo una pregunta al ángel. Preguntas para meditar, o para llevar a un amigo que ve las cosas de otro modo.
+208|Realidad y existencia
+209|Orígenes.
+210|Si el universo empezó a existir, ¿no implica eso una causa fuera del espacio y del tiempo?
+211|La nada.
+212|¿Cómo surgió algo de la nada sin un Creador?
+213|Ajuste fino.
+214|Si el universo está finamente ajustado para la vida, ¿no es eso indicio de un diseñador?
+215|Moral y sentido
+216|Moral objetiva.
+217|Sin Dios, ¿sobre qué base puedes afirmar que algo es objetivamente malo, y no una preferencia personal o una convención social?
+218|Propósito.
+219|Si no hay un poder superior, ¿qué hace que la vida humana tenga un valor propio frente a una piedra o un árbol?
+220|Valores.
+221|Si solo somos un conjunto de átomos sin alma, ¿por qué tenemos sentido del bien y del mal, o deseo de un sentido trascendente?
+222|Lógica y conciencia
+223|Racionalidad.
+224|Si tu cerebro es solo el producto de una evolución sin plan, ¿por qué confías en tu razonamiento para descubrir la verdad objetiva?
+225|Lógica.
+226|¿De dónde vienen las leyes de la lógica, y por qué son inmateriales?
+227|Para un diálogo honesto
+228|Apertura.
+229|¿Qué haría falta para que creyeras en Dios? ¿Es posible que te convenzan?
+230|Pruebas.
+231|¿Estás dispuesto a seguir las pruebas adonde lleven?
+232|Definición.
+233|Cuando dices que no crees en Dios, ¿cuál es exactamente el Dios que rechazas?
+235|La Anunciación
+238|El ángel encuentra a María junto a su atril de lectura. La Biblia católica tiene 73 libros, 46 en el Antiguo Testamento y 27 en el Nuevo; empieza por un Evangelio, y el de Marcos es el más corto.
+240|La Biblia en un año
+241|Toda la Biblia en 365 episodios breves, leída y explicada. Empieza cualquier día del año.
+242|Diario
+243|Lecturas de la Misa de hoy
+244|Las lecturas que hoy escucha cada iglesia católica del mundo.
+245|Leer en línea
+246|La Biblia en línea
+247|Una traducción católica completa (NABRE, en inglés) con notas, de lectura gratuita.
+248|Animación
+250|Resúmenes animados de cada libro y tema de la Biblia.
+251|Aplicación
+253|La Biblia a través del rap y la música.
+254|Práctica
+255|Orar con la Escritura
+256|Modos ignacianos de leer despacio y situarte dentro de la escena evangélica.
+258|La disputa del Sacramento
+260|Estancia de la Signatura, Ciudad del Vaticano
+262|Lo que la Iglesia enseña
+263|El cielo y la tierra reunidos en torno a una pequeña Hostia blanca. Las fuentes mismas, gratis desde el Vaticano.
+264|Referencia
+265|Catecismo de la Iglesia Católica
+266|Cuatro partes: la profesión de la fe, la celebración del misterio cristiano, la vida en Cristo y la oración cristiana.
+267|Compendio del Catecismo
+268|La misma fe en preguntas y respuestas breves. Un lugar más amable para empezar.
+269|El Catecismo en un año
+270|Fr. Mike Schmitz lee todo el Catecismo en episodios diarios. Está en Ascension o en cualquier aplicación de pódcast.
+271|Libro y aplicación
+273|El Catecismo escrito para jóvenes, en lenguaje claro.
+274|Documentos
+275|Concilio Vaticano II
+276|Dieciséis documentos: cuatro constituciones, nueve decretos, tres declaraciones. Empieza por Lumen gentium y Dei Verbum.
+277|La Santa Sede
+278|Encíclicas, homilías y cartas de los papas, completas.
+281|Convento de San Marcos, Florencia
+283|Oración y devoción
+284|Dios te salve, llena de gracia. El primer avemaría lo pronunció un ángel en una habitación silenciosa. Empieza con poco y sé fiel.
+286|Oración guiada, el Rosario, meditaciones para dormir y reflexión diaria del Evangelio.
+288|La Biblia y el Catecismo lado a lado, con los pódcast que los explican.
+289|Página
+290|Unos días de silencio y oración como huésped.
+291|Cómo
+292|Rezar el Rosario
+293|Todas las oraciones y las cuatro series de misterios, paso a paso.
+294|El examen diario
+295|La oración de la noche de san Ignacio: ¿dónde estuvo Dios en mi día?
+296|Liturgia de las Horas
+297|La oración diaria de la propia Iglesia, con salmos, mañana y tarde.
+299|Rezando voy (Pray As You Go)
+300|Una oración diaria de unos doce minutos con música y Escritura, de los jesuitas.
+301|Devoción
+302|Divina Misericordia
+303|La coronilla y el mensaje dados por medio de santa Faustina: Jesús, en ti confío.
+304|Santo del día
+305|Un amigo en el cielo cada mañana.
+306|Primeras oraciones
+307|Cuatro oraciones para saber de memoria
+308|La señal de la cruz
+309|En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.
+310|Padrenuestro
+311|Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.
+312|Avemaría
+313|Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.
+314|Gloria
+315|Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.
+317|La Última Cena
+319|Santa Maria delle Grazie, Milán
+321|La Misa y los sacramentos
+322|Haced esto en memoria mía. Lo que Leonardo pintó en la pared de un refectorio sucede en cada altar. El corazón de la vida católica se vive en persona.
+323|Buscador
+324|Encuentra una Santa Misa
+325|Horarios de Misa y confesión de iglesias cercanas, en cualquier lugar del mundo.
+326|Qué esperar en una primera visita, y qué significa cada cosa.
+327|Sacramento
+328|Confesión
+329|Qué es la reconciliación y cómo acudir, también después de muchos años.
+330|Catecismo
+331|Los siete sacramentos
+332|Bautismo, Confirmación, Eucaristía, Penitencia (también llamada Reconciliación), Unción de los enfermos, Orden sacerdotal, Matrimonio. Véase la segunda parte.
+334|La Virgen del prado
+336|Kunsthistorisches Museum, Viena
+338|Sanación
+339|Una madre que vela por unos niños que juegan. Para los lugares heridos; la fe y una buena atención profesional van juntas.
+340|Sanar bajo la mirada de Jesús
+341|¿Buscas sanación? Fr. Mike Schmitz y Sr. Miriam James Heidland sobre dejar que Cristo te mire tal como eres.
+342|Lo que la Iglesia enseña sobre la sanación, y sus límites, dichos con honestidad.
+344|La creación de Adán
+347|Teología del cuerpo
+348|Formado por un toque: el cuerpo es querido y amado por Dios. San Juan Pablo II sobre el amor, el cuerpo y lo que significa ser humano.
+349|La enseñanza en diez ideas.
+350|Curso intensivo de Teología del cuerpo
+351|Fr. Mike Schmitz, primera sesión: desde el principio.
+352|Lo que los católicos creen y no creen sobre el cuerpo
+353|Por qué el cuerpo importa y nunca es un mero envoltorio.
+354|Pódcast de Teología del cuerpo
+355|La enseñanza desplegada despacio, episodio a episodio.
+357|La Virgen del Magnificat
+360|Escuchar
+361|María escribe su canto: proclama mi alma la grandeza del Señor. Para el trayecto, la cocina y la hora tranquila.
+363|Los grandes libros espirituales leídos en voz alta con comentario.
+364|Lista
+365|Música católica
+366|Una lista de Spotify de música católica para la oración y la alabanza.
+367|Música cristiana contemporánea
+368|Canciones modernas de alabanza de todo el mundo cristiano.
+370|La Transfiguración
+372|Pinacoteca Vaticana, Ciudad del Vaticano
+374|Ver
+375|Vieron su gloria. Películas que llevan la fe hecha relato.
+377|Alquiler o streaming
+378|La canción de Bernadette
+379|La niña de Lourdes que vio a Nuestra Señora y no quiso negarlo.
+381|La Pasión de Cristo
+382|Las últimas doce horas de la vida de Jesús. Muy explícita.
+384|Fátima
+385|Tres pastorcillos y las apariciones de 1917 en Portugal.
+388|El primer santo milenial, su amor a la Eucaristía y un camino a través de la era digital.
+389|Exposición
+390|Los milagros eucarísticos en el mundo
+391|La exposición que creó san Carlo Acutis, milagro a milagro y país por país.
+392|Otros idiomas
+402|Serie
+404|La vida de Jesús a través de los ojos de aquellos a quienes llamó.
+406|Vida oculta (A Hidden Life)
+407|El beato Franz Jägerstätter, el campesino austriaco que se negó a jurar lealtad a Hitler. Tráiler oficial.
+409|Sonrisas y lágrimas (The Sound of Music)
+410|Vocación, familia y valentía, con una abadía en su centro. En YouTube Películas.
+412|Dios no está muerto
+413|Un estudiante defiende su fe en Dios ante su clase de filosofía. Tráiler oficial.
+415|El caso de Cristo
+416|Un periodista escéptico se propone refutar la Resurrección.
+417|Gracias a Dios
+418|Un drama francés sobre supervivientes de abusos del clero en Lyon que buscan justicia. Duro, e inusual en una lista para principiantes.
+420|Museo del Prado, Madrid
+422|Leer
+423|El libro descansa abierto sobre su regazo. Diez libros para el primer año, del más fácil al más difícil.
+424|Scott y Kimberly Hahn
+425|Roma, dulce hogar
+426|Una historia de conversión que se lee como una carta de amigos.
+427|Santa Teresa de Lisieux
+428|Historia de un alma
+429|El caminito de la confianza y el amor.
+431|Mero cristianismo
+432|El alegato de un anglicano en favor de la fe que comparten todos los cristianos.
+434|La cena del Cordero
+435|La Misa vista como el cielo en la tierra.
+436|San Agustín
+437|Confesiones
+438|El corazón inquieto, con sus propias palabras.
+439|San Francisco de Sales
